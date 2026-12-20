@@ -1,0 +1,2376 @@
+{
+ "phrases": [
+  {
+   "en": "You look like you're about to pass out.",
+   "zh": "你看起来快要晕倒了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "直接但出于关心，熟同事间用",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "You sound really tired, and you look really tired. I feel really bad for you.",
+   "zh": "你听起来很累，看起来也很累，我真替你难受。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "Are you doing okay?",
+   "zh": "你还好吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "I was legit laid up in bed, could-not-move type of sick.",
+   "zh": "我真的病倒在床，动都动不了那种。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "laid up=卧病",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "It's my first day out of the coffin.",
+   "zh": "今天是我『出棺材』第一天（大病初愈）。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "夸张幽默说法",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "I think you should really just take the day off and not worry about this too much.",
+   "zh": "我觉得你真该请一天假，别太操心这事。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "We just need to have a good narrative. Make sure we have a good story.",
+   "zh": "我们只需要一个好的叙事，确保故事讲得好。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "We've gone above and beyond compared to what other people have done.",
+   "zh": "和别人比，我们已经做得远超预期了。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "If you would just want to put a couple stickies next to it—just put your notes down—that's all you need.",
+   "zh": "你在旁边贴几张便签写下备注就行，就这些。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "Then you can just sign off for the day, and I'll just work with the rest of the team to get the deck created.",
+   "zh": "然后你就可以下线收工，我和其他人把 deck 做出来。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "sign off=下线收工",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "We'll just make sure everything that you mentioned just now is tied into our deck.",
+   "zh": "我们会确保你刚提到的都放进 deck 里。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "You know what—I think I can take care of that for you as well.",
+   "zh": "这样吧，这个我也帮你搞定。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "主动揽活",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "All that legwork—you can just leave that to me.",
+   "zh": "那些跑腿的琐碎活都交给我。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "legwork=跑腿琐事",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "You should just take the time off and get better.",
+   "zh": "你就休息一下，好好养病。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "Don't worry about this. It's just a presentation.",
+   "zh": "别担心，只是个汇报而已。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "There is an expectation that not everything is perfect in these types of decks.",
+   "zh": "大家本来就预期这种 deck 不会样样完美。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "other",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "I am nothing but cool.",
+   "zh": "我完全没意见。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "回应 if you're cool",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "I really appreciate the empathy and understanding.",
+   "zh": "非常感谢你的体谅和理解。",
+   "category": "work",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "Cool—feel better!",
+   "zh": "好，早日康复！",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "It's going, man. It's Friday.",
+   "zh": "还行吧，今天周五嘛。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "note": "回应 How's it going",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "I like that—'Fri-yay.' I'm gonna start saying that going forward.",
+   "zh": "我喜欢这个『Fri-yay』，以后我也要这么说。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "You guys are three hours closer to the weekend.",
+   "zh": "你们离周末近三个小时。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "时差梗",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "I guess there are pros and cons.",
+   "zh": "有利有弊吧。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Cuts both ways, my friends.",
+   "zh": "双刃剑啊朋友们。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Yep—double-edged sword.",
+   "zh": "对，双刃剑。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "I've been seeing you but I haven't been hearing from you.",
+   "zh": "我一直看得到你，就是没听到你说话。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "调侃开着摄像头不说话的同事",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Quiet nowadays.",
+   "zh": "最近很安静嘛。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "You look like you had salad for lunch.",
+   "zh": "你看起来午饭吃的是沙拉。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "从眼前小事开话题",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Oh nice—I'll try to find it.",
+   "zh": "不错，我去找来看看。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Speaking of McDonald's—you know, they recently came out with this new thing called McCrispy.",
+   "zh": "说到麦当劳，他们最近出了个新品叫 McCrispy。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "note": "Speaking of… 万能转话题",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "And apparently it's good—so I've been looking forward to trying it.",
+   "zh": "据说挺好吃，我一直想试试。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "McDonald's is worth a trip.",
+   "zh": "麦当劳值得跑一趟。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "I wonder how these compare.",
+   "zh": "不知道这俩比起来怎么样。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "note": "接话追问",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Long John Silver's lowkey has the best chicken strips in the fast food industry.",
+   "zh": "说真的，Long John Silver's 的鸡条是快餐界最好吃的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "note": "lowkey=说真的/其实",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Let's try it and rate it one through ten.",
+   "zh": "试试然后打个 1 到 10 分。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Man—well, do you guys want to go through some metrics or...?",
+   "zh": "好啦，那咱们要不要过一下指标？",
+   "category": "work",
+   "scene": "smalltalk-premeeting",
+   "stage": "close",
+   "note": "闲聊转正题",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "Jason asks good questions.",
+   "zh": "Jason 问的问题很好。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "There's a good, good back and forth—good banter.",
+   "zh": "有很好的来回讨论、互相逗趣。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "note": "banter=逗趣",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "Questions are good. So is lunch.",
+   "zh": "问题是好东西，午饭也是。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "Yeah—yeah, yeah—I get hungry.",
+   "zh": "是是是，我会饿的。",
+   "category": "smalltalk",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "note": "被cue时自嘲",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "You don't—like seeing me on days where I don't have my lunch on time.",
+   "zh": "你们可不想看到我没按时吃午饭的样子。",
+   "category": "smalltalk",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "Well—plus it's Friday.",
+   "zh": "而且今天还是周五。",
+   "category": "smalltalk",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "That's basically like doubling the fun. Doubling the pleasure for me.",
+   "zh": "这简直是双倍快乐。",
+   "category": "smalltalk",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "Nothing gets better than this.",
+   "zh": "没有比这更好的了。",
+   "category": "smalltalk",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "I can't disagree with that.",
+   "zh": "这我没法反对。",
+   "category": "smalltalk",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "It was good seeing y'all—but lunch is waiting.",
+   "zh": "很高兴见到大家，不过午饭在等着了。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "note": "幽默收尾",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "So I'll talk to you guys later.",
+   "zh": "那回头再聊。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "Have you been before, or is this your first time visiting Japan?",
+   "zh": "你以前去过吗，还是第一次去日本？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "提问式接话",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Oh yeah—it's got everything.",
+   "zh": "对，什么都有。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Everything there is on steroids.",
+   "zh": "那里什么都是加强版。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "note": "on steroids=超级加倍",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Oh—that sounds bomb!",
+   "zh": "哇，听着太棒了！",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "It was a great time. Thank you for asking.",
+   "zh": "玩得很开心，谢谢关心。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I bet it's great! I bet it's great.",
+   "zh": "肯定很棒！",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I've never been to Tokyo, but I did go to Osaka and Kyoto—two very different cities.",
+   "zh": "我没去过东京，但去过大阪和京都，两个城市很不一样。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "共鸣+补充式接话",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "It's great for just walking around exploring the city.",
+   "zh": "很适合随便走走逛逛城市。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "We just found a bunch of random hole-in-the-walls walking alongside.",
+   "zh": "我们一路走一路发现好多不起眼的小店。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "note": "hole-in-the-wall=苍蝇馆子",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "How is everyone's Easter?",
+   "zh": "大家复活节过得怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Uneventful.",
+   "zh": "平平无奇。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I got ripped off by DoorDash groceries.",
+   "zh": "我被 DoorDash 买菜坑了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "note": "ripped off=被坑",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Did you have a screenshot, like the conversation you have with—the customer support?",
+   "zh": "你有截图吗，就是和客服的对话？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "共情+追问",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I'm sure they should—they should have honored that.",
+   "zh": "他们肯定应该兑现的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I googled it after the fact, and they don't have a good track record for honoring things like that.",
+   "zh": "我事后查了，他们在兑现这类事上口碑不好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "What you should do is—instead of throwing that coupon away—you should burn it.",
+   "zh": "你该做的不是把券扔了，而是烧了它。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "先共情再出主意",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I bet you that.",
+   "zh": "我跟你打赌。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Yeah—that's a better idea.",
+   "zh": "对，这主意更好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "My friend did something similar to that.",
+   "zh": "我朋友也干过类似的事。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "举例佐证",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "I know, right?",
+   "zh": "可不是嘛！",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "Well—at least you got your groceries?",
+   "zh": "好吧，至少菜是到手了？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "找积极面",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "How's Burger doing?",
+   "zh": "Burger（宠物）怎么样了？",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "open",
+   "note": "老板关心近况",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "She's doing good.",
+   "zh": "她挺好的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "That's gotten a lot better.",
+   "zh": "已经好多了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "update",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "The recommended next step is going to be radiation.",
+   "zh": "建议的下一步是放疗。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "update",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "We don't know exactly what the session is gonna look like or how long that's gonna be or how frequent it's gonna be.",
+   "zh": "我们还不知道具体会怎么做、多长时间、多频繁。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "update",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "We are a little concerned about just the frequency.",
+   "zh": "我们有点担心频率。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "update",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "Just doing that daily—it might be a bit tricky.",
+   "zh": "每天都这样可能有点麻烦。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "update",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "So we'll just have to see—the logistics is something that we have to figure out as well.",
+   "zh": "只能再看看，后勤安排也得想办法。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "update",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "Oh dude—that's a lot of stuff.",
+   "zh": "哎呀，事情真多。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "I'm sorry you got to deal with that.",
+   "zh": "很抱歉你得处理这些。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "note": "共情回应",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "The good thing is right now she seems okay.",
+   "zh": "好在现在她看起来还好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "We'd better do it sooner than later.",
+   "zh": "我们最好早点做。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "other",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "Fortunately—we have pet insurance.",
+   "zh": "幸好我们有宠物保险。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "No worries dude—all good—all good.",
+   "zh": "没事兄弟，都好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "Let me just rejoin real quick.",
+   "zh": "我快速重新进一下会议。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "other",
+   "note": "掉线时",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "It wasn't like a big deal, but I just wanted to make sure I understand exactly what he is thinking.",
+   "zh": "也不是什么大事，只是想确认我准确理解他的想法。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "open",
+   "note": "先弱化冲突感",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "I feel like I've been very respectful to the team.",
+   "zh": "我觉得我一直很尊重团队。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "update",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "You've seen me in meetings talking to people—right? And I'm not gonna be different when you're not there.",
+   "zh": "你见过我开会时怎么和人说话吧？你不在时我也一样。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "update",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "So just trying to understand what the problem is.",
+   "zh": "所以只是想弄清楚问题是什么。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "update",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "If there is any constructive criticism or feedback—I'm definitely open to hearing him out.",
+   "zh": "如果有建设性的批评或反馈，我非常愿意听他说。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "If this all comes down to feelings—then there is no way I can control that because it's very abstract.",
+   "zh": "如果全是感受问题，那我没法控制，太抽象了。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "risk",
+   "note": "区分事实与感受",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "It's like walking on eggshells.",
+   "zh": "就像如履薄冰。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "other",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "I definitely want to be professional.",
+   "zh": "我肯定想保持专业。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "So work-wise I think we're good.",
+   "zh": "工作层面我觉得没问题。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "update",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "But I definitely wanna make sure there is a clear path forward working with him.",
+   "zh": "但我想确保和他合作有清晰的方向。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "decide",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "It's coming up over and over again.",
+   "zh": "这事一而再再而三地出现。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "risk",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "Everything is good with every other designer though.",
+   "zh": "不过和其他设计师都没问题。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "update",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "When I apologize—at least I'm apologizing for a reason that I know of.",
+   "zh": "我道歉时，至少知道自己为什么道歉。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "other",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "Everyone has a different preference when it comes to communication.",
+   "zh": "每个人在沟通上都有不同偏好。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "other",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "There is a pattern of him getting pissed off—but there's no pattern of understanding why that is.",
+   "zh": "他生气有规律，但为什么生气没有规律可循。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "risk",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "So that's what I'm trying to get to the bottom of.",
+   "zh": "这就是我想搞清楚的。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "decide",
+   "note": "get to the bottom of=追根究底",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "I want to be able to work with him. Just because we're on the same team and I do see us working together in the future.",
+   "zh": "我希望能和他合作，毕竟同一个团队，以后也会一起干。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "close",
+   "note": "积极收尾",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "The best thing that you can do is just try and be as transparent as you can with the communication.",
+   "zh": "你能做的最好的事就是沟通尽量透明。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "I don't think I'm doing anything differently than any of them—and I'm treating everyone like the same.",
+   "zh": "我觉得我对他们没区别对待，大家都一样。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "update",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "Is there anyone on the ops team that I can talk to to better understand that?",
+   "zh": "运营团队有谁我可以聊聊，更好地了解这个吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "My point wasn't to prove him wrong.",
+   "zh": "我的目的不是证明他错。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "The point was to make a better product.",
+   "zh": "目的是把产品做得更好。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "My intention was not to challenge you. My intention was just to understand the product better.",
+   "zh": "我的本意不是挑战你，只是想更好地理解产品。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "note": "道歉时说明意图",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "Which is why I thought we had put everything behind us.",
+   "zh": "所以我以为我们已经翻篇了。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "other",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "Well—you did what you needed to do.",
+   "zh": "你该做的都做了。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "How are you doing today sir?",
+   "zh": "今天怎么样啊？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Dude—it's chilly. It's chilly here in LA.",
+   "zh": "哥们，洛杉矶这边好冷。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "聊天气",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "It's like cloudy—it looks like it's gonna rain—but it doesn't rain. It's kind of stuck in between.",
+   "zh": "阴阴的像要下雨又不下，卡在中间。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Yeah—that makes sense.",
+   "zh": "嗯，有道理。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "If it was 70 and sunny—you'd wanna be outside and not working.",
+   "zh": "要是 70 度大晴天，你就想出去玩不想工作了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "I don't want to work regardless.",
+   "zh": "反正我怎样都不想工作。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "You just wanna be cozy. Tuck yourself in the bed—curl up with a blankie.",
+   "zh": "就想舒舒服服窝在床上裹着毯子。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "I'll go next.",
+   "zh": "我接着来。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "open",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Many of you probably have seen the announcement that the recent integration has finally went live.",
+   "zh": "很多人可能已经看到公告，最近的集成终于上线了。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "note": "项目展示开场",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "I wanted to show you guys exactly what that user experience looks like—and also dig into some data as well.",
+   "zh": "我想给大家看看具体的用户体验，也深入看看数据。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "So let me go ahead and share my screen.",
+   "zh": "我来共享一下屏幕。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Alrighty—is everybody able to see this?",
+   "zh": "好，大家都能看到吗？",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "As you scroll down—you will notice this nice-looking widget on their website with our branding on it.",
+   "zh": "往下滑，你会看到他们网站上有个带我们品牌的漂亮组件。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "update",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "If you click on this link—it takes you to our co-branded landing page.",
+   "zh": "点这个链接会跳转到我们的联合品牌落地页。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "update",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "If you just click on the CTA—it takes you through the default flow.",
+   "zh": "点 CTA 就进入默认流程。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "update",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Put all those things in one dashboard—it's easier to point folks to.",
+   "zh": "都放到一个 dashboard 里，方便给大家指路。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "respond",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Yeah—it's great—a hundred percent.",
+   "zh": "对，很棒，百分百同意。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "respond",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "Learn something new today.",
+   "zh": "今天又学到新东西了。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "close",
+   "note": "谦虚收尾",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "I do like the fact that there's no traffic.",
+   "zh": "我挺喜欢这里不堵车的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "note": "交通是万能话题",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "Which is nothing compared to LA. LA—you're in traffic all day, every day.",
+   "zh": "跟洛杉矶比根本不算什么，那边天天堵。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "Driving to downtown is a different story.",
+   "zh": "开车去市中心就是另一回事了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "Wait—so you live in California?",
+   "zh": "等等，你住在加州？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "追问",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "A traffic is traffic. It's just depending on who you're comparing yourself to.",
+   "zh": "堵车就是堵车，看你跟谁比。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "Oh by the way—why did those lights just turn off?",
+   "zh": "对了，那些灯怎么突然灭了？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "note": "从眼前事开话题",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "I thought we were just getting kicked out.",
+   "zh": "我还以为我们要被赶走了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "That's funny—I like your husband.",
+   "zh": "好好笑，我喜欢你老公。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "Do you know what's going on with the park that's close to the office?",
+   "zh": "你知道办公室附近那个公园在搞什么吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "I was wondering about it because last time I visited—I remember the park was already pretty much renovated.",
+   "zh": "我一直好奇，因为上次来时公园好像已经翻新好了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "I'm guessing the sky's the limit—you know—there's always more you could do.",
+   "zh": "我猜没有上限吧，总能再折腾点什么。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "First time I came here was like a Monday evening.",
+   "zh": "我第一次来这儿是个周一晚上。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "note": "分享个人经历",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "I came here—everything was closed.",
+   "zh": "我来的时候什么都关门了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "It was good—it was good.",
+   "zh": "挺好吃的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  }
+ ],
+ "idioms": [
+  {
+   "en": "laid up",
+   "zh": "卧病在床",
+   "example": "I was legit laid up in bed, could-not-move type of sick.",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "sign off for the day",
+   "zh": "今天收工下线",
+   "example": "Then you can just sign off for the day.",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "go above and beyond",
+   "zh": "超额完成、远超预期",
+   "example": "We've gone above and beyond compared to what other people have done.",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "legwork",
+   "zh": "跑腿琐事、基础工作",
+   "example": "All that legwork—you can just leave that to me.",
+   "source": "职场英文实战！小组会议前Small Talk"
+  },
+  {
+   "en": "cuts both ways",
+   "zh": "有利有弊",
+   "example": "Yeah—cuts both ways, my friends.",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "double-edged sword",
+   "zh": "双刃剑",
+   "example": "Yep—double-edged sword.",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "speaking of",
+   "zh": "说到……",
+   "example": "Speaking of McDonald's—you know, they recently came out with this new thing called McCrispy.",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "lowkey",
+   "zh": "说真的、其实",
+   "example": "Long John Silver's lowkey has the best chicken strips in the fast food industry.",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "worth a trip",
+   "zh": "值得跑一趟",
+   "example": "McDonald's is worth a trip.",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "savage",
+   "zh": "毒舌（但好笑）",
+   "example": "Oh my god—savage.",
+   "source": "职场英文实战！如何在Small Talk中开启话题"
+  },
+  {
+   "en": "banter",
+   "zh": "互相逗趣、斗嘴",
+   "example": "There's a good, good back and forth—good banter.",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "cranky",
+   "zh": "暴躁的",
+   "example": "If you get half as cranky as Jason does when he doesn't have lunch.",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "spell out",
+   "zh": "讲清楚",
+   "example": "XXXX spells it out super clearly.",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "hangry",
+   "zh": "饿到发火",
+   "example": "Hangry = Hungry + Angry.",
+   "source": "职场英文实战！开会突然被老板Cue怎么回"
+  },
+  {
+   "en": "on steroids",
+   "zh": "加强版、超级加倍",
+   "example": "Everything there is on steroids.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "sounds bomb",
+   "zh": "听起来超棒",
+   "example": "Oh—that sounds bomb!",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "hole-in-the-wall",
+   "zh": "不起眼的小店",
+   "example": "We just found a bunch of random hole-in-the-walls walking alongside.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "ripped off",
+   "zh": "被坑",
+   "example": "I got ripped off by DoorDash groceries.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "after the fact",
+   "zh": "事后",
+   "example": "I googled it after the fact.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "fine print",
+   "zh": "小字条款",
+   "example": "There's fine print that when I signed up with DoorDash years ago.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "honor (a coupon)",
+   "zh": "兑现、承认有效",
+   "example": "I'm sure they should—they should have honored that.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "track record",
+   "zh": "过往记录、口碑",
+   "example": "They don't have a good track record for honoring things like that.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "jump through hoops",
+   "zh": "经历重重麻烦手续",
+   "example": "It's a whole—legally small text hoops that I'm not gonna jump through.",
+   "source": "职场英文实战！和同事Small Talk如何接话"
+  },
+  {
+   "en": "sooner than later",
+   "zh": "宜早不宜迟",
+   "example": "We'd better do it sooner than later before it spreads.",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "in good spirit",
+   "zh": "精神状态好",
+   "example": "She's in good spirit.",
+   "source": "职场英文实战！和老板1:1 Small Talk近况"
+  },
+  {
+   "en": "walking on eggshells",
+   "zh": "如履薄冰",
+   "example": "It's like walking on eggshells and I don't know when I pissed him off.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "cryptic",
+   "zh": "隐晦难懂的",
+   "example": "It's the same—it's like cryptic.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "pissy",
+   "zh": "脾气差的、闹别扭",
+   "example": "He'll get really pissy.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "get to the bottom of",
+   "zh": "查清真相",
+   "example": "So that's what I'm trying to get to the bottom of.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "constructive criticism",
+   "zh": "建设性批评",
+   "example": "If there is any constructive criticism or feedback—I'm definitely open to hearing him out.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "comes down to",
+   "zh": "归结为",
+   "example": "If this all comes down to feelings—then there is no way I can control that.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "hear someone out",
+   "zh": "听某人把话说完",
+   "example": "I'm definitely open to hearing him out.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "prove someone wrong",
+   "zh": "证明某人错了",
+   "example": "My point wasn't to prove him wrong.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "put something behind us",
+   "zh": "翻篇、放下",
+   "example": "Which is why I thought we had put everything behind us.",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃"
+  },
+  {
+   "en": "go live",
+   "zh": "上线",
+   "example": "The recent integration has finally went live.",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "curl up",
+   "zh": "蜷缩起来",
+   "example": "Tuck yourself in the bed—curl up with a blankie.",
+   "source": "职场英文实战！在小组会议做项目展示"
+  },
+  {
+   "en": "stop-and-go traffic",
+   "zh": "走走停停的堵车",
+   "example": "You'll hit stop-and-go traffic for 10 to 15 minutes.",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "a different story",
+   "zh": "另一回事",
+   "example": "Driving to downtown is a different story.",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "get kicked out",
+   "zh": "被赶出去",
+   "example": "I thought we were just getting kicked out.",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  },
+  {
+   "en": "the sky's the limit",
+   "zh": "没有上限",
+   "example": "I'm guessing the sky's the limit.",
+   "source": "生活英文实战！办公室和同事能聊什么"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "sick-designer-before-review",
+   "title": "劝生病的同事休息、主动揽活",
+   "scene": "smalltalk-premeeting",
+   "source": "职场英文实战！小组会议前Small Talk",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "You look like you're about to pass out. Are you doing okay?",
+     "zh": "你看着快晕倒了，你还好吗？",
+     "hint": "关心对方状态",
+     "keywords": [
+      "pass out",
+      "doing okay"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "设计师",
+     "en": "Yeah—I mean I'm doing okay. I just have no voice. I was legit laid up in bed, could-not-move type of sick.",
+     "zh": "还行，就是没声音了。我真的病倒在床动不了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—I think you should really just take the day off and not worry about this too much. We just need to have a good narrative.",
+     "zh": "我觉得你该请一天假，别太操心，我们只需要一个好的叙事。",
+     "hint": "劝休息、降低压力",
+     "keywords": [
+      "take the day off",
+      "narrative"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "设计师",
+     "en": "The main thing I just wanted to get in front of you is this idea of one-to-one parity with content-wise stuff.",
+     "zh": "我主要想跟你过一下内容一一对应这个想法。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—that's perfect. If you would just want to put a couple stickies next to it—just put your notes down—that's all you need.",
+     "zh": "很好。你贴几张便签写下备注就行。",
+     "hint": "给最小工作量方案",
+     "keywords": [
+      "stickies",
+      "notes",
+      "that's all you need"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "设计师",
+     "en": "So maybe what I'll do is just kind of go through the deck and look for typos again.",
+     "zh": "那我也许再过一遍 deck 找找错别字。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "You know what—I think I can take care of that for you as well. All that legwork—you can just leave that to me.",
+     "zh": "这样吧，这个我也帮你搞定，琐碎活都交给我。",
+     "hint": "主动揽活",
+     "keywords": [
+      "take care of",
+      "legwork",
+      "leave that to me"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "设计师",
+     "en": "Okay—well then—I'll just leave notes probably. I might actually just go rest—if you're cool.",
+     "zh": "好吧，那我就留备注，可能去休息了，你没问题吧。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I am nothing but cool. I had COVID a few months ago, and I was feeling like I wasn't able to do anything—so I just took a couple of days off.",
+     "zh": "我完全没问题。我几个月前得过新冠，什么都做不了，就请了几天假。",
+     "hint": "用自己经历背书",
+     "keywords": [
+      "nothing but cool",
+      "took a couple of days off"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "设计师",
+     "en": "I really appreciate the empathy and understanding. I'll just leave my notes on the deck itself.",
+     "zh": "非常感谢体谅，我把备注留在 deck 上。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "All right—enjoy the rest of your lunch. Cool—feel better!",
+     "zh": "好，午饭慢慢吃，早日康复！",
+     "hint": "道别祝福",
+     "keywords": [
+      "enjoy",
+      "feel better"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "friday-mccrispy-icebreaker",
+   "title": "会前破冰：从周五聊到麦当劳再转正题",
+   "scene": "smalltalk-premeeting",
+   "source": "职场英文实战！如何在Small Talk中开启话题",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "How's it going?",
+     "zh": "最近怎么样？"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "It's going, man. It's Friday.",
+     "zh": "还行吧，今天周五。",
+     "hint": "简短回应＋周五",
+     "keywords": [
+      "going",
+      "Friday"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Yay, Friday!",
+     "zh": "周五万岁！"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I like that—'Fri-yay.' And you guys are three hours closer to the weekend. But on Sundays, you guys are also three hours closer to Mondays. I guess there are pros and cons.",
+     "zh": "喜欢这个 Fri-yay。你们离周末近三小时，但周日也离周一近三小时，有利有弊。",
+     "hint": "时差梗",
+     "keywords": [
+      "Fri-yay",
+      "three hours closer",
+      "pros and cons"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Yeah—cuts both ways, my friends.",
+     "zh": "双刃剑啊。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yep—double-edged sword. I felt like—I've been seeing you but I haven't been hearing from you. Quiet nowadays.",
+     "zh": "对，双刃剑。我一直看得到你却听不到你，最近很安静嘛。",
+     "hint": "调侃沉默的同事",
+     "keywords": [
+      "double-edged sword",
+      "seeing you",
+      "hearing from you"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "I haven't heard that Trump impression for a minute.",
+     "zh": "好久没听你模仿川普了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Been too sad to do it. You look like you had salad for lunch.",
+     "zh": "太伤心了没心情。你看起来午饭吃了沙拉。",
+     "hint": "从眼前小事开新话题",
+     "keywords": [
+      "salad",
+      "lunch"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "No—I had a Big Mac. I never eat a salad.",
+     "zh": "不，我吃的巨无霸，从不吃沙拉。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Speaking of McDonald's—you know, they recently came out with this new thing called McCrispy. And apparently it's good—so I've been looking forward to trying it.",
+     "zh": "说到麦当劳，最近出了个 McCrispy，据说好吃，我一直想试。",
+     "hint": "Speaking of 转话题",
+     "keywords": [
+      "Speaking of",
+      "came out with",
+      "looking forward to"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "When I worked at McDonald's in high school—they had Chicken Selects.",
+     "zh": "我高中在麦当劳打工时有 Chicken Selects。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—Chicken Selects. Yes. I wonder how these compare.",
+     "zh": "对，Chicken Selects！不知道两个比起来怎样。",
+     "hint": "接话追问",
+     "keywords": [
+      "I wonder",
+      "compare"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Yep—that's the metric. That IS the metric. It's got numbers in it.",
+     "zh": "对，这就是指标，有数字的。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "That's so good, right? Man—well, do you guys want to go through some metrics or...?",
+     "zh": "好笑吧？好啦，咱们要不要过一下指标？",
+     "hint": "闲聊转正题",
+     "keywords": [
+      "metrics",
+      "go through"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boss-cue-lunch",
+   "title": "开会被老板突然 cue：自嘲接梗",
+   "scene": "meeting-join",
+   "source": "职场英文实战！开会突然被老板Cue怎么回",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Jason asks good questions. There's a good, good back and forth—good banter. Questions are good. So is lunch. And we don't want to prevent Jason from lunch.",
+     "zh": "Jason 问题问得好，讨论很有来有回。问题好，午饭也好，我们不想耽误 Jason 吃午饭。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—yeah, yeah—I get hungry. Hangry = Hungry + Angry. You don't—like seeing me on days where I don't have my lunch on time.",
+     "zh": "是是，我会饿，饿怒。你们可不想看我没按时吃饭的样子。",
+     "hint": "自嘲接梗",
+     "keywords": [
+      "hungry",
+      "hangry",
+      "on time"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Oh no—not a good Jason.",
+     "zh": "哦不，那个 Jason 可不好惹。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Well—plus it's Friday. That's basically like doubling the fun. Doubling the pleasure for me. Lunch and Friday—Friday lunch. Nothing gets better than this.",
+     "zh": "而且是周五，双倍快乐。周五午饭，没有更好的了。",
+     "hint": "加码幽默",
+     "keywords": [
+      "Friday",
+      "doubling the fun",
+      "nothing gets better"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "I can't disagree with that. It was good seeing y'all—but lunch is waiting.",
+     "zh": "这我没法反对。很高兴见到大家，午饭在等了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "So I'll talk to you guys later.",
+     "zh": "那回头聊。",
+     "hint": "道别",
+     "keywords": [
+      "talk to you later"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "japan-trip-follow-up",
+   "title": "同事分享旅行：提问＋共鸣式接话",
+   "scene": "smalltalk-coworker",
+   "source": "职场英文实战！和同事Small Talk如何接话",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "同事A",
+     "en": "We luckily were there at the perfect time. But yeah—it was getting very busy.",
+     "zh": "我们很幸运赶上了最好的时候，不过人越来越多。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Have you been before, or is this your first time visiting Japan?",
+     "zh": "你以前去过还是第一次去日本？",
+     "hint": "提问式接话",
+     "keywords": [
+      "been before",
+      "first time"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事A",
+     "en": "It's my first time. It was very cool—loved the 7-Eleven!",
+     "zh": "第一次，很酷，超爱 7-11！"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Oh yeah—it's got everything.",
+     "zh": "对，什么都有。",
+     "hint": "附和",
+     "keywords": [
+      "got everything"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事A",
+     "en": "Everything there is on steroids. Like strawberry peach and some interesting flavors.",
+     "zh": "那里什么都是加强版，有草莓桃子等有趣口味。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Oh—that sounds bomb!",
+     "zh": "哇，听着太棒了！",
+     "hint": "热情回应",
+     "keywords": [
+      "sounds bomb"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事A",
+     "en": "It was a great time. Thank you for asking.",
+     "zh": "玩得很开心，谢谢关心。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I bet it's great! I've never been to Tokyo, but I did go to Osaka and Kyoto—two very different cities. Kyoto is a lot more traditional. Osaka is more like city-like.",
+     "zh": "肯定很棒！我没去过东京，但去过大阪和京都，京都更传统，大阪更都市。",
+     "hint": "共鸣+补充自己经历",
+     "keywords": [
+      "never been",
+      "Osaka and Kyoto",
+      "traditional"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事A",
+     "en": "Yeah—we spent three days in Kyoto and just found a bunch of random hole-in-the-walls walking alongside. It's awesome.",
+     "zh": "我们在京都待了三天，一路发现好多小店，太棒了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Nice. And you went to the real Japan—which is different but... yeah—it's awesome.",
+     "zh": "不错，你去的是真正的日本，不一样，很棒。",
+     "hint": "收住话题",
+     "keywords": [
+      "real Japan",
+      "awesome"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doordash-rip-off-advice",
+   "title": "同事吐槽被坑：共情＋出主意",
+   "scene": "smalltalk-coworker",
+   "source": "职场英文实战！和同事Small Talk如何接话",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "How is everyone's Easter?",
+     "zh": "大家复活节过得怎么样？",
+     "hint": "开新话题",
+     "keywords": [
+      "Easter",
+      "everyone"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事B",
+     "en": "Uneventful. I got ripped off by DoorDash groceries.",
+     "zh": "平平无奇。我被 DoorDash 买菜坑了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "For what? For expensive eggs?",
+     "zh": "因为啥？鸡蛋太贵？",
+     "hint": "追问",
+     "keywords": [
+      "for what"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事B",
+     "en": "No—I got a 40% off coupon in the mail. And then when I went to use the coupon code—it wouldn't work. So anyway—I threw the coupon away.",
+     "zh": "不是，我收到六折券，用的时候不能用。我就把券扔了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Oh—I mean—did you have a screenshot, like the conversation you have with—the customer support? I'm sure they should have honored that.",
+     "zh": "你有和客服对话的截图吗？他们肯定该兑现的。",
+     "hint": "共情+确认细节",
+     "keywords": [
+      "screenshot",
+      "customer support",
+      "honored"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事B",
+     "en": "Yeah—I googled it after the fact, and they don't have a good track record for honoring things like that.",
+     "zh": "我事后查了，他们兑现这类事口碑不好。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "What you should do is—instead of throwing that coupon away—you should burn it. Take a video of it—upload it to TikTok—and just talk about the story of you getting scammed by them.",
+     "zh": "你该把券烧了，拍视频发 TikTok，讲你被坑的故事。",
+     "hint": "给建议",
+     "keywords": [
+      "burn it",
+      "TikTok",
+      "scammed"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事B",
+     "en": "Yeah—that's a better idea.",
+     "zh": "对，这主意更好。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "My friend did something similar to that—she had a tweet on Twitter go viral. And so every year she gets two free tickets.",
+     "zh": "我朋友干过类似的事，推文火了，现在每年拿两张免费票。",
+     "hint": "举例佐证",
+     "keywords": [
+      "similar",
+      "go viral",
+      "free tickets"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事C",
+     "en": "That could be you—the parking permit.",
+     "zh": "你也可以啊——停车证。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I know, right? Well—at least you got your groceries?",
+     "zh": "可不是嘛！好吧，至少菜到手了？",
+     "hint": "找积极面收尾",
+     "keywords": [
+      "I know, right",
+      "at least"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "boss-1on1-pet-update",
+   "title": "和老板1:1聊近况：宠物治疗",
+   "scene": "smalltalk-boss",
+   "source": "职场英文实战！和老板1:1 Small Talk近况",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Yeah—how's Burger doing?",
+     "zh": "Burger 怎么样了？"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "She's doing good. Her incision site has been getting a lot better. They gave us some ointment—and yeah—that's gotten a lot better.",
+     "zh": "她挺好的，伤口好多了。医生给了药膏，已经好多了。",
+     "hint": "先说好消息",
+     "keywords": [
+      "doing good",
+      "a lot better"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "But the problem is—they won't be able to perform another surgery. So the only next step—or the recommended next step—is going to be radiation.",
+     "zh": "但问题是不能再手术了，建议的下一步是放疗。",
+     "hint": "说明问题和下一步",
+     "keywords": [
+      "the problem is",
+      "next step",
+      "radiation"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "We are a little concerned about just the frequency. So we'll just have to see—the logistics is something that we have to figure out as well.",
+     "zh": "我们有点担心频率，只能再看，后勤安排也得想办法。",
+     "hint": "表达担忧",
+     "keywords": [
+      "concerned",
+      "frequency",
+      "logistics"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Oh dude—that's a lot of stuff. I'm sorry you got to deal with that.",
+     "zh": "哎，事真多，很抱歉你得处理这些。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—like I said—the good thing is right now she seems okay. She's in good spirit. We'd better do it sooner than later before it spreads.",
+     "zh": "好在现在她看着还好，精神不错。我们最好趁扩散前尽早做。",
+     "hint": "积极回应",
+     "keywords": [
+      "good thing",
+      "good spirit",
+      "sooner than later"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Yeah—definitely—for sure. Costly too—I mean—every day anesthesiology...",
+     "zh": "肯定的，也很贵吧，每天麻醉……"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Fortunately—we have pet insurance.",
+     "zh": "幸好我们有宠物保险。",
+     "hint": "回应费用",
+     "keywords": [
+      "fortunately",
+      "pet insurance"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Oh good—good.",
+     "zh": "那就好。"
+    }
+   ]
+  },
+  {
+   "id": "complaint-to-boss-part1",
+   "title": "同事告状后找老板：陈述立场",
+   "scene": "conflict",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "It wasn't like a big deal, but I just wanted to make sure I understand exactly what he is thinking. And I feel like I've been very respectful to the team.",
+     "zh": "不算大事，只是想弄清他的想法。我觉得我一直很尊重团队。",
+     "hint": "弱化冲突+表态",
+     "keywords": [
+      "not a big deal",
+      "understand",
+      "respectful"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "If there is any constructive criticism or feedback—I'm definitely open to hearing him out. I mean—if this all comes down to feelings—then there is no way I can control that because it's very abstract.",
+     "zh": "有建设性反馈我很愿意听，但如果全是感受，我没法控制。",
+     "hint": "区分事实与感受",
+     "keywords": [
+      "constructive criticism",
+      "hearing him out",
+      "comes down to feelings"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "I know what you mean. It's like walking on eggshells and I don't know when I pissed him off.",
+     "zh": "我懂，就像如履薄冰，不知道什么时候惹到他了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Okay—yeah—'cause I know you guys are good friends. So you probably figure each other out pretty fast.",
+     "zh": "嗯，我知道你们是好朋友，应该很了解彼此。",
+     "hint": "点出老板与对方关系",
+     "keywords": [
+      "good friends",
+      "figure each other out"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I definitely want to be professional. So work-wise I think we're good. But I definitely wanna make sure there is a clear path forward working with him.",
+     "zh": "我想保持专业，工作上没问题，但想确保和他合作有清晰方向。",
+     "hint": "工作没问题但要方向",
+     "keywords": [
+      "professional",
+      "work-wise",
+      "clear path forward"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "There is a pattern of him getting pissed off—but there's no pattern of understanding why that is. So that's what I'm trying to get to the bottom of.",
+     "zh": "他生气有规律，原因却没规律，这是我想搞清楚的。",
+     "hint": "点出 pattern",
+     "keywords": [
+      "pattern",
+      "get to the bottom of"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "If you have trouble figuring him out as a friend—I don't know how I can figure him out as a coworker.",
+     "zh": "你作为朋友都搞不懂他，我作为同事更难。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "And I'm hopeful—I want to be able to work with him. Just because we're on the same team and I do see us working together in the future.",
+     "zh": "我还是乐观的，想和他合作，毕竟同一团队，以后还要一起干。",
+     "hint": "积极收尾",
+     "keywords": [
+      "hopeful",
+      "same team",
+      "working together"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "complaint-to-boss-part2",
+   "title": "同事告状后找老板：讲清冲突经过",
+   "scene": "conflict",
+   "source": "职场英文实战！同事又告我状了，如何应对🙃",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "The best thing that you can do is just try and be as transparent as you can with the communication—in the group.",
+     "zh": "你能做的最好的就是在群里沟通尽量透明。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—absolutely. And I don't think I'm doing anything differently than any of them—and I'm treating everyone like the same. Which is why I'm surprised when it comes to some of the feedback.",
+     "zh": "完全同意。我对大家都一样，所以对某些反馈很意外。",
+     "hint": "说明一视同仁",
+     "keywords": [
+      "treating everyone",
+      "surprised",
+      "feedback"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "So I just asked—is there anyone on the ops team that I can talk to to better understand that? And that's where he got offended because he felt like I was challenging him.",
+     "zh": "我只是问运营团队有谁可以聊，他就觉得我在挑战他，被冒犯了。",
+     "hint": "陈述事实经过",
+     "keywords": [
+      "ops team",
+      "better understand",
+      "offended"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "And my point wasn't to prove him wrong—right? That wasn't the point. The point was to make a better product.",
+     "zh": "我的目的不是证明他错，是把产品做好。",
+     "hint": "澄清意图",
+     "keywords": [
+      "prove him wrong",
+      "better product"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I scheduled a call along with him. And I apologized—because I was letting him know that my intention was not to challenge you. My intention was just to understand the product better.",
+     "zh": "我约了他通话并道歉，说明本意不是挑战他，只是想了解产品。",
+     "hint": "讲道歉经过",
+     "keywords": [
+      "scheduled a call",
+      "apologized",
+      "intention"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Which is why I thought we had put everything behind us. Then there was the second time. And then there's the third time. So I just don't know what to do anymore.",
+     "zh": "所以我以为翻篇了，结果又有第二次、第三次，我不知道该怎么办了。",
+     "hint": "请老板帮忙",
+     "keywords": [
+      "put everything behind us",
+      "third time",
+      "don't know what to do"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Well—you did what you needed to do.",
+     "zh": "你该做的都做了。"
+    }
+   ]
+  },
+  {
+   "id": "weather-then-demo",
+   "title": "会前聊天气→项目展示开场",
+   "scene": "exec-report",
+   "source": "职场英文实战！在小组会议做项目展示",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Jay Chen—how are you doing today sir?",
+     "zh": "Jay，今天怎么样？",
+     "hint": "点名问候",
+     "keywords": [
+      "how are you doing"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Jay",
+     "en": "Doing good, my man.",
+     "zh": "挺好的兄弟。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Dude—it's chilly. It's chilly here in LA. It's like cloudy—it looks like it's gonna rain—but it doesn't rain. It's kind of stuck in between.",
+     "zh": "洛杉矶好冷，阴天像要下雨又不下，卡在中间。",
+     "hint": "聊天气",
+     "keywords": [
+      "chilly",
+      "cloudy",
+      "stuck in between"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Jay",
+     "en": "That's the worst, 'cause I actually enjoy and love the rain because we don't get it as often here in California.",
+     "zh": "最糟了，我其实很喜欢下雨，加州难得下。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—that makes sense. Well—if it was 70 and sunny—you'd wanna be outside and not working.",
+     "zh": "有道理。要是 70 度晴天你就想出去不工作了。",
+     "hint": "接话",
+     "keywords": [
+      "makes sense",
+      "sunny",
+      "not working"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Jay",
+     "en": "I don't want to work regardless.",
+     "zh": "反正我怎样都不想工作。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "You just wanna be cozy. Tuck yourself in the bed—curl up with a blankie.",
+     "zh": "就想窝在床上裹毯子。",
+     "hint": "附和",
+     "keywords": [
+      "cozy",
+      "curl up"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "So I think many of you probably have seen the announcement that the recent integration has finally went live. I wanted to show you guys exactly what that user experience looks like—and also dig into some data as well.",
+     "zh": "很多人应该看到公告了，集成终于上线。我想展示一下用户体验，也看看数据。",
+     "hint": "项目展示开场",
+     "keywords": [
+      "announcement",
+      "went live",
+      "user experience",
+      "data"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "So let me go ahead and share my screen. Alrighty—is everybody able to see this?",
+     "zh": "我来共享屏幕。大家都能看到吗？",
+     "hint": "共享屏幕确认",
+     "keywords": [
+      "share my screen",
+      "able to see"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Put all those things in one dashboard—it's easier to point folks to.",
+     "zh": "都放一个 dashboard 里，方便指给大家看。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Yeah—it's great—a hundred percent. Learn something new today.",
+     "zh": "对，百分百，今天又学到新东西。",
+     "hint": "谦虚收尾",
+     "keywords": [
+      "a hundred percent",
+      "learn something new"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "office-traffic-lights-park",
+   "title": "线下办公室闲聊：交通、灯、公园",
+   "scene": "smalltalk-coworker",
+   "source": "生活英文实战！办公室和同事能聊什么",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "I do like the fact that there's no traffic. Which is nothing compared to LA. LA—you're in traffic all day, every day.",
+     "zh": "我挺喜欢这不堵车的，跟洛杉矶比不算啥，那边天天堵。",
+     "hint": "交通话题开场",
+     "keywords": [
+      "no traffic",
+      "nothing compared to"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Occasionally—if you're commuting from Detroit to Ann Arbor at 5 p.m.—you'll hit stop-and-go traffic for 10 to 15 minutes.",
+     "zh": "偶尔下午五点从底特律去安娜堡会堵十几分钟。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Right—if people are not used to traffic—then it is still traffic, right? A traffic is traffic. It's just depending on who you're comparing yourself to.",
+     "zh": "对，不习惯的人觉得也是堵。堵就是堵，看跟谁比。",
+     "hint": "认可对方",
+     "keywords": [
+      "traffic is traffic",
+      "comparing"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Oh by the way—why did those lights just turn off? I thought we were just getting kicked out.",
+     "zh": "对了，灯怎么灭了？我以为我们要被赶走了。",
+     "hint": "从眼前事开话题",
+     "keywords": [
+      "by the way",
+      "lights",
+      "kicked out"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "My husband says: 'Oh—it just got sexier in here.'",
+     "zh": "我老公会说：哦，这里变性感了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "That's funny—I like your husband. Do you know what's going on with the park that's close to the office?",
+     "zh": "好笑，喜欢你老公。你知道办公室旁边公园在干嘛吗？",
+     "hint": "接梗再换话题",
+     "keywords": [
+      "I like your husband",
+      "what's going on",
+      "park"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "They're expanding the dog park. And a food kiosk in the center.",
+     "zh": "在扩建狗公园，中间还加个小吃亭。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Okay—yeah I'm just curious. But I'm guessing the sky's the limit—you know—there's always more you could do.",
+     "zh": "好奇而已，看来没上限，总能再做点什么。",
+     "hint": "收住话题",
+     "keywords": [
+      "curious",
+      "sky's the limit"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "First time I came here was like a Monday evening. I came here—everything was closed. I ended up going to—what is it called—Coney Island.",
+     "zh": "我第一次来是周一晚上，什么都关了，最后去了 Coney Island。",
+     "hint": "分享个人经历",
+     "keywords": [
+      "first time",
+      "everything was closed",
+      "ended up"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Coney Island—yeah—that was like the only place that was open. It's really cheap.",
+     "zh": "对，那几乎是唯一开着的，很便宜。"
+    }
+   ]
+  }
+ ]
+}

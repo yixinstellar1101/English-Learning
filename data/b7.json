@@ -1,0 +1,1747 @@
+{
+ "phrases": [
+  {
+   "en": "How's your Thursday?",
+   "zh": "你周四过得怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "把星期几放进问候里，比How are you更自然",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "It's been going pretty good so far. How was your day so far?",
+   "zh": "目前为止还挺好的。你今天过得怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "There's been a lot going on.",
+   "zh": "最近事情挺多的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "There's never a good time, I mean let's be honest.",
+   "zh": "说实话，永远没有合适的时机。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I am definitely a little sad that I couldn't make it this time.",
+   "zh": "这次没能去，我确实有点遗憾。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I personally do value in-person interaction, I think that always makes a huge difference.",
+   "zh": "我个人很看重面对面交流，觉得差别很大。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I also enjoy going to the office every once in a while.",
+   "zh": "我也喜欢偶尔去一下办公室。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "note": "every once in a while = 偶尔",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I'm definitely down for hybrid.",
+   "zh": "我完全可以接受混合办公。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "note": "down for sth = 愿意/赞成",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "Maybe I'm being a little too greedy.",
+   "zh": "也许我有点太贪心了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I think technically that's what we have, but I think it ends up being effectively more like two days.",
+   "zh": "名义上我们也是这样，但实际上更像是两天。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "It would be nice to have a mix.",
+   "zh": "两者结合会挺好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "Some conversations are a lot more natural when you're in the office.",
+   "zh": "有些对话在办公室里会自然得多。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "So it just really depends.",
+   "zh": "所以真的要看情况。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I get more done in less time at home.",
+   "zh": "在家我能用更少时间做更多事。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "other",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "Hundred percent.",
+   "zh": "百分之百同意。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "We were just talking about the differences of working fully remote and working at home and whatnot.",
+   "zh": "我们刚在聊完全远程和在家办公之类的区别。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "other",
+   "note": "有人新加入时帮他补上下文",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "Can you hear us?",
+   "zh": "你能听到我们吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "I've done that where you had to be in two meetings and you just kind of switch back and forth.",
+   "zh": "我也干过同时开两个会、来回切换的事。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "respond",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "Oh, no worries.",
+   "zh": "哦，没关系。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Let me go ahead and share my screen.",
+   "zh": "我来共享一下屏幕。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "I think some people have already seen this, some people have not.",
+   "zh": "有些人可能已经看过了，有些还没有。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "I will dig in a little deeper, I'll show you guys what it is.",
+   "zh": "我会深入讲一下，给大家看看是什么。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Is everybody able to see it?",
+   "zh": "大家都能看到吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Just wanted to say kudos to him even though he's not here.",
+   "zh": "虽然他不在，还是想夸一下他。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "note": "展示前先感谢队友",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Overall, it still feels a little static.",
+   "zh": "总体来说还是有点死板。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "We're actually not leveraging or utilizing a lot of the information that we're collecting.",
+   "zh": "我们其实没有充分利用收集到的信息。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "I'll talk a little more about it in depth as well.",
+   "zh": "我稍后也会深入讲讲。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Something that I have already briefly touched on.",
+   "zh": "这是我前面已经简单提到过的。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "From a maintenance perspective, I think it's gonna become pretty resource intensive over time.",
+   "zh": "从维护角度看，长期会很耗资源。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "I don't know whether or not it's scalable.",
+   "zh": "我不确定它能不能扩展。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "This is something that I'm still hashing out with [person].",
+   "zh": "这点我还在和某人推敲。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "note": "hash out = 反复讨论敲定",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "By meeting the client where they are and routing them to the right place, we believe this will lead to an increase in engagement.",
+   "zh": "通过因人而异地服务客户、把他们引导到正确的地方，我们相信能提升参与度。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "No, you're all good.",
+   "zh": "没事，完全没问题。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "That's pretty much all I have.",
+   "zh": "我要讲的基本就这些。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Sorry, I know it's a lot of information and I went by really fast.",
+   "zh": "抱歉，信息量很大而且我讲得很快。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "Let me know if you guys have any questions.",
+   "zh": "大家有问题随时告诉我。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "From the front end to the back end, I think that's the TBD.",
+   "zh": "从前端到后端，这部分还待定。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "All those things can be built separately in parallel.",
+   "zh": "这些都可以分开并行开发。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "We just need to kind of hook up our product to one of these services.",
+   "zh": "我们只需要把产品接到这些服务上。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "You got a holiday Monday.",
+   "zh": "你周一放假呀。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "open",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "Pretty good, just a little scrambled today.",
+   "zh": "挺好的，就是今天有点手忙脚乱。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "It looks pretty nice outside.",
+   "zh": "外面看起来天气不错。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "open",
+   "note": "从对方镜头里的环境找话题",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "For sure. Look forward to it.",
+   "zh": "一定，期待哦。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "Do you guys still have the raccoon situation?",
+   "zh": "你们家浣熊的事还在吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "other",
+   "note": "延续上次聊过的话题，显得用心",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "Hopefully all is good with them.",
+   "zh": "希望它们一切都好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "Overall been doing good, but definitely a lot of side effects.",
+   "zh": "总体还好，但副作用确实不少。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "So now we're just waiting for that.",
+   "zh": "所以现在就等着了。",
+   "category": "life",
+   "scene": "smalltalk-boss",
+   "stage": "other",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "That is the hope.",
+   "zh": "希望如此。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "I think thirteen actually isn't that unlucky of a number.",
+   "zh": "我觉得13其实没那么不吉利。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "other",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "I probably have to look it up.",
+   "zh": "我可能得查一下。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "Alrighty, how about that?",
+   "zh": "好嘞，原来如此！",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "respond",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场"
+  },
+  {
+   "en": "How's everyone doing?",
+   "zh": "大家最近怎么样？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "How's everyone's deck coming along?",
+   "zh": "大家的slides进展如何？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "It's meant to be an async update.",
+   "zh": "这是一个异步更新（不用现场讲）。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "We just pretty much consolidate all of our updates into one deck.",
+   "zh": "我们把所有更新汇总到一个deck里。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "I don't know if that format works with everyone.",
+   "zh": "不知道这个格式大家是否都OK。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "I'll go ahead and drop the link in our chat.",
+   "zh": "我把链接发到群聊里。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "Just to see if this aligns with everyone's expectation.",
+   "zh": "看看是否符合大家的预期。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "Give me one sec.",
+   "zh": "稍等一下。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻"
+  },
+  {
+   "en": "This might be a little confusing for everybody on the call.",
+   "zh": "这对在场各位可能有点难懂。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "I would love for some engagement and some questions on this.",
+   "zh": "希望大家多参与、多提问。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "This is gonna take a team to build this.",
+   "zh": "这需要整个团队一起来做。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "I'm trying to talk about this in its simplest form.",
+   "zh": "我尽量用最简单的方式来讲。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "The way that we're currently kind of doing business is...",
+   "zh": "我们目前的做法是……",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "What is lacking is, we're unable to make changes in real time.",
+   "zh": "欠缺的是我们无法实时调整。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "Then on top of that, something that we're also not doing enough is...",
+   "zh": "除此之外，我们做得还不够的是……",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "Those things are not being surfaced to them earlier in the funnel.",
+   "zh": "这些没有在漏斗更早阶段展示给他们。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "Instead of offering a one-size-fits-all solution...",
+   "zh": "与其提供一刀切的方案……",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "decide",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "That's kind of like the gist of the story. I wanted to pause for any questions that the team might have.",
+   "zh": "大致就是这样。我先停一下，看大家有没有问题。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "Yep, absolutely.",
+   "zh": "对，完全是。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "We're also starting with the smaller and the easier components.",
+   "zh": "我们也从更小更简单的模块开始。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "decide",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "These are the smaller components that don't require us to fully migrate off of the current infrastructure.",
+   "zh": "这些小模块不需要我们完全迁出现有架构。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "That might also kind of change the direction in how we're approaching this.",
+   "zh": "这也可能改变我们的推进方向。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "We also want to be able to iterate quickly and be able to adapt.",
+   "zh": "我们也希望能快速迭代、灵活调整。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "decide",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "There could potentially be changes on our roadmap.",
+   "zh": "路线图可能会有变化。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "What does everybody think? Any questions, comments, compliments?",
+   "zh": "大家怎么看？有问题、意见或夸奖吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "note": "compliments 是幽默收尾",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "I definitely appreciate it, I think there are a lot of ways we can collaborate.",
+   "zh": "非常感谢，我觉得我们有很多合作的方式。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "Speaking of zero-to-one products, back in twenty-nineteen, one of the biggest bets for [company] was...",
+   "zh": "说到从0到1的产品，2019年公司最大的赌注之一是……",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "open",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "We were running into two big issues.",
+   "zh": "我们遇到了两个大问题。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "risk",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "We were heavily behind our acquisition goals.",
+   "zh": "我们严重落后于收购目标。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "risk",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "We were facing a pretty heavy operational constraint.",
+   "zh": "我们面临相当大的运营瓶颈。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "risk",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "We had to come up with a solution where we were able to buy homes fast while also relieving that operational constraint.",
+   "zh": "我们得想出既能快速买房又能缓解运营瓶颈的方案。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "note": "STAR中的Task",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "I spent time with my engineering team to better understand architecture and the constraints we're dealing with.",
+   "zh": "我花时间和工程团队一起理解架构和限制。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "So we had to find a way to bypass it.",
+   "zh": "所以我们得想办法绕过它。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "decide",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "We landed on two key signals.",
+   "zh": "我们最终确定了两个关键信号。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "decide",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "I spoke with all the cross-functional stakeholders.",
+   "zh": "我和所有跨职能相关方都沟通了。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "We wanted to first build something, make sure it works, then we can move on and turn this into an iterative process.",
+   "zh": "我们想先做出来、确认可行，再变成迭代流程。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "decide",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "Some of the pushback I got was...",
+   "zh": "我收到的一些反对意见是……",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "risk",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "The upstream team was already dealing with competing priorities.",
+   "zh": "上游团队已经在应对多个相互竞争的优先事项。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "risk",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "To help them get up to speed quicker.",
+   "zh": "帮助他们更快上手。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "It would be more reasonable for us to take on some of the heavy lifting.",
+   "zh": "由我们承担一部分重活更合理。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "decide",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "Limiting the experiment to a smaller market first, just to limit the blast radius.",
+   "zh": "先把实验限制在小市场，控制影响范围。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "decide",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "Fast forward to about seven weeks later...",
+   "zh": "快进到大约七周后……",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "So everyone knew exactly how this will work before we went live.",
+   "zh": "这样上线前每个人都清楚怎么运作。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "As a result, we launched this project in a small pilot market to begin with.",
+   "zh": "结果是，我们先在一个小试点市场上线。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "update",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "After that worked, we also quickly scaled to additional markets.",
+   "zh": "成功之后，我们很快扩展到更多市场。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "update",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "This also opened the door to introducing additional types of inspection.",
+   "zh": "这也为引入更多验房方式打开了大门。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "update",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "That pretty much wraps up this project.",
+   "zh": "这个项目基本就讲到这儿。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "I know I've just spoken a lot, so I'm just gonna pause there and see if you guys have any questions for me.",
+   "zh": "我讲了很多，先停一下看看你们有没有问题。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "Let's make sure we're solving the right problem first.",
+   "zh": "先确认我们在解决对的问题。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "note": "对方急着给方案时用",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "What's the core issue we're trying to address here?",
+   "zh": "我们要解决的核心问题是什么？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "Before we go further, can we align on what success looks like for this?",
+   "zh": "继续之前，我们能先对齐一下成功的标准吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "decide",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "I wanna make sure we stay focused on the objective.",
+   "zh": "我想确保我们聚焦目标。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "Can we table this and come back to it?",
+   "zh": "这个能先放一放，之后再讨论吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "note": "美式 table = 搁置",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "Can we take a look at the data first before we move forward?",
+   "zh": "推进之前能先看看数据吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "I want to pressure-test that assumption a little.",
+   "zh": "我想对这个假设稍作检验。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "What are we basing that on?",
+   "zh": "我们的依据是什么？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "The numbers I'm seeing tell a slightly different story.",
+   "zh": "我看到的数据说明的情况有点不同。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "other",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "Can we reconcile that first?",
+   "zh": "我们能先把这个对齐吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "decide",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "Let's set a checkpoint. If I don't have an update by Thursday, ping me.",
+   "zh": "设个检查点吧，周四前我没更新就提醒我。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "decide",
+   "note": "应对频繁催促",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "I'd rather come to you with a clear recommendation than something half-baked.",
+   "zh": "我宁愿给你一个清晰的建议，而不是半成品。",
+   "category": "work",
+   "scene": "conflict",
+   "stage": "respond",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "I think this one should be a pretty easy meeting.",
+   "zh": "我觉得这个会应该挺轻松的。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Just very quickly, wanted to kind of walk through what are some of the goals that we're trying to achieve with this project.",
+   "zh": "快速过一下这个项目要达成的目标。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "I think a lot of us are already pretty much aligned, so maybe we don't have to go into the specifics.",
+   "zh": "大家基本已经对齐了，可能不用讲细节。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Then on top of that, just talking about ownership and checkpoint.",
+   "zh": "另外再聊一下负责人和检查节点。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "I'll go ahead and just kick it off.",
+   "zh": "那我就开始了。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Feel free to do whatever is easier for you.",
+   "zh": "怎么方便怎么来。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Just to catch the group up...",
+   "zh": "给大家同步一下……",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "We think there was just some confusion there.",
+   "zh": "我们觉得那里只是有些误会。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "So from a current status perspective, we've completed the interstitial.",
+   "zh": "从当前状态看，插屏页已经完成。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "So going forward, from an ownership perspective...",
+   "zh": "那么接下来从负责人的角度……",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "As a group, we can figure that out.",
+   "zh": "我们可以一起商量决定。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "I'm more than happy to, but just want to make sure that aligns with whatever [boss] has in mind.",
+   "zh": "我很乐意，但想确认这和老板的想法一致。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "respond",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Sounds good to everybody?",
+   "zh": "大家都同意吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Is there any unresolved questions or concerns from the team?",
+   "zh": "团队还有没解决的问题或顾虑吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Maybe I'm just overlooking it.",
+   "zh": "也许是我漏看了。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "other",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "From a design perspective, it should be pretty straightforward.",
+   "zh": "从设计角度看应该很简单。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "The other thing that I wanted to also quickly touch on is...",
+   "zh": "另外我还想快速提一下……",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "Let me go ahead and share that thread with you guys.",
+   "zh": "我把那个thread分享给大家。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  }
+ ],
+ "idioms": [
+  {
+   "en": "time flies",
+   "zh": "时间过得真快",
+   "example": "It's Thursday, time flies.",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "every once in a while",
+   "zh": "偶尔",
+   "example": "I also enjoy going to the office every once in a while.",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "down for (something)",
+   "zh": "愿意/赞成某事",
+   "example": "I'm definitely down for hybrid.",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "crack down on",
+   "zh": "严格管控",
+   "example": "Google's cracking down on their work-from-home policy.",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "water cooler conversation",
+   "zh": "茶水间闲聊",
+   "example": "Like a water cooler conversation or when you're in the kitchen with someone.",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "heads down",
+   "zh": "埋头做事",
+   "example": "Looks like he's heads down looking at something.",
+   "source": "职场英文实战！等同事开会Small Talk"
+  },
+  {
+   "en": "cool beans",
+   "zh": "好嘞/太棒了（俏皮）",
+   "example": "Cool beans, all right, let me go ahead and share my screen.",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "kudos to (someone)",
+   "zh": "功劳归于某人/点赞",
+   "example": "Just wanted to say kudos to him even though he's not here.",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "hash out",
+   "zh": "反复讨论敲定",
+   "example": "This is something that I'm still hashing out with [person].",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "meet (someone) where they are",
+   "zh": "从对方的实际情况出发",
+   "example": "Making sure we're kind of meeting them wherever they are.",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "hook up (A) to (B)",
+   "zh": "把A接入B",
+   "example": "We just need to kind of hook up our product to one of these services.",
+   "source": "职场英文实战！和我一起开会吧💪🧑‍💻"
+  },
+  {
+   "en": "one-size-fits-all",
+   "zh": "一刀切",
+   "example": "Instead of offering like a one-size-fits-all solution...",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "the gist",
+   "zh": "要点/大意",
+   "example": "That's kind of like the gist of the story.",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "nail it",
+   "zh": "做得完美",
+   "example": "None, you nailed it, just kidding.",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "marry (A) with (B)",
+   "zh": "把A和B结合",
+   "example": "Marrying that with the layers of things that we're trying to add in.",
+   "source": "职场英文实战！和各部门同步新的project💻"
+  },
+  {
+   "en": "one of the biggest bets",
+   "zh": "最大的押注之一",
+   "example": "One of the biggest bets for [company] was to buy houses ourselves.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "land on",
+   "zh": "最终确定",
+   "example": "We landed on two key signals.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "hacky solution",
+   "zh": "临时/取巧的方案",
+   "example": "We landed on a hacky solution.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "get up to speed",
+   "zh": "跟上进度/上手",
+   "example": "To help them get up to speed quicker.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "heavy lifting",
+   "zh": "最费力的部分",
+   "example": "Take on some of the heavy lifting.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "limit the blast radius",
+   "zh": "控制影响范围",
+   "example": "Just to limit the blast radius.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "war room",
+   "zh": "作战室（集中攻坚）",
+   "example": "I scheduled a war room testing with all cross-functional stakeholders.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "open the door to",
+   "zh": "为……开辟可能",
+   "example": "This also opened the door to introducing additional types of inspection.",
+   "source": "北美公司面试！CEO让我介绍一个从0到1项目💼"
+  },
+  {
+   "en": "table (something)",
+   "zh": "搁置某议题",
+   "example": "Can we table this and come back to it?",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "pressure-test",
+   "zh": "严格检验",
+   "example": "I want to pressure-test that assumption a little.",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "half-baked",
+   "zh": "不成熟的/半成品",
+   "example": "I'd rather come to you with a clear recommendation than something half-baked.",
+   "source": "如何在职场上优雅地让人\"闭嘴\"😉🧏🏻"
+  },
+  {
+   "en": "kick it off",
+   "zh": "开始",
+   "example": "I'll go ahead and just kick it off.",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  },
+  {
+   "en": "catch (someone) up",
+   "zh": "给某人补上进度",
+   "example": "Just to catch the group up...",
+   "source": "职场英文实战！工作无缝丝滑交接💻"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "b7-premeeting-remote-hybrid",
+   "title": "会前闲聊：远程还是混合办公",
+   "scene": "smalltalk-premeeting",
+   "source": "职场英文实战！等同事开会Small Talk",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Hi. How's your Thursday?",
+     "zh": "嗨，周四过得怎么样？",
+     "hint": "打招呼并问对方今天过得如何",
+     "keywords": [
+      "Thursday",
+      "how's"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "It's Thursday, time flies.",
+     "zh": "已经周四了，时间过得真快。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "It's been going pretty good so far. How was your day so far?",
+     "zh": "目前还不错。你今天怎么样？",
+     "hint": "说自己还不错，再反问",
+     "keywords": [
+      "pretty good",
+      "so far"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "Good, we had a whole bunch of big meetings this week. I need time to do work.",
+     "zh": "挺好，这周大会一堆，我需要时间干活。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Yeah, there's been a lot going on, with the offsite, vertical meetings, everyone getting together. Which is great, and there's never a good time, I mean let's be honest.",
+     "zh": "是啊，最近事情很多，团建、部门会。挺好的，但说实话永远没有合适时机。",
+     "hint": "认同最近事多，但说没有完美时机",
+     "keywords": [
+      "a lot going on",
+      "never a good time"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "Yeah, exactly.",
+     "zh": "对，没错。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I am definitely a little sad that I couldn't make it this time. But in the meantime, it's always nice to be able to work from home and stay away from chaos.",
+     "zh": "这次没去成有点遗憾。不过在家办公、远离混乱也挺好。",
+     "hint": "表达没去成的遗憾+在家办公的好处",
+     "keywords": [
+      "couldn't make it",
+      "work from home"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "I know, I don't miss not going into the office.",
+     "zh": "我懂，不过我其实还挺想去办公室的。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I personally do value in-person interaction. But if I do have an office that's less than 15 minutes away from me, I'm definitely down for hybrid.",
+     "zh": "我很看重面对面交流。如果办公室在15分钟以内，我完全接受混合办公。",
+     "hint": "重视面对面；通勤近就接受hybrid",
+     "keywords": [
+      "in-person",
+      "down for hybrid"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "Google's cracking down on their work-from-home policy. Going to hard hybrid, three scheduled days a week.",
+     "zh": "Google在收紧远程政策，改成每周三天强制到岗。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I think technically that's what we have, but I think it ends up being effectively more like two days.",
+     "zh": "我们名义上也是，但实际更像两天。",
+     "hint": "说名义上一样但实际只有两天",
+     "keywords": [
+      "technically",
+      "effectively",
+      "two days"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "I get more done in less time at home, but I do miss some of the more casual...",
+     "zh": "在家效率更高，但确实怀念那些随意的交流……"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I do feel like some conversations are a lot more natural when you're in the office, like a water cooler conversation. So it just really depends.",
+     "zh": "有些对话在办公室确实更自然，比如茶水间闲聊。所以真的看情况。",
+     "hint": "办公室聊天更自然，比如茶水间；看情况",
+     "keywords": [
+      "natural",
+      "water cooler",
+      "depends"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b7-boss-1on1-smalltalk",
+   "title": "和老板1:1闲聊：浣熊、狗狗和幸运数字",
+   "scene": "smalltalk-boss",
+   "source": "职场英文实战！和老板1:1 Small Talk不冷场",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Oh yeah, you got a holiday Monday, dude.",
+     "zh": "对了，你周一放假哦。",
+     "hint": "提醒老板周一放假",
+     "keywords": [
+      "holiday",
+      "Monday"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "Oh, you're right, I almost forgot. Yes, long weekend.",
+     "zh": "对哦，差点忘了。长周末。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "It looks pretty nice outside.",
+     "zh": "外面看起来天气不错。",
+     "hint": "从老板背景夸天气",
+     "keywords": [
+      "nice",
+      "outside"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "One of these days when you're in Detroit, I'll have you over to my house.",
+     "zh": "哪天你来底特律，请你来我家。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Yeah, for sure. Look forward to it.",
+     "zh": "一定，期待！",
+     "hint": "答应并表示期待",
+     "keywords": [
+      "for sure",
+      "look forward"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Do you guys still have the raccoon situation?",
+     "zh": "你家浣熊的事还在吗？",
+     "hint": "追问上次聊的浣熊问题",
+     "keywords": [
+      "still",
+      "raccoon situation"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "No, we fixed that one. We moved the babies over to exactly where we dropped her off, and hopefully she found them.",
+     "zh": "解决了。我们把小浣熊送到放走妈妈的地方，希望她找到了。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Okay. Hopefully all is good with them in the new wooded area.",
+     "zh": "好的，希望它们在新树林里一切都好。",
+     "hint": "祝愿它们一切安好",
+     "keywords": [
+      "hopefully",
+      "all is good"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "She's gonna be a lot better off without the cancer. Hopefully she goes fully into remission.",
+     "zh": "没了癌症她会好很多，希望完全缓解。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Yeah, that is the hope. She's turning thirteen in August.",
+     "zh": "是啊，希望如此。她八月满13岁。",
+     "hint": "附和希望，并说狗狗快13岁了",
+     "keywords": [
+      "the hope",
+      "turning thirteen"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "Lucky number thirteen? Here in the US, some elevators don't even have floor thirteen.",
+     "zh": "幸运数字13？在美国有的电梯都没有13楼。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I think thirteen actually isn't that unlucky of a number. It's not unlucky in Asia. People like to pick six or eight.",
+     "zh": "13其实没那么不吉利，在亚洲不算。大家喜欢6和8。",
+     "hint": "说13在亚洲不算不吉利，大家喜欢6和8",
+     "keywords": [
+      "unlucky",
+      "Asia",
+      "six or eight"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "Why six though? I don't understand.",
+     "zh": "为什么是6？我不太懂。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I know eight, but six is just another number. I probably have to look it up.",
+     "zh": "8我知道，6就不太清楚了，我得查一下。",
+     "hint": "承认不知道，说得查一下",
+     "keywords": [
+      "look it up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b7-host-async-deck",
+   "title": "主持会议：对齐汇报deck格式",
+   "scene": "meeting-host",
+   "source": "职场英文实战！主持会议，对齐颗粒度🧑‍💻",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "How's everyone doing?",
+     "zh": "大家怎么样？",
+     "hint": "开场问候大家",
+     "keywords": [
+      "everyone",
+      "doing"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "I'm good, things are going.",
+     "zh": "还行，事情在推进。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "How's everyone's deck coming along, like the content?",
+     "zh": "大家的deck内容进展如何？",
+     "hint": "问大家slides进度",
+     "keywords": [
+      "deck",
+      "coming along"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "Haven't started. When do we have to present it, is the question.",
+     "zh": "还没开始。问题是什么时候要讲？"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I don't think we're gonna present it. It's meant to be an async update, so we just pretty much consolidate all of our updates into one deck, and it gets shared with [VP].",
+     "zh": "不用讲。这是异步更新，汇总到一个deck发给VP就行。",
+     "hint": "说明不用现场讲，是异步汇总给VP",
+     "keywords": [
+      "async update",
+      "consolidate",
+      "one deck"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "Have you dropped a new one that we're all consolidating in?",
+     "zh": "你有发一个新的汇总文档吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I was actually just working on it. But I don't know if that format works with everyone. I'll go ahead and drop the link in our chat.",
+     "zh": "正在弄。不确定格式大家是否OK，我先把链接发群里。",
+     "hint": "说正在做，不确定格式，发链接到群",
+     "keywords": [
+      "format",
+      "drop the link",
+      "chat"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I was also gonna talk through it during this meeting, just to see if this aligns with everyone's expectation.",
+     "zh": "我也打算会上过一遍，看是否符合大家预期。",
+     "hint": "说会上过一遍确认预期",
+     "keywords": [
+      "talk through",
+      "aligns",
+      "expectation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b7-project-sync-feedback",
+   "title": "跨部门同步新项目并收集反馈",
+   "scene": "meeting-host",
+   "source": "职场英文实战！和各部门同步新的project💻",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "This might be a little confusing for everybody on the call. I would love for some engagement and some questions on this. This is gonna take a team to build this.",
+     "zh": "这可能有点难懂，希望大家多参与提问。这需要团队一起做。",
+     "hint": "开场降低门槛，鼓励提问",
+     "keywords": [
+      "confusing",
+      "engagement",
+      "team"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "That's kind of like the gist of the story. I wanted to pause for any questions that the team might have.",
+     "zh": "大概就是这样，我停一下看大家有没有问题。",
+     "hint": "总结要点，暂停收问题",
+     "keywords": [
+      "gist",
+      "pause",
+      "questions"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "None, you nailed it, just kidding.",
+     "zh": "没有，你讲得太完美了，开玩笑。"
+    },
+    {
+     "speaker": "other",
+     "role": "Boss",
+     "en": "It's pretty much taking what we've learned over the last year with LaunchPad, marrying that with the layers of things that we're trying to add in. There's some potential here to make LaunchPad a lot smarter.",
+     "zh": "就是把过去一年在LaunchPad的经验和新功能结合起来，有潜力让它更智能。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Yep, absolutely. As we make progress on this project, we're also starting with the smaller and the easier components.",
+     "zh": "完全是。推进中我们也会从小而简单的模块开始。",
+     "hint": "认同老板，补充从小模块开始",
+     "keywords": [
+      "absolutely",
+      "smaller",
+      "components"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "While we're trying to build a roadmap, we also want to be able to iterate quickly and be able to adapt. What does everybody think? Any questions, comments, compliments?",
+     "zh": "做路线图的同时也要快速迭代适应。大家怎么看？有问题、意见或夸奖吗？",
+     "hint": "强调迭代，再次邀请反馈",
+     "keywords": [
+      "iterate",
+      "adapt",
+      "questions"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "I'll jump in and compliment. I think that sounds amazing. I am excited to see you build this.",
+     "zh": "我来夸一下，听起来很棒，期待你做出来。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Yeah, definitely appreciate it. I think there are a lot of ways we can collaborate.",
+     "zh": "非常感谢，我们有很多合作机会。",
+     "hint": "感谢并提出合作",
+     "keywords": [
+      "appreciate",
+      "collaborate"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "b7-handover-meeting",
+   "title": "项目交接会：同步现状与确定负责人",
+   "scene": "meeting-host",
+   "source": "职场英文实战！工作无缝丝滑交接💻",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "I think this one should be a pretty easy meeting because a lot of you have been pretty close to the project. Just talking about the current status, some of the recent decisions, then ownership and checkpoint. I'll go ahead and just kick it off.",
+     "zh": "这个会应该挺轻松，大家都很了解项目。聊现状、近期决定、负责人和检查点。我开始了。",
+     "hint": "说会议轻松，列议程并开始",
+     "keywords": [
+      "easy meeting",
+      "ownership",
+      "kick it off"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Just to catch the group up, I had asked last week [designer] to mix the designs for all three on-ramps. We think there was just some confusion there.",
+     "zh": "同步一下，上周我请设计师整合三个入口的设计，当时有些误会。",
+     "hint": "同步设计进展和误会",
+     "keywords": [
+      "catch the group up",
+      "confusion"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "I think they were pretty much caught up yesterday, after starting that quick thread in the channel.",
+     "zh": "昨天在频道里开了个thread之后，他们基本跟上了。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "So from a current status perspective, we've completed the interstitial.",
+     "zh": "从现状看，插屏页已完成。",
+     "hint": "汇报插屏页完成",
+     "keywords": [
+      "current status",
+      "completed"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "So going forward, from an ownership perspective, I don't know if [Name] would be the person to officially take over the project.",
+     "zh": "接下来负责人方面，不知道某人是否正式接手。",
+     "hint": "提出谁来正式接手",
+     "keywords": [
+      "going forward",
+      "ownership",
+      "take over"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "As a group, we can figure that out. I'm more than happy to, but just want to make sure that aligns with whatever [boss] has in mind.",
+     "zh": "我们一起商量吧。我很乐意，但要确认和老板想法一致。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Cool, all right, sounds good to everybody? Is there any unresolved questions or concerns from the team?",
+     "zh": "好，大家都同意吗？团队还有未解决的问题或顾虑吗？",
+     "hint": "确认共识，询问遗留问题",
+     "keywords": [
+      "sounds good",
+      "unresolved",
+      "concerns"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "Do we have a design doc for the updated headlines for the PII?",
+     "zh": "PII页面的新标题有设计文档吗？"
+    },
+    {
+     "speaker": "other",
+     "role": "Colleague",
+     "en": "I remember there being a ticket for the design team. From a design perspective, it should be pretty straightforward.",
+     "zh": "记得给设计团队开过ticket，设计上应该很简单。"
+    },
+    {
+     "speaker": "me",
+     "role": "Jason",
+     "en": "Okay, the other thing that I wanted to also quickly touch on is a quick discussion with the ops team regarding our rollout plan. Let me go ahead and share that thread with you guys.",
+     "zh": "好，我还想快速提一下和运营团队关于上线计划的讨论，我把thread分享给大家。",
+     "hint": "转到上线计划，分享thread",
+     "keywords": [
+      "touch on",
+      "rollout plan",
+      "thread"
+     ]
+    }
+   ]
+  }
+ ]
+}

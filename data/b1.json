@@ -1,0 +1,1376 @@
+{
+ "phrases": [
+  {
+   "en": "Give me three words that you think describe you best.",
+   "zh": "给我三个最能形容你的词。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I think the first word would be kind.",
+   "zh": "我想第一个词是善良。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I'm a big believer — just being a kind person, no matter what.",
+   "zh": "我非常相信，无论如何都要做个善良的人。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "note": "I'm a big believer... 表达个人信念",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I see myself as a real energetic and living person, which you can probably see by the way I talk, right?",
+   "zh": "我觉得自己很有活力，从我说话方式你大概就能看出来。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I think this is actually quite helpful when it comes to being a product manager.",
+   "zh": "我觉得这一点在做产品经理时很有帮助。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "note": "when it comes to... 说到…方面",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I've gotten a lot of feedback from the VPs, from senior leaders that...",
+   "zh": "我从VP和高层那里得到很多反馈说…",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I'm definitely a funny person where I have a strong sense of humor.",
+   "zh": "我绝对是个有趣的人，很有幽默感。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I tend to look things in more of a positive light.",
+   "zh": "我倾向于从积极的角度看问题。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "This is always something that keeps me going.",
+   "zh": "这一直是支撑我前进的东西。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "Does that make sense?",
+   "zh": "这样说合理吗？/ 能理解吗？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "Yeah, I think that's fair.",
+   "zh": "嗯，我觉得挺合理的。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "Let's see if you guys get excited about each other, and then we'll go from there.",
+   "zh": "看看你们彼此是否来电，然后再说下一步。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "I will circle back with you.",
+   "zh": "我会再跟你跟进。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "We are in the holiday mode, you know, things are slowing down.",
+   "zh": "现在是假期模式，事情都慢下来了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "other",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "Let's plan on me circling back with you by Friday with an update.",
+   "zh": "那就定我周五前回来跟你同步进展。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "Thank you so much for getting up early to chat, it was very nice meeting you.",
+   "zh": "非常感谢你早起来聊，很高兴认识你。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "Likewise, thanks for staying up and have a good time.",
+   "zh": "我也是，谢谢你熬夜，祝愉快。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "What would you say are your greatest strengths?",
+   "zh": "你觉得你最大的优势是什么？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "That's a really good question. Can you give me a moment to think about this real quick?",
+   "zh": "好问题，能给我一点时间想一下吗？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "note": "面试中争取思考时间",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "For me, I would say I am resilient, scrappy, and analytical.",
+   "zh": "我会说我有韧性、能想办法、善于分析。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "As a PM, we're constantly dealing with ambiguity, shifting priorities, and different opinions across teams.",
+   "zh": "作为PM，我们一直在应对模糊性、不断变化的优先级和跨团队的不同意见。",
+   "category": "work",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "I'm able to stay grounded in those moments, and I don't get thrown off easily.",
+   "zh": "在那种时候我能保持冷静，不容易被打乱。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "I try to bring the team back to the goal, clarify what we're solving for, and keep people moving forward.",
+   "zh": "我会把团队拉回目标，明确我们要解决什么，推动大家前进。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "My role was to pretty much help turn those ideas into clear experiments.",
+   "zh": "我的角色基本上是把这些想法变成清晰的实验。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "There's almost always more we want to do than the resources we have.",
+   "zh": "想做的事几乎总是比资源多。",
+   "category": "work",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "I am comfortable working within constraints, getting creative and finding practical ways to make progress.",
+   "zh": "我习惯在限制条件下工作，发挥创意找到务实的推进方法。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "I had to help the team prioritize the highest impact areas and make clear tradeoffs.",
+   "zh": "我需要帮团队优先处理影响最大的领域并做出明确取舍。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "decide",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "We could improve activation without waiting for a perfect solution.",
+   "zh": "我们无需等待完美方案就能提升激活率。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "update",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "That kind of segue into my third strength, which is that I'm very analytical and data-driven.",
+   "zh": "这正好引出我的第三个优势：善于分析、数据驱动。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "note": "segue 自然过渡",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "I use data to bring clarity, align the team, and push decisions forward.",
+   "zh": "我用数据带来清晰度、对齐团队、推动决策。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "decide",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "So we can make decisions based on facts and real numbers instead of just opinions.",
+   "zh": "这样我们能基于事实和真实数据而不是观点来决策。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "decide",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "I know I just rambled a lot, I'm just gonna pause here and see if you got any questions for me.",
+   "zh": "我知道我说了很多，先停一下，看看你有没有问题。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "note": "回答结尾把话轮交还面试官",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "Hello everyone, can you hear me okay?",
+   "zh": "大家好，能听清我说话吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "Give it a couple more minutes for others to join.",
+   "zh": "再等几分钟让其他人进来。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "While we wait, how's everyone's week going?",
+   "zh": "等的时候，大家这周过得怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "Looks like a few more folks are joining. Welcome, welcome. We'll get started in just a minute.",
+   "zh": "又有几位进来了，欢迎欢迎，我们马上开始。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "I think we've got most of the group, so let's go ahead and kick things off.",
+   "zh": "人基本到齐了，我们开始吧。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "Thank you all for making the time today. I know calendars are super packed, so I really appreciate it.",
+   "zh": "感谢大家抽时间，知道大家日程很满，非常感谢。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "For those who haven't met, I'm Jason. I'm on the product team.",
+   "zh": "给还不认识我的人介绍下，我是Jason，在产品团队。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "By the end of this call, we wanna be aligned on the launch timeline and clear on who owns what.",
+   "zh": "会议结束时，我们要在上线时间上达成一致，并明确分工。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "We have about 30 minutes and 3 items.",
+   "zh": "我们大约有30分钟，3个议题。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "And lastly, next steps and owners, so we all leave with clear action items.",
+   "zh": "最后是下一步和负责人，让大家带着明确的待办离开。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "I'll drop the agenda in the chat right now.",
+   "zh": "我现在把议程发到聊天框。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "Feel free to jump in anytime, or put questions in the chat if something needs a deeper dive.",
+   "zh": "随时可以插话，需要深入讨论的问题可以发在聊天里。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "We'll park it and take it offline so we stay on time.",
+   "zh": "我们先搁置，会后再聊，保证准时。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "Cool beans. Let's dive in. Sarah, wanna kick us off with the design update?",
+   "zh": "好嘞，开始吧。Sarah，你先讲讲设计进展？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "note": "Cool beans 口语化的“好的”",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "So what I'm hearing is the first draft is done with one open question on the timeline.",
+   "zh": "我理解的是初稿完成了，时间线上还有一个待定问题。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "note": "复述总结他人发言",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Marcus, I'll popcorn over to you for the next update.",
+   "zh": "Marcus，接下来轮到你更新。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "update",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Hey, sorry to jump in, Marcus. In the interest of time, could you wrap up in the next minute?",
+   "zh": "抱歉打断，考虑到时间，你能在一分钟内收尾吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "I think that's a really great point. But I don't want us to go down a rabbit hole.",
+   "zh": "这点很好，但我不想我们越聊越偏。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Let's put it in the parking lot and circle back after, so we stay on track.",
+   "zh": "先记到待议清单，之后再回来讨论，保持正轨。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Hey Dana, we haven't heard from ops yet. What's your take on this?",
+   "zh": "Dana，我们还没听运营的意见，你怎么看？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "I wanna make sure we hear everyone. Marcus, why don't you finish your thought first, and then Sarah, I'll come to you next.",
+   "zh": "我想确保每个人都能发言。Marcus你先说完，然后Sarah接着讲。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "It sounds like we're not quite on the same page.",
+   "zh": "听起来我们的看法不太一致。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Let's hear both sides and make a call — how does that sound?",
+   "zh": "双方都听听再做决定，怎么样？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "decide",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Quick time check. We've got about ten minutes left, so let's try to land a decision soon.",
+   "zh": "看下时间，还剩十分钟，我们尽快做决定。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Are we aligned on pushing the deadline to next Friday?",
+   "zh": "我们都同意把截止日期推到下周五吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "Great, let's lock that in and move on to next steps.",
+   "zh": "好，就这么定了，进入下一步。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "We're almost out of time, so let's wrap things up. Let me quickly recap what we covered.",
+   "zh": "时间快到了，我们收尾吧，我快速回顾一下。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "First, we agreed to push the deadline to next Friday, so we have more time to finalize the budget.",
+   "zh": "第一，我们同意推迟到下周五，以便有更多时间敲定预算。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "The timeline is the main thing we're still working through.",
+   "zh": "时间线是我们还在解决的主要问题。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "Dana mentioned ops may need some extra support, so we'll look into that.",
+   "zh": "Dana提到运营可能需要额外支持，我们会跟进看看。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "And let's go over the action items.",
+   "zh": "我们过一下待办事项。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "Sarah, you'll update the design draft by Wednesday.",
+   "zh": "Sarah，你周三前更新设计稿。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "note": "人名 + you'll + 动作 + by 时间",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "Is there anything I missed or any last questions before we wrap up?",
+   "zh": "结束前还有我遗漏的或者其他问题吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "Yeah, good point, Marcus. Let me add that to the notes.",
+   "zh": "好建议，Marcus，我加到记录里。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "I'll send out a summary with all of this by end of day.",
+   "zh": "我今天下班前会发出总结。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "If anything comes up before then, just message me or drop it in the channel.",
+   "zh": "在那之前有任何事，直接私信我或发到频道里。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "Let's do a quick check-in on Monday to see where everyone stands.",
+   "zh": "周一快速碰一下，看看大家进展。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "Thank you all for your time and input today. Great discussion, everyone. Have a good rest of your day.",
+   "zh": "感谢大家的时间和意见，讨论得很好，祝大家今天剩下的时间愉快。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "This cycle, I grew a lot in owning ambiguous work.",
+   "zh": "这个周期我在主导模糊性工作方面成长很多。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "I learned to align earlier when priorities were shifting.",
+   "zh": "我学会了在优先级变化时更早对齐。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "I got stronger at spotting patterns instead of only fixing one-off issues.",
+   "zh": "我更擅长发现规律，而不只是修补个别问题。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "Next cycle, I wanna keep growing in stakeholder management.",
+   "zh": "下个周期我想在利益相关方管理上继续成长。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "I caught inconsistent definitions before leadership review and aligned Finance and Ops on one source of truth.",
+   "zh": "我在领导评审前发现了定义不一致，并让财务和运营统一了数据口径。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "That reduced follow-up questions by about 40 percent, which supported our goal of faster, more reliable reporting.",
+   "zh": "这让后续问题减少了约40%，支持了我们更快更可靠汇报的目标。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "note": "数字 + 关联公司目标",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "One area that went really well is improving the support handoff when ticket volume increased.",
+   "zh": "做得特别好的一点是工单量增加时改进了支持交接流程。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "I appreciate your guidance in helping me pressure-test the dashboard before leadership review.",
+   "zh": "感谢你指导我在领导评审前对看板做压力测试。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "close",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "I'm grateful to Finance and Ops for working through the definitions with me.",
+   "zh": "感谢财务和运营和我一起理清定义。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "close",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "Thank you for the guidance, and thanks to the team for the collaboration. I'm glad we were all focused on the same goal.",
+   "zh": "谢谢你的指导，也感谢团队的协作，很高兴我们都聚焦同一个目标。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "close",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "Yeah, loud and clear! Can you hear me?",
+   "zh": "听得很清楚！你能听到我吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "My internet's been a little shaky, so let me know if I cut out.",
+   "zh": "我网有点不稳，如果断了告诉我。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "How's your day going so far?",
+   "zh": "今天到目前为止怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "I'm still waking up a little, but I've got my coffee. How about you?",
+   "zh": "我还没完全醒，不过咖啡有了。你呢？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Yeah, same here. I'm on my second cup already.",
+   "zh": "我也是，已经第二杯了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "How's the weather over there?",
+   "zh": "你那边天气怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Kind of gloomy, honestly. It's been raining on and off all day.",
+   "zh": "说实话挺阴沉的，下了一整天断断续续的雨。",
+   "category": "smalltalk",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Do you have any plans for the weekend?",
+   "zh": "周末有什么计划吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Nothing big. I'm thinking of trying a new ramen place with a friend.",
+   "zh": "没什么大事，想和朋友去试一家新拉面店。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "I'm just gonna relax and catch up on some shows.",
+   "zh": "我就打算放松一下补补剧。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Busy but good! It's nice when things finally start to click.",
+   "zh": "忙但挺好！事情终于开始顺起来的感觉很好。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Do you have any trips coming up?",
+   "zh": "最近有要出行吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "I'm heading home for a few days at the end of the month.",
+   "zh": "月底我要回家几天。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Well, I know we're both busy, so let me pull up my notes and we can get started.",
+   "zh": "我知道我们都忙，我打开笔记，我们开始吧。",
+   "category": "work",
+   "scene": "smalltalk-premeeting",
+   "stage": "open",
+   "note": "从闲聊过渡到正事",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Alrighty, let's jump in. What's first on your list?",
+   "zh": "好，开始吧，你清单上第一项是什么？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "open",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "Before we make a decision, let's play devil's advocate and evaluate the long-term implications.",
+   "zh": "做决定前，我们唱个反调，评估一下长期影响。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "source": "北美打工人常用的职场英语2"
+  },
+  {
+   "en": "Can we validate this assumption with market research?",
+   "zh": "我们能用市场调研验证这个假设吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "source": "北美打工人常用的职场英语2"
+  },
+  {
+   "en": "Playing devil's advocate may reveal hidden opportunities we haven't explored yet.",
+   "zh": "唱反调可能会揭示我们还没探索的机会。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "source": "北美打工人常用的职场英语2"
+  },
+  {
+   "en": "We should really figure out this project's ROI before making any commitments to it.",
+   "zh": "在做任何承诺前，我们真该先算清这个项目的投资回报。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "decide",
+   "source": "北美打工人常用的职场英语"
+  },
+  {
+   "en": "Before we move on to the next topic, can we make sure we're all on the same page?",
+   "zh": "进入下一个话题前，确认一下大家理解一致？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "北美打工人常用的职场英语"
+  },
+  {
+   "en": "I don't think we'll be able to figure this out during this call. Let's take it offline.",
+   "zh": "我觉得这次会上解决不了，会后再聊吧。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "北美打工人常用的职场英语"
+  },
+  {
+   "en": "Let's avoid discussing that sensitive issue. It's going to open a can of worms.",
+   "zh": "我们避开那个敏感问题吧，会引出一堆麻烦。",
+   "category": "work",
+   "scene": "meeting-join",
+   "stage": "risk",
+   "source": "北美打工人常用的职场英语4"
+  },
+  {
+   "en": "Due to time constraints, let's table the discussion on budget revisions until next week.",
+   "zh": "由于时间有限，预算修改的讨论推到下周。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "北美打工人常用的职场英语4"
+  }
+ ],
+ "idioms": [
+  {
+   "en": "circle back",
+   "zh": "回头再跟进",
+   "example": "I will circle back with you.",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "ghost (someone)",
+   "zh": "突然不回消息/玩消失",
+   "example": "I don't ghost anybody like everybody does anymore, it's horrible.",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "ping (someone)",
+   "zh": "给某人发消息",
+   "example": "Ping with me, ping me as well, if you want to just say \"hey, what's going on.\"",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "go down this path",
+   "zh": "朝这个方向推进",
+   "example": "to see if you want to go to the next step and go down this path.",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "product market fit",
+   "zh": "产品市场契合度",
+   "example": "we're trying to find product market fit",
+   "source": "北美公司面试！给我三个形容你的词语？"
+  },
+  {
+   "en": "thrown off",
+   "zh": "被打乱、乱了阵脚",
+   "example": "I'm able to stay grounded in those moments, and I don't get thrown off easily.",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "scrappy",
+   "zh": "资源少也能想办法干成事",
+   "example": "The second strength is that I'm pretty scrappy.",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "segue into",
+   "zh": "自然过渡到",
+   "example": "And that kind of segue into my third strength",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "make tradeoffs",
+   "zh": "做取舍",
+   "example": "make clear tradeoffs so we could improve activation without waiting for a perfect solution.",
+   "source": "北美公司面试！你的优势是什么?💪"
+  },
+  {
+   "en": "kick things off",
+   "zh": "开始",
+   "example": "let's go ahead and kick things off.",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "take it offline",
+   "zh": "会后单独聊",
+   "example": "We'll park it and take it offline so we stay on time.",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "deep dive",
+   "zh": "深入讨论",
+   "example": "put questions in the chat if something needs a deeper dive.",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "cool beans",
+   "zh": "好嘞（俏皮）",
+   "example": "Cool beans. Let's dive in.",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "who owns what",
+   "zh": "谁负责什么",
+   "example": "clear on who owns what.",
+   "source": "英文会议开场｜1分钟学会主持轻松控场🎙️"
+  },
+  {
+   "en": "popcorn over to",
+   "zh": "点名交接给下一位",
+   "example": "Marcus, I'll popcorn over to you for the next update.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "go down a rabbit hole",
+   "zh": "越聊越偏、陷入细节",
+   "example": "But I don't want us to go down a rabbit hole.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "parking lot",
+   "zh": "待议清单",
+   "example": "Let's put it in the parking lot and circle back after, so we stay on track.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "on the same page",
+   "zh": "看法一致",
+   "example": "it sounds like we're not quite on the same page.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "push back",
+   "zh": "反对、提出异议",
+   "example": "Marcus is pushing back on the budget.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "make a call",
+   "zh": "做决定",
+   "example": "Let's hear both sides and make a call",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "land a decision",
+   "zh": "敲定决定",
+   "example": "let's try to land a decision soon.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "lock that in",
+   "zh": "敲定",
+   "example": "let's lock that in and move on to next steps.",
+   "source": "英文会议控场｜1分钟学会控制会议节奏💻"
+  },
+  {
+   "en": "wrap up",
+   "zh": "收尾",
+   "example": "let's wrap things up.",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "end of day",
+   "zh": "今天下班前(EOD)",
+   "example": "I'll send out a summary with all of this by end of day.",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "check-in",
+   "zh": "简短碰头同步",
+   "example": "let's do a quick check-in on Monday to see where everyone stands",
+   "source": "英文会议收尾 | 1分钟学会如何清晰总结💡"
+  },
+  {
+   "en": "heavy lifting",
+   "zh": "最费力的主要工作",
+   "example": "your boss has to do all the heavy lifting to connect your work to real impact.",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "source of truth",
+   "zh": "唯一可信数据源",
+   "example": "aligned Finance and Ops on one source of truth.",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "pressure-test",
+   "zh": "反复检验",
+   "example": "helping me pressure-test the dashboard before leadership review.",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "one-off",
+   "zh": "一次性的、个别的",
+   "example": "instead of only fixing one-off issues.",
+   "source": "外企全英汇报 | 如何有效做年终绩效评估💡"
+  },
+  {
+   "en": "loud and clear",
+   "zh": "听得很清楚",
+   "example": "Yeah, loud and clear!",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "cut out",
+   "zh": "（信号）断掉",
+   "example": "let me know if I cut out.",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "on and off",
+   "zh": "断断续续",
+   "example": "It's been raining on and off all day",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "catch up on",
+   "zh": "补看/补做",
+   "example": "catch up on some shows.",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "start to click",
+   "zh": "开始顺起来",
+   "example": "It's nice when things finally start to click.",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅"
+  },
+  {
+   "en": "play devil's advocate",
+   "zh": "故意唱反调",
+   "example": "let's play devil's advocate and evaluate the long-term implications.",
+   "source": "北美打工人常用的职场英语2"
+  },
+  {
+   "en": "jump to conclusions",
+   "zh": "草率下结论",
+   "example": "before jumping to conclusions.",
+   "source": "北美打工人常用的职场英语2"
+  },
+  {
+   "en": "ROI",
+   "zh": "投资回报",
+   "example": "we should really figure out this project's ROI before making any commitments to it.",
+   "source": "北美打工人常用的职场英语"
+  },
+  {
+   "en": "open a can of worms",
+   "zh": "引出一堆麻烦",
+   "example": "It's going to open a can of worms.",
+   "source": "北美打工人常用的职场英语4"
+  },
+  {
+   "en": "think out loud",
+   "zh": "边想边说",
+   "example": "She often thinks out loud when solving complex problems",
+   "source": "北美打工人常用的职场英语4"
+  },
+  {
+   "en": "table (something)",
+   "zh": "搁置（议题）",
+   "example": "let's table the discussion on budget revisions until next week.",
+   "source": "北美打工人常用的职场英语4"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "interview-three-words",
+   "title": "面试：用三个词形容自己",
+   "scene": "interview",
+   "source": "北美公司面试！给我三个形容你的词语？",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "Give me three words that you think describe you best.",
+     "zh": "给我三个最能形容你的词。"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "I think the first word would be kind. And I'm a big believer — just being a kind person, no matter what. Be kind to your user, be kind to your coworker, be kind to everybody around you. The second one is, I am extremely energetic. So I see myself as a real energetic and living person, which you can probably see by the way I talk, right?",
+     "zh": "第一个词是善良，我很相信无论如何都要善良待人。第二个是非常有活力，从我说话就能看出来。",
+     "hint": "说前两个词：善良、有活力",
+     "keywords": [
+      "kind",
+      "big believer",
+      "energetic"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "You're a hummingbird.",
+     "zh": "你像只蜂鸟。"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "Yeah, exactly, right. I think this is actually quite helpful when it comes to being a product manager, because I've gotten a lot of feedback from the VPs, from senior leaders. The third thing about me is, I'm definitely a funny person where I have a strong sense of humor. And because of that, I tend to look things in more of a positive light.",
+     "zh": "没错。这在做PM时很有帮助，高层也这样反馈。第三，我很有幽默感，所以倾向于积极看问题。",
+     "hint": "把活力和PM工作联系，再说第三个词：幽默",
+     "keywords": [
+      "when it comes to",
+      "sense of humor",
+      "positive light"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "I think it warrants a conversation between you and the CEO, to see if you want to go to the next step and go down this path. Does that make sense?",
+     "zh": "我觉得值得让你和CEO聊一聊，看你是否想进入下一步。可以吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "Yeah, yeah, yeah, I think that's fair.",
+     "zh": "嗯，我觉得挺合理。",
+     "hint": "表示同意",
+     "keywords": [
+      "fair"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "Let me let you go, get some sleep, have some fun with your family. And I will circle back with you.",
+     "zh": "不耽误你了，去睡会儿，陪陪家人，我会再联系你。"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "I'll probably talk to him on Friday, so let's plan on me circling back with you by Friday with an update.",
+     "zh": "我大概周五和他聊，那我周五前给你同步进展。",
+     "hint": "约定周五前给对方更新",
+     "keywords": [
+      "circling back",
+      "by Friday",
+      "update"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "Okay, all right, sounds good. Thank you so much for getting up early to chat, it was very nice meeting you.",
+     "zh": "好的。谢谢你早起来聊，很高兴认识你。"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "Likewise, thanks for staying up and have a good time, alright?",
+     "zh": "我也是，谢谢你熬夜，祝愉快。",
+     "hint": "礼貌道别回谢",
+     "keywords": [
+      "likewise",
+      "thanks for"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "interview-greatest-strengths",
+   "title": "面试：你最大的优势是什么",
+   "scene": "interview",
+   "source": "北美公司面试！你的优势是什么?💪",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "What would you say are your greatest strengths?",
+     "zh": "你觉得你最大的优势是什么？"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "That's a really good question. Can you give me a moment to think about this real quick?",
+     "zh": "好问题，能给我点时间想一下吗？",
+     "hint": "争取一点思考时间",
+     "keywords": [
+      "good question",
+      "a moment"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "Take your time.",
+     "zh": "慢慢来。"
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "Alright, thanks. Okay, so for me, I would say I am resilient, scrappy, and analytical. As a PM, we're constantly dealing with ambiguity, shifting priorities, and different opinions across teams, right? So I would say, one of my strengths is that I'm able to stay grounded in those moments, and I don't get thrown off easily.",
+     "zh": "谢谢。我会说我有韧性、能想办法、善于分析。PM经常面对模糊和变化，我能保持冷静不被打乱。",
+     "hint": "概括三个优势并解释韧性",
+     "keywords": [
+      "resilient",
+      "scrappy",
+      "stay grounded"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "The second strength is that I'm pretty scrappy. There's almost always more we want to do than the resources we have. So I am comfortable working within constraints, getting creative and finding practical ways to make progress.",
+     "zh": "第二是能想办法：想做的总比资源多，我习惯在限制中创造性推进。",
+     "hint": "解释scrappy",
+     "keywords": [
+      "constraints",
+      "practical ways",
+      "progress"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "Candidate",
+     "en": "And that kind of segue into my third strength, which is that I'm very analytical and data-driven. So I use data to bring clarity, align the team, and push decisions forward. So I know I just rambled a lot, I'm just gonna pause here and see if you got any questions for me.",
+     "zh": "这引出第三个优势：数据驱动，用数据推动决策。我说了挺多，先停一下看你有没有问题。",
+     "hint": "过渡到第三个优势并把话轮交还",
+     "keywords": [
+      "segue",
+      "data-driven",
+      "pause here"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Interviewer",
+     "en": "You mentioned focusing on activation rates. Could you walk me through a specific instance where...",
+     "zh": "你提到关注激活率，能具体讲一个例子吗……"
+    }
+   ]
+  },
+  {
+   "id": "smalltalk-weekend-ramen",
+   "title": "会前闲聊：周末计划和拉面店",
+   "scene": "smalltalk-premeeting",
+   "source": "跟我一起Small Talk | 聊周末计划和餐厅",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "Hey! Can you hear me okay?",
+     "zh": "嘿！能听到我吗？",
+     "hint": "确认对方能听到",
+     "keywords": [
+      "hear me"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "Yeah, loud and clear! Can you hear me?",
+     "zh": "很清楚！你能听到我吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "My internet's been a little shaky, so let me know if I cut out.",
+     "zh": "我网不太稳，断了告诉我。",
+     "hint": "提醒网络可能不稳",
+     "keywords": [
+      "shaky",
+      "cut out"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "Yep, you sound great. How's your day going so far?",
+     "zh": "你声音很好。今天怎么样？"
+    },
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "Pretty good, thanks! I'm still waking up a little, but I've got my coffee. How about you?",
+     "zh": "挺好！还没完全醒，但咖啡有了，你呢？",
+     "hint": "回答并反问",
+     "keywords": [
+      "coffee",
+      "how about you"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "Yeah, same here. I'm on my second cup already. How's the weather over there?",
+     "zh": "我也是，第二杯了。你那边天气怎样？"
+    },
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "Kind of gloomy, honestly. It's been raining on and off all day, so I've mostly stayed inside. What about you?",
+     "zh": "挺阴的，断断续续下雨，基本待在室内。你那呢？",
+     "hint": "描述天气阴雨",
+     "keywords": [
+      "gloomy",
+      "on and off"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "Pretty gloomy here too. But it's kind of cozy, right? Do you have any plans for the weekend?",
+     "zh": "这边也阴，不过挺惬意。周末有计划吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "Nothing big. I'm thinking of trying a new ramen place with a friend. Do you have anything planned?",
+     "zh": "没啥大事，想和朋友试家新拉面店。你呢？",
+     "hint": "说周末计划",
+     "keywords": [
+      "nothing big",
+      "ramen place"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "Ramen sounds perfect for this weather. I'm just gonna relax and catch up on some shows. Have you been to that place before?",
+     "zh": "这天气吃拉面正好。我打算补剧。你去过那家吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "Not yet. A coworker recommended it, and apparently the broth takes 12 hours to make.",
+     "zh": "还没，同事推荐的，据说汤要熬12小时。",
+     "hint": "说明是同事推荐",
+     "keywords": [
+      "recommended",
+      "apparently"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "12 hours? Wow. Okay, now I'm hungry anyway. How's the work been lately?",
+     "zh": "12小时？哇，我都饿了。最近工作怎么样？"
+    },
+    {
+     "speaker": "me",
+     "role": "Me",
+     "en": "Busy but good! It's nice when things finally start to click. What about you?",
+     "zh": "忙但挺好，事情开始顺了。你呢？",
+     "hint": "说工作忙但顺利",
+     "keywords": [
+      "busy but good",
+      "click"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "Coworker",
+     "en": "Same here — busy, but good. Well, I know we're both busy, so let me pull up my notes and we can get started. Alrighty, let's jump in. What's first on your list?",
+     "zh": "我也是。我们都忙，我打开笔记开始吧，你第一项是什么？"
+    }
+   ]
+  }
+ ]
+}

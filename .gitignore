@@ -1,0 +1,7 @@
+transcripts/
+transcripts.json
+raw/
+pending.json
+.playwright-mcp/
+node_modules/
+*.png

@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>职场英语练习</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f3ee;--card:#fffdf9;--ink:#1f1d1a;--mut:#75706a;--line:#e7e1d8;--acc:#b4441c;--acc-soft:#fbede4;--me:#0f6b62;--me-soft:#e4f1ee;--sh:0 1px 2px rgba(40,30,20,.04),0 4px 14px rgba(40,30,20,.05);--shh:0 2px 4px rgba(40,30,20,.06),0 10px 28px rgba(40,30,20,.09)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141312;--card:#1d1c1a;--ink:#eeebe6;--mut:#9d978f;--line:#2f2c29;--acc:#f0895a;--acc-soft:#33221a;--me:#62d6c4;--me-soft:#15302c;--sh:none;--shh:0 8px 24px rgba(0,0,0,.35)}}
+:root[data-theme=dark]{--bg:#141312;--card:#1d1c1a;--ink:#eeebe6;--mut:#9d978f;--line:#2f2c29;--acc:#f0895a;--acc-soft:#33221a;--me:#62d6c4;--me-soft:#15302c;--sh:none;--shh:0 8px 24px rgba(0,0,0,.35)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Inter",-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--acc-soft)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:12px;padding:16px 0 10px}
+.top h1{font:600 19px/1.2 "Source Serif 4",Georgia,serif;margin:0;flex:1;letter-spacing:-.01em}
+.top h1 b{color:var(--acc);font-weight:600}
+.stat{color:var(--mut);font-size:13px}
+nav{display:flex;gap:2px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{border:0;background:none;color:var(--mut);padding:7px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+nav button:hover{color:var(--ink);background:var(--line)}
+nav button.on{background:var(--ink);color:var(--bg)}
+main{padding:20px 0 96px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;align-items:center}
+select,input[type=search],input[type=text]{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 12px;outline:none;transition:border-color .15s,box-shadow .15s}
+select:focus,input:focus{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+input[type=search]{flex:1;min-width:160px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 13px;font:inherit;font-size:13px;cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--acc)}
+.chip.on{border-color:var(--acc);background:var(--acc-soft);color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px 18px;margin-bottom:10px;box-shadow:var(--sh);transition:box-shadow .2s,transform .2s,border-color .2s}
+.en{font:500 17px/1.5 "Source Serif 4",Georgia,serif;letter-spacing:-.003em}
+.zh{color:var(--mut);margin-top:3px;font-size:14px}
+.meta{display:flex;gap:6px;align-items:center;margin-top:10px;font-size:12px;color:var(--mut);flex-wrap:wrap}
+.tag{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:0 7px}
+.note{font-size:13px;color:var(--acc);margin-top:6px}
+.row{display:flex;gap:10px;align-items:flex-start}
+.row .grow{flex:1;min-width:0}
+.icon{border:0;background:none;cursor:pointer;font-size:17px;line-height:1;padding:6px;color:var(--mut);border-radius:8px;transition:background .15s}
+.icon:hover{background:var(--bg)}
+.icon.fav{color:#d99a06}
+.empty{color:var(--mut);text-align:center;padding:48px 0}
+.tpl label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+.tpl input{width:100%}
+.out{white-space:pre-wrap;background:var(--acc-soft);border-left:3px solid var(--acc);border-radius:10px;padding:16px 18px;margin-top:16px;font:16px/1.7 "Source Serif 4",Georgia,serif}
+.btn{border:0;border-radius:10px;padding:9px 16px;font:inherit;font-size:14px;cursor:pointer;background:var(--ink);color:var(--bg);transition:opacity .15s}
+.btn:hover{opacity:.85}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.turn{border-radius:16px;padding:12px 16px;margin-bottom:10px;max-width:86%;animation:in .25s ease}
+.turn.other{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px;box-shadow:var(--sh)}
+.turn.me{background:var(--me-soft);margin-left:auto;border-bottom-right-radius:4px}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.who{font-size:12px;color:var(--mut);margin-bottom:2px;font-weight:500}
+.hint{font-size:14px}
+.kw{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.kw span{background:var(--card);border:1px dashed var(--me);color:var(--me);border-radius:6px;padding:1px 8px;font-size:13px}
+.ref{border-top:1px dashed color-mix(in srgb,var(--me) 40%,transparent);margin-top:8px;padding-top:8px}
+.toast{position:fixed;right:16px;bottom:16px;left:auto;max-width:330px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:14px;padding:14px 16px;box-shadow:var(--shh);z-index:20;animation:in .3s ease}
+.toast .t{font-size:12px;color:var(--acc);margin-bottom:4px;font-weight:600;letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.flip{cursor:pointer;min-height:120px}
+.flip:hover{box-shadow:var(--shh);transform:translateY(-2px);border-color:color-mix(in srgb,var(--acc) 35%,var(--line))}
+.sec-t{font-size:12px;letter-spacing:.08em;color:var(--mut);margin:0 0 12px;font-weight:600}
+.tcard .num{font:600 13px "Source Serif 4",Georgia,serif;color:var(--acc)}
+.tcard .en{font-size:18px;margin-top:2px}
+.sit-h{font-weight:600;font-size:16px;margin-bottom:6px;display:flex;gap:8px;align-items:baseline}
+.sit-h .n{font:600 14px "Source Serif 4",Georgia,serif;color:var(--acc)}
+@media (max-width:560px){.turn{max-width:100%}.toast{left:16px;max-width:none}.top .stat{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><h1>开口<b>·</b>职场英语</h1><span class="stat" id="stat"></span><button class="icon" id="theme" title="切换深浅色">◐</button></div>
+  <nav id="tabs">
+    <button data-t="topics" class="on">主题学习</button>
+    <button data-t="phrases">句型库</button>
+    <button data-t="tpl">填空模板</button>
+    <button data-t="idioms">地道表达</button>
+    <button data-t="drill">情景对练</button>
+    <button data-t="favs">我的收藏</button>
+  </nav>
+</div></header>
+<main class="wrap" id="main"></main>
+<div id="toastHost"></div>
+<script src="data.js"></script>
+<script>
+const D = window.PANEL_DATA || {phrases:[],idioms:[],dialogues:[]};
+const SCENES = {"1on1":"和老板 1:1","meeting-host":"主持会议","meeting-join":"参加会议","status-update":"同步进度","exec-report":"给高层汇报","disagree":"提不同意见","conflict":"处理冲突","perf-review":"绩效评估","interview":"面试","smalltalk-premeeting":"会前闲聊","smalltalk-coworker":"和同事闲聊","smalltalk-boss":"和老板闲聊","life":"生活"};
+const CATS = {work:"上班常用",smalltalk:"Small Talk",interview:"面试",life:"生活"};
+const STAGES = {open:"开场",update:"同步进度",risk:"提风险",decide:"推决策",close:"收尾",respond:"接话回应",other:"其他"};
+const store = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+let favs = new Set(store.get("favs",[]));
+const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $ = s => document.querySelector(s);
+const say = t => { try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=.95; speechSynthesis.speak(u);}catch{} };
+$("#stat").textContent = `${D.phrases.length} 句 · ${D.idioms.length} 表达 · ${D.dialogues.length} 段对练`;
+$("#theme").onclick = () => { const r=document.documentElement; const dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches; r.dataset.theme = dark?"light":"dark"; store.set("theme",r.dataset.theme); };
+if (store.get("theme")) document.documentElement.dataset.theme = store.get("theme");
+
+function phraseCard(p){
+  const key = p.en; const on = favs.has(key);
+  return `<div class="card"><div class="row"><div class="grow">
+    <div class="en">${esc(p.en)}</div><div class="zh">${esc(p.zh)}</div>
+    ${p.note?`<div class="note">💡 ${esc(p.note)}</div>`:""}
+    <div class="meta"><span class="tag">${esc(CATS[p.category]||p.category)}</span><span class="tag">${esc(SCENES[p.scene]||p.scene)}</span><span class="tag">${esc(STAGES[p.stage]||p.stage)}</span><span>出自：${esc(p.source)}</span></div>
+  </div><div><button class="icon" data-say="${esc(p.en)}" title="朗读">🔊</button><button class="icon ${on?"fav":""}" data-fav="${esc(key)}" title="收藏">${on?"★":"☆"}</button></div></div></div>`;
+}
+document.addEventListener("click", e => {
+  const s = e.target.closest("[data-say]"); if (s) say(s.dataset.say);
+  const f = e.target.closest("[data-fav]");
+  if (f) { const k=f.dataset.fav; favs.has(k)?favs.delete(k):favs.add(k); store.set("favs",[...favs]); f.classList.toggle("fav"); f.textContent = favs.has(k)?"★":"☆"; }
+});
+
+const state = store.get("filters",{cat:"",scene:"",stage:"",q:""});
+function renderPhrases(){
+  const opts = (o,cur,all) => `<option value="">${all}</option>`+Object.entries(o).map(([k,v])=>`<option value="${k}" ${k===cur?"selected":""}>${v}</option>`).join("");
+  $("#main").innerHTML = `<div class="bar">
+    ${["", ...Object.keys(CATS)].map(k=>`<button class="chip ${state.cat===k?"on":""}" data-cat="${k}">${k?CATS[k]:"全部"}</button>`).join("")}
+  </div><div class="bar">
+    <select id="fScene">${opts(SCENES,state.scene,"所有场景")}</select>
+    <select id="fStage">${opts(STAGES,state.stage,"所有环节")}</select>
+    <input type="search" id="fQ" placeholder="搜英文或中文…" value="${esc(state.q)}">
+  </div><div id="list"></div>`;
+  const draw = () => {
+    store.set("filters",state);
+    const q = state.q.toLowerCase();
+    const items = D.phrases.filter(p => (!state.cat||p.category===state.cat)&&(!state.scene||p.scene===state.scene)&&(!state.stage||p.stage===state.stage)&&(!q||(p.en+p.zh).toLowerCase().includes(q)));
+    $("#list").innerHTML = items.length ? items.map(phraseCard).join("") : `<div class="empty">没有匹配的句子</div>`;
+  };
+  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{state.cat=b.dataset.cat;renderPhrases();});
+  $("#fScene").onchange=e=>{state.scene=e.target.value;draw();};
+  $("#fStage").onchange=e=>{state.stage=e.target.value;draw();};
+  $("#fQ").oninput=e=>{state.q=e.target.value;draw();};
+  draw();
+}
+
+const TPLS = {
+  weekly:{name:"周会同步进度",fields:[["done","这周完成了什么","finished the onboarding flow redesign"],["next","下周计划","start the A/B test on the new flow"],["block","哪里卡住了 / 风险","waiting on data access from the analytics team"],["ask","需要谁帮忙","help from Marcus to unblock the data access"]],
+    make:v=>`Quick update from my side.\n\nThis week, we ${v.done}.\nNext week, the plan is to ${v.next}.\n\nOne thing I want to flag: we're ${v.block}. So I'd love some ${v.ask}.\n\nThat's it from me — happy to take any questions.`},
+  oneonone:{name:"和老板 1:1 汇报",fields:[["win","最近的进展","we shipped the new dashboard ahead of schedule"],["impact","带来的影响（最好有数字）","follow-up questions dropped by about 40 percent"],["issue","想讨论的问题","priorities keep shifting between two projects"],["need","想要的支持","your help aligning with the Ops lead on priorities"]],
+    make:v=>`Thanks for making the time. I have a couple of things I want to go over.\n\nFirst, a quick win: ${v.win}, and ${v.impact}.\n\nSecond, something I'd love your take on — ${v.issue}. What I'm hoping for is ${v.need}.\n\nDoes that sound reasonable?`},
+  host:{name:"主持会议开场",fields:[["goal","会议目标","be aligned on the launch timeline"],["mins","会议时长（分钟）","30"],["items","议程（用逗号分隔）","status updates, open issues, next steps"],["first","第一个发言的人","Sarah"]],
+    make:v=>`Alright, I think we've got most of the group, so let's go ahead and kick things off. Thank you all for making the time today.\n\nThe goal for today is: by the end of this call, we wanna ${v.goal}.\n\nWe have about ${v.mins} minutes. ${v.items.split(/[,，]/).map((s,i)=>["First","Then","And lastly"][Math.min(i,2)]+", "+s.trim()).join(". ")}.\n\nFeel free to jump in anytime. If something needs a deeper dive, we'll take it offline so we stay on time.\n\nLet's dive in. ${v.first}, wanna kick us off?`},
+  close:{name:"会议收尾总结",fields:[["d1","达成的决定","push the deadline to next Friday"],["a1","待办 1（人 + 事 + 时间）","Sarah, you'll update the design draft by Wednesday"],["a2","待办 2","Marcus, you'll send the revised budget by Thursday"],["next","下次跟进","a quick check-in on Monday"]],
+    make:v=>`Alright, everyone, we're almost out of time, so let's wrap things up. Let me quickly recap.\n\nWe agreed to ${v.d1}.\n\nAction items: ${v.a1}. ${v.a2}.\n\nDoes that sound right? Anything I missed?\n\nI'll send out a summary by end of day. And let's do ${v.next} to see where everyone stands. Thanks all — great discussion!`},
+  disagree:{name:"先认可再提不同意见",fields:[["agree","认可对方的点","the timeline is aggressive"],["concern","你的顾虑","we haven't validated the demand yet"],["alt","你的建议","run a small pilot first"]],
+    make:v=>`I think that's a really great point — I agree ${v.agree}.\n\nThat said, one concern I have is that ${v.concern}.\n\nWhat if we ${v.alt}? That way we get real data before we commit. How does that sound?`}
+};
+function renderTpl(){
+  const cur = store.get("tpl","weekly"); const t = TPLS[cur]; const saved = store.get("tplv_"+cur,{});
+  $("#main").innerHTML = `<div class="bar">${Object.entries(TPLS).map(([k,v])=>`<button class="chip ${k===cur?"on":""}" data-tpl="${k}">${v.name}</button>`).join("")}</div>
+    <div class="card tpl">${t.fields.map(([k,l,ph])=>`<label>${l}</label><input type="text" data-f="${k}" placeholder="${esc(ph)}" value="${esc(saved[k]||"")}">`).join("")}
+    <div class="out" id="tplOut"></div>
+    <div class="bar" style="margin-top:10px"><button class="btn" id="tplSay">🔊 朗读</button><button class="btn ghost" id="tplCopy">复制</button></div></div>
+    <div class="empty" style="padding:8px 0;font-size:13px">留空会用灰色示例填充。句子结构来自他视频里的原句。</div>`;
+  const upd = () => { const v={}; t.fields.forEach(([k,,ph])=>{const el=document.querySelector(`[data-f="${k}"]`); v[k]=el.value.trim()||ph; saved[k]=el.value;}); store.set("tplv_"+cur,saved); $("#tplOut").textContent=t.make(v); };
+  document.querySelectorAll("[data-f]").forEach(i=>i.oninput=upd);
+  document.querySelectorAll("[data-tpl]").forEach(b=>b.onclick=()=>{store.set("tpl",b.dataset.tpl);renderTpl();});
+  $("#tplSay").onclick=()=>say($("#tplOut").textContent);
+  $("#tplCopy").onclick=()=>{navigator.clipboard?.writeText($("#tplOut").textContent);};
+  upd();
+}
+
+function renderIdioms(){
+  $("#main").innerHTML = `<div class="bar"><input type="search" id="iq" placeholder="搜表达…"><button class="btn ghost" id="shuf">打乱</button><span class="stat" style="align-self:center">点卡片翻面看中文</span></div><div class="grid" id="ig"></div>`;
+  let list = [...D.idioms];
+  const draw = () => { const q=$("#iq").value.toLowerCase();
+    $("#ig").innerHTML = list.filter(i=>!q||(i.en+i.zh).toLowerCase().includes(q)).map((i,n)=>`<div class="card flip" data-flip="${n}"><div class="en">${esc(i.en)} <button class="icon" data-say="${esc(i.en)}">🔊</button></div><div class="back" hidden><div class="zh">${esc(i.zh)}</div><div style="margin-top:6px;font-size:14px">“${esc(i.example)}”</div><div class="meta">出自：${esc(i.source)}</div></div></div>`).join("") || `<div class="empty">还没有表达</div>`;
+    document.querySelectorAll("[data-flip]").forEach(c=>c.onclick=e=>{ if(e.target.closest("[data-say]"))return; const b=c.querySelector(".back"); b.hidden=!b.hidden; });
+  };
+  $("#iq").oninput=draw; $("#shuf").onclick=()=>{list.sort(()=>Math.random()-.5);draw();}; draw();
+}
+
+let dIdx = store.get("dIdx",0), step = 0;
+function renderDrill(){
+  if (!D.dialogues.length){ $("#main").innerHTML=`<div class="empty">还没有对话</div>`; return; }
+  dIdx = Math.min(dIdx, D.dialogues.length-1);
+  const g = D.dialogues[dIdx];
+  $("#main").innerHTML = `<div class="bar"><select id="dSel">${D.dialogues.map((x,i)=>`<option value="${i}" ${i===dIdx?"selected":""}>${esc(SCENES[x.scene]||"")} · ${esc(x.title)}</option>`).join("")}</select>
+    <button class="btn ghost" id="dReset">从头开始</button></div>
+    <div class="stat" style="margin-bottom:12px">出自：${esc(g.source)} · 轮到你时先自己开口说，再点“看参考说法”。</div>
+    <div id="turns"></div><div class="bar" id="dCtl"></div>`;
+  $("#dSel").onchange=e=>{dIdx=+e.target.value;store.set("dIdx",dIdx);step=0;renderDrill();};
+  $("#dReset").onclick=()=>{step=0;renderDrill();};
+  const draw = () => {
+    let html = "";
+    g.turns.slice(0, step+1).forEach((t,i) => {
+      const cur = i===step;
+      if (t.speaker==="me") {
+        const shown = !cur || t._shown;
+        html += `<div class="turn me"><div class="who">你${t.role?" · "+esc(t.role):""}</div>
+          <div class="hint">${esc(t.hint||"轮到你说")}</div>
+          ${t.keywords?.length?`<div class="kw">${t.keywords.map(k=>`<span>${esc(k)}</span>`).join("")}</div>`:""}
+          ${shown?`<div class="ref"><div class="en">${esc(t.en)} <button class="icon" data-say="${esc(t.en)}">🔊</button></div><div class="zh">${esc(t.zh)}</div></div>`:""}</div>`;
+      } else {
+        html += `<div class="turn other"><div class="who">${esc(t.role||"对方")}</div><div class="en">${esc(t.en)} <button class="icon" data-say="${esc(t.en)}">🔊</button></div><div class="zh">${esc(t.zh)}</div></div>`;
+      }
+    });
+    $("#turns").innerHTML = html;
+    const t = g.turns[step]; const last = step>=g.turns.length-1;
+    let ctl = "";
+    if (t.speaker==="me" && !t._shown) ctl += `<button class="btn" id="show">看参考说法</button>`;
+    if (!last && (t.speaker!=="me" || t._shown)) ctl += `<button class="btn" id="next">下一句 →</button>`;
+    if (last && (t.speaker!=="me"||t._shown)) ctl += `<span class="stat">这段练完了 🎉 换一段继续。</span>`;
+    $("#dCtl").innerHTML = ctl;
+    $("#show")?.addEventListener("click",()=>{t._shown=true;draw();});
+    $("#next")?.addEventListener("click",()=>{step++; const n=g.turns[step]; if(n.speaker!=="me") say(n.en); draw(); window.scrollTo(0,document.body.scrollHeight);});
+  };
+  g.turns.forEach(t=>delete t._shown);
+  if (step===0 && g.turns[0].speaker!=="me") setTimeout(()=>say(g.turns[0].en),300);
+  draw();
+}
+
+const byEn = new Map(D.phrases.map(p=>[p.en,p]));
+const TOPIC_SCENES = {"1on1":["1on1"],"weekly-sync":["status-update","meeting-join"],"stakeholder-update":["exec-report","status-update"],"kickoff":["meeting-host"],"sprint-planning":["meeting-host","disagree"],"retro":["meeting-host"],"brainstorm":["meeting-join"],"client":["meeting-host","exec-report"],"meeting-host":["meeting-host"],"disagree":["disagree"],"conflict":["conflict"],"perf-career":["perf-review","1on1"],"smalltalk-meeting":["smalltalk-premeeting"],"smalltalk-coworker":["smalltalk-coworker"],"smalltalk-boss":["smalltalk-boss"],"interview":["interview"],"life":["life"]};
+let topicId = store.get("topic",""), hideEn = store.get("hideEn",false);
+function renderTopics(){
+  const T = D.topics||[];
+  if (!T.length){ $("#main").innerHTML=`<div class="empty">还没有主题数据</div>`; return; }
+  const t = T.find(x=>x.id===topicId);
+  if (!t){
+    $("#main").innerHTML = `<div class="sec-t">选一个场合 · 看遇到什么情况说什么</div><div class="grid">${T.map((x,ti)=>{const n=x.situations.reduce((a,s)=>a+s.phrases.length,0);return `<div class="card flip tcard" data-topic="${x.id}"><div class="num">${String(ti+1).padStart(2,"0")}</div><div class="en">${esc(x.name)}</div><div class="zh" style="font-size:13px">${esc(x.en||"")}</div><div style="font-size:13px;margin-top:6px">${esc(x.desc||"")}</div><div class="meta">${x.situations.length} 个情况 · ${n} 句</div></div>`}).join("")}</div>`;
+    document.querySelectorAll("[data-topic]").forEach(c=>c.onclick=()=>{topicId=c.dataset.topic;store.set("topic",topicId);renderTopics();window.scrollTo(0,0);});
+    return;
+  }
+  const dl = D.dialogues.map((g,i)=>({g,i})).filter(({g})=>(TOPIC_SCENES[t.id]||[]).includes(g.scene));
+  $("#main").innerHTML = `<div class="bar"><button class="btn ghost" id="tBack">← 所有主题</button>
+      <button class="chip ${hideEn?"on":""}" id="tHide">${hideEn?"自测中：点句子显示英文":"遮住英文自测"}</button></div>
+    <h2 style="margin:6px 0 4px;font:600 26px/1.3 &quot;Source Serif 4&quot;,Georgia,serif">${esc(t.name)}</h2><div class="stat" style="margin-bottom:14px">${esc(t.desc||"")}</div>
+    <div class="bar" style="margin-bottom:18px">${t.situations.map((s,i)=>`<a class="chip" href="#s${i}" style="text-decoration:none">${i+1}. ${esc(s.name)}</a>`).join("")}</div>
+    ${t.situations.map((s,i)=>`<section id="s${i}" style="margin-bottom:22px;scroll-margin-top:110px">
+      <div class="sit-h"><span class="n">${String(i+1).padStart(2,"0")}</span>${esc(s.name)}</div>
+      ${s.tip?`<div class="note" style="margin:0 0 8px">💡 ${esc(s.tip)}</div>`:""}
+      ${s.phrases.map(e=>byEn.get(e)).filter(Boolean).map(p=>hideEn?`<div class="card flip" data-reveal><div class="zh" style="color:var(--ink)">${esc(p.zh)}</div><div class="back" hidden><div class="en" style="margin-top:6px">${esc(p.en)} <button class="icon" data-say="${esc(p.en)}">🔊</button></div><div class="meta">出自：${esc(p.source)}</div></div></div>`:phraseCard(p)).join("")}
+    </section>`).join("")}
+    ${dl.length?`<div style="font-weight:600;font-size:16px;margin:8px 0">相关情景对练</div><div class="bar">${dl.map(({g,i})=>`<button class="chip" data-drill="${i}">${esc(g.title)}</button>`).join("")}</div>`:""}`;
+  $("#tBack").onclick=()=>{topicId="";store.set("topic","");renderTopics();};
+  $("#tHide").onclick=()=>{hideEn=!hideEn;store.set("hideEn",hideEn);renderTopics();};
+  document.querySelectorAll("[data-reveal]").forEach(c=>c.onclick=e=>{if(e.target.closest("[data-say]"))return;const b=c.querySelector(".back");b.hidden=!b.hidden;});
+  document.querySelectorAll("[data-drill]").forEach(b=>b.onclick=()=>{dIdx=+b.dataset.drill;store.set("dIdx",dIdx);step=0;go("drill");window.scrollTo(0,0);});
+}
+
+function renderFavs(){
+  const items = D.phrases.filter(p=>favs.has(p.en));
+  $("#main").innerHTML = items.length ? items.map(phraseCard).join("") : `<div class="empty">还没有收藏。在句型库里点 ☆ 收藏。</div>`;
+}
+
+const R = {topics:renderTopics,phrases:renderPhrases,tpl:renderTpl,idioms:renderIdioms,drill:renderDrill,favs:renderFavs};
+let tab = store.get("tab","topics");
+function go(t){ tab=t; store.set("tab",t); document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t)); R[t](); }
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t));
+go(R[tab]?tab:"topics");
+
+// 地道表达小卡片：刷句型时不定时弹出
+setInterval(()=>{ if(!["phrases","topics"].includes(tab)||!D.idioms.length||$("#toastHost").innerHTML) return; if(Math.random()>.35) return;
+  const i = D.idioms[Math.floor(Math.random()*D.idioms.length)];
+  $("#toastHost").innerHTML = `<div class="toast"><div class="t">地道表达</div><div class="en">${esc(i.en)}</div><div class="zh">${esc(i.zh)}</div><div style="font-size:13px;margin-top:6px">“${esc(i.example)}”</div><div class="bar" style="margin:8px 0 0"><button class="btn ghost" data-say="${esc(i.en)}">🔊</button><button class="btn" id="tclose">知道了</button></div></div>`;
+  $("#tclose").onclick=()=>$("#toastHost").innerHTML="";
+}, 40000);
+</script>
+</body>
+</html>

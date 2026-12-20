@@ -1,0 +1,47 @@
+{
+  "phrases": [
+    {"en":"Did you already see this coming—or did this—y'know kind of come off as a surprise for you as well?","zh":"你是早就预料到了，还是对你来说也有点意外？","category":"smalltalk","scene":"smalltalk-boss","stage":"open","note":"see it coming = 早有预感","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"He'd been talking about it for a couple months to me.","zh":"他跟我提这事已经有几个月了。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"I'm here for a good time—not a long time.","zh":"我来这儿是为了开心，不是为了待很久。","category":"smalltalk","scene":"smalltalk-boss","stage":"other","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"Oh okay—all right—now I see where that is coming from.","zh":"哦，好的，现在我明白这是怎么来的了。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"I don't mean to drone on or anything.","zh":"我不是想一直啰嗦个没完。","category":"smalltalk","scene":"smalltalk-boss","stage":"other","note":"drone on = 唠叨不停","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"He was just kind of mentioning that he was a little burnt out.","zh":"他就是提到自己有点倦怠了。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"Sorry to give you a really long answer.","zh":"不好意思，回答得这么长。","category":"smalltalk","scene":"smalltalk-boss","stage":"close","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"Oh no no no—not at all.","zh":"哦不不不，完全没有。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"Culture-wise—I really enjoy working here—and I've seen much much worse culture elsewhere.","zh":"文化上我很喜欢在这里工作，我在别处见过糟糕得多的文化。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"What we're doing here—is actually very respectful of people's work-life balance.","zh":"我们这里其实很尊重大家的工作生活平衡。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"We're sheltered from a lot of the fights that he's involved in.","zh":"他卷入的很多纷争，我们都被挡在了外面。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","note":"sheltered from = 被保护免于","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"He had to step up and take on those challenges.","zh":"他得站出来扛下那些挑战。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"So yeah—it makes perfect sense.","zh":"所以，这完全说得通。","category":"smalltalk","scene":"smalltalk-boss","stage":"respond","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"The founder—he's always been very team-member-first.","zh":"创始人一直都是把团队成员放在第一位。","category":"smalltalk","scene":"smalltalk-boss","stage":"other","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"Even when there are layoffs—like the severance packages are really nice.","zh":"即使有裁员，遣散补偿也很不错。","category":"smalltalk","scene":"smalltalk-boss","stage":"other","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"The other way to easily tell—is just by looking at the turnover rate.","zh":"另一个简单的判断方法就是看人员流动率。","category":"smalltalk","scene":"smalltalk-boss","stage":"other","note":"turnover rate = 离职率","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"That's another—I think—very good indicator—showing the company is definitely worth—you know—really building your career in.","zh":"我觉得这是另一个很好的指标，说明这家公司绝对值得长期发展职业。","category":"smalltalk","scene":"smalltalk-boss","stage":"close","source":"职场英文实战！1:1问老板总监为啥走💬"}
+  ],
+  "idioms": [
+    {"en":"see it coming","zh":"早有预料","example":"Okay—yeah—I saw it coming.","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"come in hot","zh":"一来就火力全开、干劲十足","example":"He came in really hot.","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"slip through","zh":"被漏掉、没记住","example":"This is one that definitely uh—you know—slipped through.","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"drone on","zh":"喋喋不休","example":"I don't mean to drone on or anything.","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"burnt out","zh":"精疲力尽、职业倦怠","example":"He was just kind of mentioning that he was a little burnt out.","source":"职场英文实战！1:1问老板总监为啥走💬"},
+    {"en":"word gets around","zh":"消息传得很快、口碑会传开","example":"And word gets around like—it's crazy.","source":"职场英文实战！1:1问老板总监为啥走💬"}
+  ],
+  "dialogues": [
+    {"id":"b11-director-leaving","title":"1:1 问老板总监为什么离职","scene":"smalltalk-boss","source":"职场英文实战！1:1问老板总监为啥走💬","turns":[
+      {"speaker":"me","role":"员工","en":"Did you already see this coming—or did this—y'know kind of come off as a surprise for you as well?","zh":"你是早就预料到了，还是对你来说也有点意外？","hint":"问老板是否预料到总监离职","keywords":["see this coming","surprise"]},
+      {"speaker":"other","role":"老板","en":"He'd been talking about it for a couple months to me.","zh":"他跟我提这事已经有几个月了。"},
+      {"speaker":"other","role":"老板","en":"He always said—'I'm here for a good time—not a long time.'","zh":"他总说：‘我来这儿是为了开心，不是为了待很久。’"},
+      {"speaker":"me","role":"员工","en":"He said many many great things—but this is one that definitely uh—you know—slipped through.","zh":"他说过很多金句，但这句我确实没记住。","hint":"说自己没记住那句话","keywords":["slipped through"]},
+      {"speaker":"other","role":"老板","en":"That's why the happy hour next week—it's called 'Good Time Not A Long Time.'","zh":"所以下周的欢送会叫‘Good Time Not A Long Time’。"},
+      {"speaker":"me","role":"员工","en":"Oh okay—all right—now I see where that is coming from.","zh":"哦，好的，现在我明白这是怎么来的了。","hint":"表示恍然大悟","keywords":["see where","coming from"]},
+      {"speaker":"other","role":"老板","en":"He was just kind of mentioning that he was a little burnt out.","zh":"他就是提到自己有点倦怠了。"},
+      {"speaker":"other","role":"老板","en":"Sorry to give you a really long answer.","zh":"不好意思，回答得这么长。"},
+      {"speaker":"me","role":"员工","en":"Oh no no no—not at all.","zh":"哦不不不，完全没有。","hint":"让对方别介意","keywords":["not at all"]},
+      {"speaker":"me","role":"员工","en":"Culture-wise—I really enjoy working here—and I've seen much much worse culture elsewhere.","zh":"文化上我很喜欢在这里工作，我在别处见过糟糕得多的文化。","hint":"肯定公司文化","keywords":["culture-wise","elsewhere"]},
+      {"speaker":"me","role":"员工","en":"We're sheltered from a lot of the fights that he's involved in.","zh":"他卷入的很多纷争，我们都被挡在了外面。","hint":"理解总监的压力","keywords":["sheltered from"]},
+      {"speaker":"me","role":"员工","en":"So yeah—it makes perfect sense.","zh":"所以，这完全说得通。","hint":"表示理解","keywords":["makes perfect sense"]},
+      {"speaker":"other","role":"老板","en":"The founder—he's always been very team-member-first.","zh":"创始人一直都是把团队成员放在第一位。"},
+      {"speaker":"me","role":"员工","en":"The other way to easily tell—is just by looking at the turnover rate.","zh":"另一个简单的判断方法就是看人员流动率。","hint":"提出看离职率","keywords":["turnover rate"]}
+    ]}
+  ]
+}

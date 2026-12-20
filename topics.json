@@ -1,0 +1,1566 @@
+[
+  {
+    "id": "1on1",
+    "name": "和老板 1:1",
+    "en": "1:1 with Your Manager",
+    "desc": "和直属老板一对一沟通进展、困难和需求时使用",
+    "situations": [
+      {
+        "name": "1:1 刚开始寒暄进入正题时",
+        "phrases": [
+          "Alrighty, let's jump in. What's first on your list?",
+          "I just wanna give some time to catch up with you guys.",
+          "Super interested in learning more about what we're gonna be talking about today.",
+          "Sure, yeah, let's do it."
+        ]
+      },
+      {
+        "name": "有好消息想分享时",
+        "tip": "先抛钩子再给数据，更有感染力",
+        "phrases": [
+          "Got some good news — you want to see it?",
+          "An experiment that we launched is showing really really promising results.",
+          "There's some hard data that we can use from this experiment to tell that story.",
+          "I couldn't be happier with the progress we've been making.",
+          "I think this really kind of changes the way people interact with our product.",
+          "I haven't really sensed a lot of pushback from the business either.",
+          "It's just the flexibility and the autonomy that I get to do things."
+        ]
+      },
+      {
+        "name": "想提一个问题或疑虑时",
+        "phrases": [
+          "One question that I do have is...",
+          "Another question that I had is regarding prioritization.",
+          "Because if we're just gonna let this one slip — that's my concern.",
+          "Personally I just found it problematic that no one really knows what's going on.",
+          "Why was the recommendation not taken? What was the reason?"
+        ]
+      },
+      {
+        "name": "工作量太大想推掉新需求时",
+        "tip": "先说现状再说顾虑，不要直接说 No",
+        "phrases": [
+          "Given my current workload, I'm concerned that I won't be able to give this request the attention it deserves.",
+          "I'm currently managing several priorities, but I can look into this later.",
+          "We have a bit of a skeleton crew, and we get pulled in a lot of different directions.",
+          "It feels like we are always competing for engineer resources."
+        ]
+      },
+      {
+        "name": "老板给你反馈或建议时",
+        "phrases": [
+          "Thank you so much for that context — that's super helpful.",
+          "I think you're spot on with the accountability piece.",
+          "I appreciate you helping me stay focused on that as well.",
+          "Appreciate the transparency.",
+          "I know where you're coming from.",
+          "It's a good growth opportunity.",
+          "This is gonna go a long way towards cementing your role as a thought leader.",
+          "I appreciate it. Nothing but good vibes.",
+          "I'm just here at the right time."
+        ]
+      },
+      {
+        "name": "想请老板给你直接反馈时",
+        "phrases": [
+          "Always feel free to let me know. I feel like sometimes I might come off a little blunt.",
+          "Between you and I, we can be very blunt.",
+          "We're both really receptive to feedback — or at least I try to be.",
+          "Tell me if this is like totally not true."
+        ]
+      },
+      {
+        "name": "向老板争取成长与影响力时",
+        "phrases": [
+          "Time's flying and gotta talk about it sooner than later.",
+          "Let's talk about that, and then we'll figure out what that growth path looks like.",
+          "It's something that I've put some thoughts into for sure.",
+          "I don't want to just build features so I can be successful.",
+          "I'm a big advocate for a lot of the ideas around platformizing some of the components that we have.",
+          "The hope is that we're all gonna be co-owners of this service.",
+          "So we are essentially creating a framework to help enable everyone else.",
+          "I want to enable others to be able to meaningfully contribute.",
+          "Rather than building five different bespoke experiences, we can have one unified approach that becomes more robust over time."
+        ]
+      },
+      {
+        "name": "和老板聊团队负面情绪时",
+        "phrases": [
+          "Some of the feedback that I'm getting from the team is that it feels like this project has become a huge time suck.",
+          "On one hand... But then on the other hand...",
+          "The fact that we have to get something in front of the VP always makes people feel nervous.",
+          "The design team feels a little rushed.",
+          "The timeframe felt really tight.",
+          "One week we're going one direction, the other week we're going to a completely different direction.",
+          "Maybe that's the reason why he feels like orders are being barked his way.",
+          "That's maybe one thing that we're hoping to avoid in the future.",
+          "I get that—we could have definitely done things better.",
+          "I think this is probably more of a culture thing that we have here."
+        ]
+      },
+      {
+        "name": "和老板聊职场潜规则时",
+        "phrases": [
+          "Roadmapping is always hard. I've seen this problem everywhere.",
+          "Everyone is playing this game of putting a date on paper just to buy some time with the executives.",
+          "Is there actually a better way to approach this?",
+          "Maybe the way that we phrase it is we don't have enough engineers.",
+          "We have a lot of great minds and we have a lot of great ideas, but we don't have enough engineers to work on it.",
+          "We have to hold the fort.",
+          "It's not a bad problem to have.",
+          "Just gotta see things in a positive light, be real about the challenges, not get too down."
+        ]
+      },
+      {
+        "name": "1:1 收尾确认后续时",
+        "phrases": [
+          "Cool. Does that make sense?",
+          "Yep, that makes sense.",
+          "I will circle back with you.",
+          "Thanks for bringing it up, man. I really appreciate that.",
+          "I just don't wanna take up a lot of time."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "weekly-sync",
+    "name": "周会",
+    "en": "Weekly Sync",
+    "desc": "团队例行周会上轮流汇报进度、同步风险时使用",
+    "situations": [
+      {
+        "name": "周会开场请大家轮流更新时",
+        "phrases": [
+          "Let's open the floor for updates. Who would like to start?",
+          "Cool beans. Let's dive in. Sarah, wanna kick us off with the design update?",
+          "I'd like to start by reviewing the notes from our last meeting."
+        ]
+      },
+      {
+        "name": "轮到你汇报进度时",
+        "tip": "先说结论（是否按计划），再说细节",
+        "phrases": [
+          "I'll be giving an update on Project Lunch Break that was assigned to me.",
+          "Based on the latest updates from the team, we're on track to meet our target delivery date.",
+          "Hopefully we'll have a few of them completed by end of this week, so we can hand them off to tech next week.",
+          "However, I've already spoken with the design manager, and we are going to have a lot of these tickets picked up tomorrow."
+        ]
+      },
+      {
+        "name": "进度有延迟要解释时",
+        "phrases": [
+          "There's been a bit of delay due to folks being out during the long weekend.",
+          "We've encountered a few challenges during the past week, and I'll provide an update on how we're addressing them.",
+          "It doesn't take long for them to build it. It's like the process in between.",
+          "All that usually takes about like a week or two."
+        ]
+      },
+      {
+        "name": "把发言交给下一个人时",
+        "phrases": [
+          "Marcus, I'll popcorn over to you for the next update.",
+          "Thanks for the updates, team. Let's move forward and discuss the next item on our agenda."
+        ]
+      },
+      {
+        "name": "别人汇报完你想追问时",
+        "phrases": [
+          "Where do we stand with all of this?",
+          "Sorry — the tech team or design?",
+          "Could you go back to your doc and maybe talk a little more about exactly what that is?",
+          "All right, this is helpful. Thank you."
+        ]
+      },
+      {
+        "name": "听不懂对方在说什么时",
+        "phrases": [
+          "Just to make sure I'm following, you're saying the meeting got moved to Thursday, right?",
+          "Sorry, I caught most of that. Did you say you need this by end of day?",
+          "Let me make sure I got this right, you want me to send the report to David, not the whole team.",
+          "Could you give me an example of what that would look like?",
+          "What would that look like in practice?",
+          "Can you walk me through a scenario?",
+          "Could you walk me through that a bit more?",
+          "What do you mean by that exactly?",
+          "Can you break that down for me?"
+        ],
+        "tip": "复述确认/请举例/请展开，都不像“我没听懂”"
+      },
+      {
+        "name": "工作交接时",
+        "phrases": [
+          "Just to catch the group up...",
+          "We think there was just some confusion there.",
+          "So going forward, from an ownership perspective...",
+          "As a group, we can figure that out.",
+          "I'm more than happy to, but just want to make sure that aligns with whatever [boss] has in mind.",
+          "Feel free to do whatever is easier for you.",
+          "Maybe I'm just overlooking it.",
+          "From a design perspective, it should be pretty straightforward.",
+          "The other thing that I wanted to also quickly touch on is...",
+          "Let me go ahead and share that thread with you guys."
+        ]
+      },
+      {
+        "name": "周会收尾同步通知时",
+        "phrases": [
+          "FYI, there will be a training session next week for the new software.",
+          "Let's do a quick check-in on Monday to see where everyone stands.",
+          "If anything comes up before then, just message me or drop it in the channel."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stakeholder-update",
+    "name": "给高层/相关方汇报",
+    "en": "Stakeholder & Exec Update",
+    "desc": "向高层或相关方做正式汇报、演示时使用",
+    "situations": [
+      {
+        "name": "开场自我介绍时",
+        "phrases": [
+          "Good morning everyone. My name is Jason and I am a Product Manager focusing on our client acquisition product.",
+          "Hi everyone, my name is Jason and I am one of the PMs on the team.",
+          "Thanks for passing over to me."
+        ]
+      },
+      {
+        "name": "百人远程汇报开场致谢团队时",
+        "phrases": [
+          "Thank you so much for the intro, and thank you all for joining us here today.",
+          "First of all, I wanted to do a quick shout out to everyone who's been involved in this project.",
+          "This truly has been an incredible display of cross-functional teamwork across two different teams.",
+          "I really appreciate everyone's dedication, thoughtfulness, and collaboration."
+        ]
+      },
+      {
+        "name": "介绍今天讲什么时",
+        "tip": "先给全局框架，高层更容易跟上",
+        "phrases": [
+          "Today I'll be doing a deeper dive into [product name].",
+          "Before we dive in, I wanted to do a quick intro to client segmentation.",
+          "We kind of break it into four different sections as we can see on the screen.",
+          "We have three big goals for the team.",
+          "We'll talk a little more about that as we move through the presentation.",
+          "Many of you probably have seen the announcement that the recent integration has finally went live.",
+          "I wanted to show you guys exactly what that user experience looks like—and also dig into some data as well."
+        ]
+      },
+      {
+        "name": "翻页并先对齐背景时",
+        "phrases": [
+          "Next slide please.",
+          "Before we get started, I wanted to do a quick level set.",
+          "The simplest way to think about it is a lead intake form."
+        ]
+      },
+      {
+        "name": "共享屏幕演示产品时",
+        "phrases": [
+          "So let me go ahead and share my screen.",
+          "Alrighty—is everybody able to see this?",
+          "As you scroll down—you will notice this nice-looking widget on their website with our branding on it.",
+          "If you click on this link—it takes you to our co-branded landing page.",
+          "If you just click on the CTA—it takes you through the default flow."
+        ]
+      },
+      {
+        "name": "展开讲数据和例子时",
+        "phrases": [
+          "So here's actually one example of a recent experiment we launched.",
+          "The number to the right shows extremely strong results bottom of the funnel.",
+          "We've already uncovered some interesting insights and here's a couple of examples.",
+          "So our big hypothesis is that...",
+          "Then diving a little deeper — so the first one is...",
+          "Next slide please.",
+          "So what I did—I put together a rough version of a dashboard.",
+          "Let me share again.",
+          "If we're tying this back to the goal of increasing our market share..."
+        ]
+      },
+      {
+        "name": "讲取舍和策略时",
+        "phrases": [
+          "I had to help the team prioritize the highest impact areas and make clear tradeoffs.",
+          "We want to focus on the low-hanging fruit — the biggest opportunity to begin with.",
+          "We don't want to create a one-size-fits-all sort of solution.",
+          "We need to carefully consider the potential ramifications of this change in our strategy.",
+          "But it's obviously more complicated than that, right?",
+          "We want to be able to get feedback, then determine whether or not we want to put further investment.",
+          "I think the name of the game is 'launch and learn'.",
+          "As long as we have alignment there, it's probably worth exploring.",
+          "From there we can take that back as learning and figure out what the next steps are."
+        ]
+      },
+      {
+        "name": "向VP提问或补充时",
+        "phrases": [
+          "Quick question—are we thinking about putting this chatbot on the partner's website?",
+          "One quick thing I wanted to mention...",
+          "I can definitely chime in here.",
+          "So I think that'll also be super helpful.",
+          "I think you guys get the point."
+        ]
+      },
+      {
+        "name": "讲业务挑战时",
+        "phrases": [
+          "However, today we do face a couple of challenges.",
+          "From a business problem perspective, the reason why we want to work on this integration is that we have limited chat coverage.",
+          "Which creates a disconnect, an incohesive experience within our ecosystem."
+        ]
+      },
+      {
+        "name": "总结并交棒给下一位时",
+        "phrases": [
+          "So just a quick recap:",
+          "That's a huge saving in time spent.",
+          "I'm gonna go ahead and hand it over to Jason.",
+          "With that said, I am going to hand it over to Nick to show us how easy it is to create client segmentation.",
+          "Yeah—it's great—a hundred percent.",
+          "Learn something new today."
+        ]
+      },
+      {
+        "name": "业绩没达标要汇报时",
+        "tip": "数字+原因一起给，紧接着说已经在做什么，最后给建议、负责人和时间",
+        "phrases": [
+          "We came in at $40,000 this month—about $10,000 short of target.",
+          "We ran into some pushback on the proposal—but we've already gone back with updated terms based on their feedback.",
+          "We fell short by $10,000 this month—mostly because a deal didn't go as planned.",
+          "So we've already set up a call with their decision maker—to walk through next steps.",
+          "We expect to recover next month—once the new sales rep is fully ramped up.",
+          "We're on track to hit our target by December—the pipeline has already started to pick up this week.",
+          "We missed our sales target this month—mostly because a few deals slipped into next month.",
+          "Given that—I'd recommend we prioritize those three delayed deals.",
+          "I'll personally follow up with each of them by Friday—and I'll have an updated forecast for you by Monday."
+        ]
+      },
+      {
+        "name": "用数据讲故事时",
+        "tip": "做对比、说来源、判断是季节性/一次性还是真实趋势",
+        "phrases": [
+          "Revenue went from a hundred thousand in October—to one twenty thousand in November—up 20 percent.",
+          "Revenue grew this month mostly because of organic search.",
+          "Most of the growth came from our North America market.",
+          "This is probably just a seasonal bump from Black Friday.",
+          "We got a press mention that week—so I wouldn't expect this to repeat.",
+          "Revenue is up compared to last November too—not just last month—so this looks like real growth.",
+          "Based on what we see now—we're moving in the right direction.",
+          "Things are starting to look better—we'll have more information once the data is fully baked.",
+          "So organic search actually brought in more money—even with a smaller relative number."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kickoff",
+    "name": "项目启动会",
+    "en": "Project Kickoff",
+    "desc": "新项目第一次会议，介绍成员、背景、目标和分工时使用",
+    "situations": [
+      {
+        "name": "欢迎大家、互相介绍时",
+        "phrases": [
+          "Good afternoon, everyone. It's such a pleasure to see everyone here.",
+          "I don't think I've had the opportunity to meet everyone.",
+          "For those who haven't met, I'm Jason. I'm on the product team.",
+          "Before we begin, could everyone briefly introduce themselves? I'd love to get to know you.",
+          "I'd like to extend a warm welcome to our guest — John.",
+          "I'll go ahead and just kick it off."
+        ]
+      },
+      {
+        "name": "交代项目背景时",
+        "phrases": [
+          "Before we dive in — I just wanted to provide some quick background to make sure everyone has context.",
+          "Just to provide a quick summary of the project:",
+          "We're still very much in the early stages of what we're looking to do and determining scope.",
+          "Just to catch the group up...",
+          "I'm trying to talk about this in its simplest form.",
+          "The way that we're currently kind of doing business is...",
+          "What is lacking is, we're unable to make changes in real time.",
+          "Then on top of that, something that we're also not doing enough is..."
+        ]
+      },
+      {
+        "name": "说明本次会议目标时",
+        "tip": "用 By the end of this call… 让目标具体可检验",
+        "phrases": [
+          "By the end of this call, we wanna be aligned on the launch timeline and clear on who owns what.",
+          "The expected outcome of this meeting is...",
+          "Before we jump in, let's establish the main objectives for today's meeting. How does that sound?",
+          "I think this one should be a pretty easy meeting.",
+          "Just very quickly, wanted to kind of walk through what are some of the goals that we're trying to achieve with this project.",
+          "I think a lot of us are already pretty much aligned, so maybe we don't have to go into the specifics.",
+          "Then on top of that, just talking about ownership and checkpoint."
+        ]
+      },
+      {
+        "name": "鼓励大家参与时",
+        "phrases": [
+          "Before we begin, I'd like to encourage everyone to participate and share their perspectives.",
+          "Feel free to jump in anytime, or put questions in the chat if something needs a deeper dive.",
+          "I would love for some engagement and some questions on this.",
+          "That's kind of like the gist of the story. I wanted to pause for any questions that the team might have.",
+          "What does everybody think? Any questions, comments, compliments?"
+        ]
+      },
+      {
+        "name": "敲定分工和下一步时",
+        "phrases": [
+          "And lastly, next steps and owners, so we all leave with clear action items.",
+          "Sarah, you'll update the design draft by Wednesday.",
+          "I'll send out a summary with all of this by end of day.",
+          "So going forward, from an ownership perspective...",
+          "As a group, we can figure that out.",
+          "I'm more than happy to, but just want to make sure that aligns with whatever [boss] has in mind.",
+          "Sounds good to everybody?",
+          "Is there any unresolved questions or concerns from the team?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sprint-planning",
+    "name": "排期与优先级（Sprint Planning）",
+    "en": "Sprint Planning & Prioritization",
+    "desc": "排期、估时、讨论优先级和资源取舍时使用",
+    "situations": [
+      {
+        "name": "说明资源有限要排优先级时",
+        "phrases": [
+          "There's almost always more we want to do than the resources we have.",
+          "It's just that we have so many ideas piled up.",
+          "We want to focus on the low-hanging fruit — the biggest opportunity to begin with.",
+          "We're gonna prioritize beforehand without engineering, so that we are all aligned.",
+          "From a prioritization perspective, there are two things that I'm thinking about.",
+          "The first one is: what is the impact of the feature.",
+          "That kind of segues into the second thing that I care about—what is the level of effort?",
+          "It's basically a low-hanging fruit for us."
+        ]
+      },
+      {
+        "name": "请工程团队估时时",
+        "phrases": [
+          "If everybody here is aligned that this is the right way to go — why don't we get a quick estimate from this team?",
+          "If we're able to get a quick estimate from the team, I'm all ears as well.",
+          "That's probably something that I might have to defer to the tech team."
+        ]
+      },
+      {
+        "name": "时间来不及要坦白时",
+        "tip": "先说 to be honest / real talk 铺垫，再给事实",
+        "phrases": [
+          "So I just wanna be honest here.",
+          "So just real talk, right — by Friday, we're not gonna be able to get this done.",
+          "The reality is we won't be able to do it in the next few days.",
+          "So it's not something we're gonna be able to turn on in two days."
+        ]
+      },
+      {
+        "name": "提议缩小范围先做 MVP 时",
+        "phrases": [
+          "We can definitely take an MVP approach for the time being.",
+          "At least that should be good enough to get us started for sure.",
+          "We could improve activation without waiting for a perfect solution.",
+          "Later we can work backwards and start integrating each individual event.",
+          "We're also starting with the smaller and the easier components.",
+          "These are the smaller components that don't require us to fully migrate off of the current infrastructure.",
+          "We also want to be able to iterate quickly and be able to adapt.",
+          "We scaled that down to something that's much more feasible."
+        ]
+      },
+      {
+        "name": "确认新的截止时间时",
+        "phrases": [
+          "Are we aligned on pushing the deadline to next Friday?",
+          "First, we agreed to push the deadline to next Friday, so we have more time to finalize the budget.",
+          "The timeline is the main thing we're still working through.",
+          "Hopefully by Tuesday we should have all the design ready, and then we can just take it from there.",
+          "That will at least give us a day of turnaround time if we need to make any changes."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "retro",
+    "name": "复盘会",
+    "en": "Retrospective",
+    "desc": "项目结束或出问题后，回顾哪里做得好、哪里要改进时使用",
+    "situations": [
+      {
+        "name": "说明复盘目的、不是追责时",
+        "tip": "先说清不是 pointing fingers，大家才敢说真话",
+        "phrases": [
+          "It's really about — when something happens — can we look back, reflect on it, and make sure it doesn't happen again?",
+          "I don't mean it in the sense where we're gonna be pointing fingers.",
+          "Maybe we should do a retro—just to hear everybody out and get the facts on the table.",
+          "Let's try and figure out what the root causes are, and then what are some changes that we can make.",
+          "We're not in crisis mode, so it's okay—that's not gonna be the vibe.",
+          "I would like to keep things focused on the work."
+        ]
+      },
+      {
+        "name": "肯定做得好的地方时",
+        "phrases": [
+          "Great job! This looks awesome — it's all coming together.",
+          "This is the kind of performance we want to see.",
+          "Thank you so much for taking that lead and doing that.",
+          "Even though it wasn't fully accurate — at least that got the team to think and started making corrections.",
+          "Just wanted to say kudos to him even though he's not here."
+        ]
+      },
+      {
+        "name": "指出问题和痛点时",
+        "phrases": [
+          "So it's just creating a lot of friction for the entire team.",
+          "When they're redoing stuff like this, it means less time for other high priority projects.",
+          "I was actually surprised that that knowledge only lives in Jordan or Anthony's head.",
+          "I guess no matter how much we do this, this always happens.",
+          "Message sent doesn't mean message received.",
+          "There was just a lot of changes along the way.",
+          "The timeframe felt really tight.",
+          "One week we're going one direction, the other week we're going to a completely different direction.",
+          "The design team feels a little rushed."
+        ]
+      },
+      {
+        "name": "提出改进方案时",
+        "phrases": [
+          "So that we don't have to deal with that same bottleneck.",
+          "At the end of the day, it's gonna make everyone's life easier.",
+          "We should try to save time by learning from others' experiences instead of reinventing the wheel.",
+          "We didn't even need to have a meeting in the first place — that would have saved everybody time.",
+          "That's maybe one thing that we're hoping to avoid in the future.",
+          "What are some simple things that we can do to create a little bit of alignment?"
+        ]
+      },
+      {
+        "name": "复盘收尾时",
+        "phrases": [
+          "And let's go over the action items.",
+          "Hey team, I want to thank everybody for a productive meeting."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brainstorm",
+    "name": "头脑风暴",
+    "en": "Brainstorming",
+    "desc": "集体想点子、讨论方案时使用",
+    "situations": [
+      {
+        "name": "开始头脑风暴时",
+        "phrases": [
+          "Let's brainstorm ideas that can move the needle for our quarterly sales targets.",
+          "Before we begin, I'd like to encourage everyone to participate and share their perspectives.",
+          "What are some simple things that we can do to create a little bit of alignment?",
+          "Let's make sure we're solving the right problem first.",
+          "What's the core issue we're trying to address here?",
+          "Before we go further, can we align on what success looks like for this?"
+        ]
+      },
+      {
+        "name": "抛出自己的想法时",
+        "tip": "用 thinking out loud 降低压力，说错也没关系",
+        "phrases": [
+          "I'm just thinking out loud.",
+          "I think one of the hypotheses that I have is...",
+          "So maybe one thing we can consider is adding something like 'Not now.'",
+          "Another potential alternative that I have thought of is...",
+          "That's probably just some recommendation or maybe an idea that I have."
+        ]
+      },
+      {
+        "name": "附和别人的想法时",
+        "phrases": [
+          "Plus one to the point you just made.",
+          "I think that aligns well with what we've seen so far.",
+          "Thanks for your comment. You brought up a super valid point.",
+          "Yeah, that's a good question. I was thinking about that as well.",
+          "That makes a lot of sense.",
+          "There's merit to both—it's both true and not true."
+        ]
+      },
+      {
+        "name": "提出质疑、换个角度时",
+        "phrases": [
+          "Playing devil's advocate may reveal hidden opportunities we haven't explored yet.",
+          "Can we validate this assumption with market research?",
+          "I want to pressure-test that assumption a little.",
+          "What are we basing that on?",
+          "The numbers I'm seeing tell a slightly different story."
+        ]
+      },
+      {
+        "name": "收集想法、结束讨论时",
+        "phrases": [
+          "Any other thoughts?",
+          "I feel like we have some good ideas down.",
+          "Obviously things need to bake out.",
+          "We can take this back to the design team.",
+          "Some of the takeaways for me—"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "client",
+    "name": "客户会/跨部门对接",
+    "en": "Client & Cross-functional Meetings",
+    "desc": "和客户或其他部门对接需求、讲方案时使用",
+    "situations": [
+      {
+        "name": "开场感谢对方时间时",
+        "phrases": [
+          "Thank you all for making the time today. I know calendars are super packed, so I really appreciate it.",
+          "I wish to thank you all for coming on such short notice.",
+          "I've been really enjoying working with your team."
+        ]
+      },
+      {
+        "name": "了解对方背景时",
+        "phrases": [
+          "I'd be curious to hear your background and your perspective.",
+          "I can definitely share a little more about my background.",
+          "Do you guys have any sort of diagram, any sort of flowchart?",
+          "I feel like I've never really officially learned about your background—where you came from, who you are, what you worked on in the past.",
+          "How was your experience there? Did you like it?"
+        ]
+      },
+      {
+        "name": "共享屏幕讲方案时",
+        "phrases": [
+          "Let me know if you're able to see my screen. I can zoom in to make it bigger.",
+          "I'm gonna do a quick walkthrough of the design to make sure we're all on the same page.",
+          "Before I share the design, just wanted to see if anyone got any questions.",
+          "Just wanted to throw out some numbers there to make sure people feel comfortable with the volume.",
+          "Let me go ahead and share my screen.",
+          "Is everybody able to see it?",
+          "Are you guys able to see my screen?"
+        ]
+      },
+      {
+        "name": "对方问到你答不上来时",
+        "tip": "不要硬答，承诺回头跟进更专业",
+        "phrases": [
+          "That's a really great question. Let me get back to you shortly.",
+          "I don't have the answer off the top of my head. Let's grab Jennifer and see what she thinks.",
+          "She can probably give you a little more context around exactly what logic is involved.",
+          "That's probably something that I might have to defer to the tech team.",
+          "That's a good question. I'll do a check on that and get back to you.",
+          "I'm not 100% sure off the top of my head, but I'll double check and send you an update after this meeting.",
+          "That's already on our radar, but I want to confirm our assumptions before giving a definitive answer.",
+          "I haven't dug into that yet, but here's how I'd approach it.",
+          "I can check and confirm with the team after this meeting."
+        ]
+      },
+      {
+        "name": "照顾对方的其他优先级时",
+        "phrases": [
+          "I just want to be cognizant of them having all other competing priorities as well.",
+          "I'm not gonna push anyone to do extra work.",
+          "Working with them, figuring out a timeline — that's also gonna be super important.",
+          "It's not necessarily your fault—it's just the nature of platform.",
+          "I totally hear you—it's totally understandable.",
+          "Whenever we need them to support us, it usually takes months of prioritization as well as roadmapping."
+        ]
+      },
+      {
+        "name": "跨部门谈优先级与合作时",
+        "phrases": [
+          "My question in a nutshell is—how would you want me to prioritize your use cases?",
+          "From a prioritization perspective, there are two things that I'm thinking about.",
+          "The first one is: what is the impact of the feature.",
+          "That kind of segues into the second thing that I care about—what is the level of effort?",
+          "We have no dependency on another team to do this for us.",
+          "It's basically a low-hanging fruit for us.",
+          "If you tell me that if we deliver it you're gonna use it, then I'll push for it.",
+          "I'll obviously communicate if we can't deliver it.",
+          "I am not opposed to any architectural decision—it all comes down to whatever makes the most sense.",
+          "As long as those two things align, I'm okay and open to go with whichever decision."
+        ]
+      },
+      {
+        "name": "对接收尾时",
+        "phrases": [
+          "I actually created an Excel doc which I can also share with the team shortly after.",
+          "I'll touch base with the marketing team to discuss the campaign's performance.",
+          "Thank you all for your time and input today. Great discussion, everyone. Have a good rest of your day.",
+          "The next step is—once you have the PRD, then we can have our tech people meet.",
+          "I will reach out to you next week.",
+          "Thank you for your patience with my technical difficulties.",
+          "I definitely appreciate it, I think there are a lot of ways we can collaborate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "meeting-host",
+    "name": "主持会议控场",
+    "en": "Hosting & Running a Meeting",
+    "desc": "作为主持人开场、控时间、拉回跑题、收尾时使用",
+    "situations": [
+      {
+        "name": "会议开始等人到齐时",
+        "phrases": [
+          "Give it a couple more minutes for others to join.",
+          "Looks like a few more folks are joining. Welcome, welcome. We'll get started in just a minute.",
+          "I think we have pretty much everyone here except for [someone].",
+          "I think we've got most of the group, so let's go ahead and kick things off.",
+          "Hello everyone, can you hear me okay?"
+        ]
+      },
+      {
+        "name": "开场说明议程和目的时",
+        "phrases": [
+          "Hi team, before we start, shall we begin with a quick overview of the agenda?",
+          "I'll drop the agenda in the chat right now.",
+          "The reason why we're meeting today is...",
+          "We have about 30 minutes and 3 items.",
+          "The agenda for the meeting is not set in stone. We can make adjustments if needed.",
+          "Just very quickly, wanted to kind of walk through what are some of the goals that we're trying to achieve with this project."
+        ]
+      },
+      {
+        "name": "邀请没发言的人表态时",
+        "tip": "点名时加 What's your take，比 Any comments 更有效",
+        "phrases": [
+          "Hey Dana, we haven't heard from ops yet. What's your take on this?",
+          "I wanna make sure we hear everyone. Marcus, why don't you finish your thought first, and then Sarah, I'll come to you next.",
+          "I'm gonna pause real quick, just because I already see a hand up.",
+          "Hey guys, am I going too fast?",
+          "I would love for some engagement and some questions on this."
+        ]
+      },
+      {
+        "name": "想把跑题的讨论拉回来时",
+        "tip": "先肯定对方，再提议 take it offline",
+        "phrases": [
+          "I think that's a really great point. But I don't want us to go down a rabbit hole.",
+          "Let's put it in the parking lot and circle back after, so we stay on track.",
+          "I don't think we'll be able to figure this out during this call. Let's take it offline.",
+          "We'll park it and take it offline so we stay on time.",
+          "Let's avoid discussing that sensitive issue. It's going to open a can of worms.",
+          "Let's talk on that too—because that's like a whole separate work stream.",
+          "I wanna make sure we stay focused on the objective.",
+          "Can we table this and come back to it?"
+        ]
+      },
+      {
+        "name": "有人说太久需要打断时",
+        "phrases": [
+          "Hey, sorry to jump in, Marcus. In the interest of time, could you wrap up in the next minute?",
+          "Quick time check. We've got about ten minutes left, so let's try to land a decision soon.",
+          "I think we're running out of time. Let's move on to the next item.",
+          "Due to time constraints, let's table the discussion on budget revisions until next week.",
+          "I would like to keep things focused on the work."
+        ]
+      },
+      {
+        "name": "总结确认共识时",
+        "phrases": [
+          "So what I'm hearing is the first draft is done with one open question on the timeline.",
+          "Before we move on to the next topic, can we make sure we're all on the same page?",
+          "Great, let's lock that in and move on to next steps.",
+          "Yeah, good point, Marcus. Let me add that to the notes.",
+          "Some of the takeaways for me—",
+          "Sounds good to everybody?",
+          "Is there any unresolved questions or concerns from the team?",
+          "I will send a recap to the group in email as well as on Slack.",
+          "Just making sure those who are not able to attend today at least know what the action items are."
+        ]
+      },
+      {
+        "name": "被老板在会上突然 cue 时",
+        "tip": "不必硬接正题，用自嘲幽默接梗把气氛带松",
+        "phrases": [
+          "Yeah—yeah, yeah—I get hungry.",
+          "You don't—like seeing me on days where I don't have my lunch on time.",
+          "Well—plus it's Friday.",
+          "That's basically like doubling the fun. Doubling the pleasure for me.",
+          "Nothing gets better than this.",
+          "I'm not 100% sure off the top of my head, but I'll double check and send you an update after this meeting.",
+          "I haven't dug into that yet, but here's how I'd approach it.",
+          "I don't have the data offhand, but based on what I know, our conversion rate has been around 10% for similar campaigns."
+        ]
+      },
+      {
+        "name": "会议收尾时",
+        "phrases": [
+          "We're almost out of time, so let's wrap things up. Let me quickly recap what we covered.",
+          "Is there anything I missed or any last questions before we wrap up?",
+          "If there's no further questions — I think we have some clear next steps.",
+          "I'll send out a summary with all of this by end of day.",
+          "That's all for today.",
+          "It was good seeing y'all—but lunch is waiting.",
+          "I can schedule another follow-up on Monday or Tuesday.",
+          "We can just regroup on Monday or Tuesday, depending on everyone's availability.",
+          "Thanks everyone—have a good one—see you soon."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "disagree",
+    "name": "提不同意见与推决策",
+    "en": "Disagreeing & Driving Decisions",
+    "desc": "对方案有不同看法、需要推动团队做决定时使用",
+    "situations": [
+      {
+        "name": "先叠甲表明对事不对人时",
+        "phrases": [
+          "I'm kind of just playing the devil's advocate here.",
+          "To be honest, I don't feel good pushing back on ideas. I wanted to make that perfectly clear.",
+          "I like those ideas. I'm just thinking about how that works with us.",
+          "It's nothing personal."
+        ],
+        "tip": "先铺垫再反对，对方更容易听进去"
+      },
+      {
+        "name": "先承认对方观点时",
+        "tip": "先 I see your point，再表达分歧，显得不对抗",
+        "phrases": [
+          "I see your point, but let me clarify my perspective.",
+          "I know where you're coming from.",
+          "Yeah, I think that's fair.",
+          "I'm all for not creating dummy data."
+        ]
+      },
+      {
+        "name": "表达不同意见时",
+        "phrases": [
+          "It sounds like we're not quite on the same page.",
+          "Hold on — I want to make sure some things are clear here though.",
+          "I don't think that's gonna throw people off, to be honest.",
+          "But I just want someone to at least think about this a little more.",
+          "But on the other hand—from the perspective of our company...",
+          "So what is happening today—or like the problem that I see—is...",
+          "The way we're doing it feels a bit scattered.",
+          "I want to pressure-test that assumption a little.",
+          "The numbers I'm seeing tell a slightly different story."
+        ]
+      },
+      {
+        "name": "要求拿数据说话时",
+        "phrases": [
+          "Can we validate this assumption with market research?",
+          "We should really figure out this project's ROI before making any commitments to it.",
+          "So we can make decisions based on facts and real numbers instead of just opinions.",
+          "I would use this data as your smoking gun for the revenue side.",
+          "Can we take a look at the data first before we move forward?",
+          "Can we reconcile that first?"
+        ]
+      },
+      {
+        "name": "提醒考虑长期风险时",
+        "phrases": [
+          "Before we make a decision, let's play devil's advocate and evaluate the long-term implications.",
+          "We need to carefully consider the potential ramifications of this change in our strategy.",
+          "But again — risk versus reward. It's not my call in those areas."
+        ]
+      },
+      {
+        "name": "指出流程问题、避免变成告状时",
+        "phrases": [
+          "The only thing that I just wanted to make sure we're doing in the future is actually having a discussion over some of these things.",
+          "Some of these items come out of nowhere.",
+          "It's not trivial work. It's actually pretty involved.",
+          "I don't think we ever had a discussion or even negotiation.",
+          "The roadmap was meant to protect us from situations like this.",
+          "If we're just putting a date for the sake of putting a date, it's easy.",
+          "If we actually want to put a date that represents something, I think we also have to think about a better process for it.",
+          "We just need to be consistent, because everything is literally interconnected."
+        ],
+        "tip": "把问题归到流程，不针对人"
+      },
+      {
+        "name": "提出具体改进方案时",
+        "phrases": [
+          "Why don't we do something about aligning on what we're gonna be using as the source of truth for the data?",
+          "I think it will be a lot easier going forward.",
+          "What I can do—I can create a doc.",
+          "If you guys feel like there's anything else you want to add—we can totally do that as well.",
+          "Just to make sure there is that connection, or that transition, happening as seamlessly as possible."
+        ]
+      },
+      {
+        "name": "谈判中拿回主导权时",
+        "phrases": [
+          "Let's make sure we're solving the right problem first.",
+          "What's the core issue we're trying to address here?",
+          "Before we go further, can we align on what success looks like for this?",
+          "I wanna make sure we stay focused on the objective.",
+          "Can we table this and come back to it?",
+          "Let's set a checkpoint. If I don't have an update by Thursday, ping me.",
+          "I'd rather come to you with a clear recommendation than something half-baked."
+        ]
+      },
+      {
+        "name": "推动大家做决定时",
+        "phrases": [
+          "Let's hear both sides and make a call — how does that sound?",
+          "Quick time check. We've got about ten minutes left, so let's try to land a decision soon.",
+          "I think we've reached a decision on the previous issue, and we can now focus on the next one. How does that sound?",
+          "It feels like that might be the only option we have.",
+          "I am not opposed to any architectural decision—it all comes down to whatever makes the most sense.",
+          "As long as those two things align, I'm okay and open to go with whichever decision."
+        ]
+      },
+      {
+        "name": "邀请别人也反驳自己时",
+        "phrases": [
+          "Please always push back on me as well.",
+          "When you come in with your blue-sky thinking, you're actually expanding my horizon.",
+          "I'm not gonna be right. And I'm never gonna be always right.",
+          "If there's anything that you guys wanna push for and you think it makes a lot of sense, I'm all ears.",
+          "As long as we can just talk about it and have an open discussion."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conflict",
+    "name": "处理冲突与被甩锅",
+    "en": "Handling Conflict & Blame",
+    "desc": "和别人起冲突、被误解或被甩锅时，冷静说明事实并修复关系",
+    "situations": [
+      {
+        "name": "先表示理解对方时",
+        "phrases": [
+          "I understand that one hundred percent.",
+          "I also understand where they're coming from.",
+          "She probably got caught off guard, and that's never a great feeling.",
+          "I understand people can perceive things differently.",
+          "I wanna assume best intent as well.",
+          "So I'm totally open to it.",
+          "I can see where it's coming from.",
+          "I feel it from both sides.",
+          "I totally hear you—it's totally understandable."
+        ]
+      },
+      {
+        "name": "说明你这边的事实时",
+        "tip": "用事实和证据说话，不带情绪",
+        "phrases": [
+          "Let me give you my part of the story.",
+          "To be fair, I did let her know.",
+          "She never responded. I can send you that thread.",
+          "I wanted to save time and it's something that's already out there.",
+          "That's exactly what happened in short.",
+          "I feel like I've been very respectful to the team.",
+          "Everything is good with every other designer though.",
+          "I don't think I'm doing anything differently than any of them—and I'm treating everyone like the same."
+        ]
+      },
+      {
+        "name": "向老板说明情况时",
+        "phrases": [
+          "I'm just gonna skip right to it, and then I'll kind of tell you how I addressed it with them, so we're all on the same page.",
+          "And I'll be honest, like it is kind of mixed messaging.",
+          "I kind of saw this coming in a way.",
+          "I just didn't see this coming at all—because it sort of just came out of nowhere.",
+          "I feel like I actually followed whatever process they have in place.",
+          "I felt like we had some form of consensus.",
+          "I don't mind owning up to mistakes or even miscommunications.",
+          "I don't know if that was personal, but maybe it was related to the situation."
+        ]
+      },
+      {
+        "name": "被同事告状后找老板时",
+        "tip": "弱化冲突→要具体反馈→区分事实与感受→点出 pattern→表明愿意合作",
+        "phrases": [
+          "It wasn't like a big deal, but I just wanted to make sure I understand exactly what he is thinking.",
+          "So just trying to understand what the problem is.",
+          "If there is any constructive criticism or feedback—I'm definitely open to hearing him out.",
+          "If this all comes down to feelings—then there is no way I can control that because it's very abstract.",
+          "There is a pattern of him getting pissed off—but there's no pattern of understanding why that is.",
+          "So that's what I'm trying to get to the bottom of.",
+          "But I definitely wanna make sure there is a clear path forward working with him.",
+          "I want to be able to work with him. Just because we're on the same team and I do see us working together in the future."
+        ]
+      },
+      {
+        "name": "主动道歉修复关系时",
+        "phrases": [
+          "I'll send her a message letting her know — sorry. Even though I think we both had the best intention, it did cost unnecessary work for you.",
+          "Message sent doesn't mean message received.",
+          "My intention was not to challenge you. My intention was just to understand the product better.",
+          "My point wasn't to prove him wrong.",
+          "The point was to make a better product."
+        ]
+      },
+      {
+        "name": "小组讨论跨部门矛盾时",
+        "phrases": [
+          "A lot of it's natural—it's inherent to us being in different roles, right?",
+          "We want to have some tension. That's good tension.",
+          "It's not always just puppies and roses—that's okay.",
+          "Some people gotta address the feelings first before you can get to the facts, right?",
+          "There's merit to both—it's both true and not true.",
+          "That feeling is just a symptom—getting to the root problem of some things we can fix.",
+          "I would love to dig in more—how are y'all doing discovery?",
+          "For design, it feels like it's coming out of nowhere.",
+          "Let's try and figure out what the root causes are, and then what are some changes that we can make."
+        ]
+      },
+      {
+        "name": "跨部门对日期流程有分歧时",
+        "phrases": [
+          "We're not launching this on June 20th, we're completing the work on June 20th.",
+          "We just wanted to have a little wiggle room.",
+          "That's perfectly reasonable.",
+          "I'm just putting the date out there as a reference.",
+          "Going forward, should we actually add a target date, or should we always put it in a comment?",
+          "Okay, cool, sounds good. We'll do that in the future."
+        ],
+        "tip": "先解释→快速认可→当场敲定新流程"
+      },
+      {
+        "name": "把焦点拉回合作时",
+        "phrases": [
+          "Let's avoid actions that could exacerbate tensions between different departments. Instead, we should focus on how to better collaborate.",
+          "I'm trying to think of ways to balance that relationship.",
+          "We complement each other, right? We all have our strengths and weaknesses.",
+          "I don't mean it in the sense where we're gonna be pointing fingers.",
+          "We need to agree on some sort of baseline when it comes to communication.",
+          "It's gonna be more efficient if we just get together—three of us.",
+          "As long as we're aligned, that's what I care about.",
+          "So I'm sure we can work it out tomorrow.",
+          "It's just a miscommunication.",
+          "That's fair—there should be more collaboration as early as possible."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "perf-career",
+    "name": "绩效与职业发展",
+    "en": "Performance & Career Growth",
+    "desc": "绩效评估、自评、和老板聊成长方向时使用",
+    "situations": [
+      {
+        "name": "老板开场谈绩效时",
+        "phrases": [
+          "Speaking of which, do you wanna talk about performance?",
+          "I wasn't sure exactly when that was gonna be, so I just put it on the agenda.",
+          "If you have it ready, I'd love to go over it.",
+          "I won't bury the lede then."
+        ]
+      },
+      {
+        "name": "听老板讲绩效结果时",
+        "phrases": [
+          "You came out of the gate swinging and did a really good job.",
+          "It's really just a matter of time.",
+          "Next year it's just about how do you crank out wins on a more regular basis.",
+          "I really appreciate that. I'd love to take a look at the review in more detail."
+        ]
+      },
+      {
+        "name": "讲这期做得好的地方时",
+        "tip": "用「做了什么 + 带来什么结果」的结构",
+        "phrases": [
+          "One area that went really well is improving the support handoff when ticket volume increased.",
+          "That reduced follow-up questions by about 40 percent, which supported our goal of faster, more reliable reporting.",
+          "I caught inconsistent definitions before leadership review and aligned Finance and Ops on one source of truth."
+        ]
+      },
+      {
+        "name": "讲自己的成长时",
+        "phrases": [
+          "This cycle, I grew a lot in owning ambiguous work.",
+          "I got stronger at spotting patterns instead of only fixing one-off issues.",
+          "I learned to align earlier when priorities were shifting.",
+          "I can't say that I'm like the best at it yet. I'm still getting better."
+        ]
+      },
+      {
+        "name": "感谢老板和同事时",
+        "phrases": [
+          "I appreciate your guidance in helping me pressure-test the dashboard before leadership review.",
+          "I'm grateful to Finance and Ops for working through the definitions with me.",
+          "Thank you for the guidance, and thanks to the team for the collaboration. I'm glad we were all focused on the same goal.",
+          "For me, this really just comes down to three things.",
+          "First of all, thank you for the support.",
+          "Everything you did just made it so much easier.",
+          "I do appreciate the support that I'm getting from you as well as from the team."
+        ]
+      },
+      {
+        "name": "不确定反馈是针对谁时",
+        "phrases": [
+          "I thought that was feedback for me. But I guess that was feedback regarding the entire presentation, right?",
+          "Got it. Okay, that makes sense."
+        ]
+      },
+      {
+        "name": "聊下一阶段目标时",
+        "phrases": [
+          "Next cycle, I wanna keep growing in stakeholder management.",
+          "Communication is one of those things where PMs have to master and get really good at.",
+          "Learning how to balance all that is really important.",
+          "In the near term, I still probably see myself more on track for a Lead PM.",
+          "I feel I'm not quite there yet.",
+          "I sometimes think I'm a little impatient, which is something that I'm still working on.",
+          "In the longer term, becoming a people manager is something that I should consider doing.",
+          "I felt like that's one area that I need to get better at—from a communication perspective."
+        ]
+      },
+      {
+        "name": "向资深同事请教时",
+        "phrases": [
+          "Hey John, I'd love to pick your brain on how to improve my presentation skills. Can I schedule some time with you?",
+          "I appreciate your patience as I work on this."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-meeting",
+    "name": "会前闲聊",
+    "en": "Pre-meeting Small Talk",
+    "desc": "线上会议开始前等人时的轻松寒暄",
+    "situations": [
+      {
+        "name": "刚进会议确认音视频时",
+        "phrases": [
+          "Yeah, loud and clear! Can you hear me?",
+          "My internet's been a little shaky, so let me know if I cut out.",
+          "Sorry, I was on mute.",
+          "Sorry, I'm late — my previous meeting ran over.",
+          "Can you hear us?",
+          "Are you guys able to hear it?",
+          "Oh, no worries."
+        ]
+      },
+      {
+        "name": "问候对方近况时",
+        "phrases": [
+          "How's your day going so far?",
+          "While we wait, how's everyone's week going?",
+          "Happy Monday! How was your weekend? Did you do anything fun or interesting?",
+          "How was your weekend?",
+          "Any weekend plans?",
+          "What is good, guys?",
+          "Hopefully this is the last meeting of your day.",
+          "It's late for you guys—probably had a long day.",
+          "How's your Thursday?"
+        ]
+      },
+      {
+        "name": "回答对方的问候时",
+        "phrases": [
+          "It was good, pretty quiet and relaxing.",
+          "I'm still waking up a little, but I've got my coffee. How about you?",
+          "Yeah, same here. I'm on my second cup already.",
+          "It's going, man. It's Friday.",
+          "I like that—'Fri-yay.' I'm gonna start saying that going forward.",
+          "It's been going pretty good so far. How was your day so far?",
+          "There's been a lot going on.",
+          "Pretty good, just a little scrambled today."
+        ]
+      },
+      {
+        "name": "发现同事状态不好时",
+        "phrases": [
+          "You look like you're about to pass out.",
+          "You sound really tired, and you look really tired. I feel really bad for you.",
+          "Are you doing okay?",
+          "I think you should really just take the day off and not worry about this too much.",
+          "All that legwork—you can just leave that to me.",
+          "You should just take the time off and get better.",
+          "Cool—feel better!",
+          "It is what it is, but the good thing is she's in good spirits.",
+          "I hope she gets better soon—that's a real bummer.",
+          "Hopefully all is good with them."
+        ]
+      },
+      {
+        "name": "冷场时主动破冰时",
+        "tip": "拿时差、周五、对方安静/午饭等眼前小事开个玩笑",
+        "phrases": [
+          "You guys are three hours closer to the weekend.",
+          "I guess there are pros and cons.",
+          "Yep—double-edged sword.",
+          "I've been seeing you but I haven't been hearing from you.",
+          "Quiet nowadays.",
+          "You look like you had salad for lunch."
+        ]
+      },
+      {
+        "name": "聊天气和所在地时",
+        "phrases": [
+          "Where are you located?",
+          "How's the weather over there?",
+          "Kind of gloomy, honestly. It's been raining on and off all day.",
+          "How do you like living in New York?",
+          "I'm thinking about visiting New York. Any restaurant recommendations?",
+          "Dude—it's chilly. It's chilly here in LA.",
+          "It's like cloudy—it looks like it's gonna rain—but it doesn't rain. It's kind of stuck in between.",
+          "If it was 70 and sunny—you'd wanna be outside and not working."
+        ]
+      },
+      {
+        "name": "用 Speaking of 转到共同兴趣时",
+        "tip": "抓住对方话里的关键词联想，Speaking of… 顺势带到你想聊的",
+        "phrases": [
+          "Speaking of McDonald's—you know, they recently came out with this new thing called McCrispy.",
+          "And apparently it's good—so I've been looking forward to trying it.",
+          "I wonder how these compare.",
+          "Oh nice—I'll try to find it.",
+          "McDonald's is worth a trip."
+        ]
+      },
+      {
+        "name": "了解对方背景时",
+        "phrases": [
+          "What brought you to this company? Where were you before?",
+          "How did you land your first job as a product manager?",
+          "Where did you go to school?",
+          "What did you major in college?"
+        ]
+      },
+      {
+        "name": "轮流自我介绍时",
+        "phrases": [
+          "Thank you—happy to meet you.",
+          "I go by the name Jason.",
+          "I'm based in LA—and I've been on the team for just a little more than a year.",
+          "Oh—sorry—I was on mute.",
+          "I'll popcorn over to Jason.",
+          "Hopefully I don't get judged. A lot of pressure."
+        ]
+      },
+      {
+        "name": "聊远程办公与回办公室时",
+        "phrases": [
+          "I personally do value in-person interaction, I think that always makes a huge difference.",
+          "I also enjoy going to the office every once in a while.",
+          "I'm definitely down for hybrid.",
+          "It would be nice to have a mix.",
+          "Some conversations are a lot more natural when you're in the office.",
+          "So it just really depends.",
+          "I get more done in less time at home.",
+          "Hundred percent.",
+          "There's never a good time, I mean let's be honest.",
+          "Maybe I'm being a little too greedy."
+        ]
+      },
+      {
+        "name": "闲聊结束进入正题时",
+        "phrases": [
+          "Anyways, it was great catching up with you. Let's get down to business now.",
+          "Well, I know we're both busy, so let me pull up my notes and we can get started.",
+          "I think we can go ahead and get started.",
+          "We got goals that are due Friday, so...",
+          "Man—well, do you guys want to go through some metrics or...?",
+          "I'll go next."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-coworker",
+    "name": "和同事闲聊",
+    "en": "Small Talk with Coworkers",
+    "desc": "在办公室或线上和同事轻松聊天时使用",
+    "situations": [
+      {
+        "name": "打招呼问近况时",
+        "phrases": [
+          "Hey, good morning. How are you doing?",
+          "Busy but good! It's nice when things finally start to click.",
+          "What's up, my peeps?",
+          "And we're over hump day.",
+          "Thank you—happy to meet you."
+        ]
+      },
+      {
+        "name": "聊周末和假期计划时",
+        "phrases": [
+          "Do you have any plans for the weekend?",
+          "Nothing big. I'm thinking of trying a new ramen place with a friend.",
+          "I'm just gonna relax and catch up on some shows.",
+          "Do you have any trips coming up?",
+          "I'm heading home for a few days at the end of the month.",
+          "You got a holiday Monday.",
+          "For sure. Look forward to it."
+        ]
+      },
+      {
+        "name": "聊春节时",
+        "phrases": [
+          "Chinese New Year is coming up, and this is a holiday that often comes up at work.",
+          "Chinese New Year is the most important holiday in Chinese culture.",
+          "It's similar to Christmas or New Year in the US. It's very family focused.",
+          "The date actually changes every year, but it's usually between late January and mid February.",
+          "This year is the Year of the Horse, so you'll see a lot of horse decorations during this time.",
+          "Families often watch the Spring Festival Gala, make foods like dumplings or tangyuan, and give red envelopes for good luck.",
+          "If I say I'm taking time off for Chinese New Year, that's usually what I mean."
+        ],
+        "tip": "What/Why/When/Who/Where/How 框架"
+      },
+      {
+        "name": "同事分享旅行经历想接话时",
+        "tip": "先提问给对方空间，再补充自己相关经历",
+        "phrases": [
+          "Have you been before, or is this your first time visiting Japan?",
+          "Oh yeah—it's got everything.",
+          "Oh—that sounds bomb!",
+          "I bet it's great! I bet it's great.",
+          "I've never been to Tokyo, but I did go to Osaka and Kyoto—two very different cities.",
+          "It's great for just walking around exploring the city."
+        ]
+      },
+      {
+        "name": "同事吐槽倒霉事想接话时",
+        "tip": "共情→确认细节→给建议→举例佐证→找积极面",
+        "phrases": [
+          "Did you have a screenshot, like the conversation you have with—the customer support?",
+          "I'm sure they should—they should have honored that.",
+          "What you should do is—instead of throwing that coupon away—you should burn it.",
+          "I bet you that.",
+          "My friend did something similar to that.",
+          "I know, right?",
+          "Well—at least you got your groceries?",
+          "I hope she gets better soon—that's a real bummer."
+        ]
+      },
+      {
+        "name": "分享自己的经历和比较时",
+        "phrases": [
+          "Which is nothing compared to LA. LA—you're in traffic all day, every day.",
+          "Driving to downtown is a different story.",
+          "A traffic is traffic. It's just depending on who you're comparing yourself to.",
+          "First time I came here was like a Monday evening.",
+          "I came here—everything was closed.",
+          "I'm guessing the sky's the limit—you know—there's always more you could do.",
+          "For those of you who have pets, I highly recommend...",
+          "Just something to consider."
+        ]
+      },
+      {
+        "name": "用眼前的事开启话题时",
+        "tip": "交通、灯、附近公园——身边的小事最好开口",
+        "phrases": [
+          "I do like the fact that there's no traffic.",
+          "Oh by the way—why did those lights just turn off?",
+          "Do you know what's going on with the park that's close to the office?",
+          "How is everyone's Easter?"
+        ]
+      },
+      {
+        "name": "约在办公室见面时",
+        "phrases": [
+          "When are you planning to come in office tomorrow? I'm just asking because I want to say hi to you.",
+          "I'll be in the office full day on Thursday.",
+          "On Thursday if you're in the office, I will see you for sure.",
+          "I'm a huge believer in in-person connection."
+        ]
+      },
+      {
+        "name": "同事来找你但你在忙时",
+        "phrases": [
+          "I'm in the middle of something right now. Can we discuss this in a bit?",
+          "I'm not the best person for this, but let me find someone who can help."
+        ]
+      },
+      {
+        "name": "道别并邀请对方时",
+        "phrases": [
+          "Just let me know when you're in town!",
+          "Next time you're in LA, you should definitely try it out.",
+          "Hopefully next time you're in town, we can set a date.",
+          "Are any of you guys coming to California next week?",
+          "Thanks everyone—have a good one—see you soon."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "smalltalk-boss",
+    "name": "和老板闲聊",
+    "en": "Small Talk with Your Boss",
+    "desc": "和老板（尤其跨时区）轻松聊天、建立关系时使用",
+    "situations": [
+      {
+        "name": "感谢老板配合时间时",
+        "phrases": [
+          "Thanks for scheduling the meeting at like 1:00 PM your time, at 10:00 AM my time.",
+          "First of all, I apologize for a late afternoon meeting."
+        ]
+      },
+      {
+        "name": "聊工作习惯和作息时",
+        "phrases": [
+          "I usually go from 8:30 to 5. That's generally speaking my hours.",
+          "I try not to schedule any early meetings because my brain is still not fully functioning.",
+          "What I usually do is just accept it, and then propose a new time.",
+          "Sometimes I'm a little slow to respond, just because I'm still in the process of activating myself."
+        ]
+      },
+      {
+        "name": "介绍自己背景时",
+        "phrases": [
+          "I was actually born and raised in China. But I came to the US when I was thirteen.",
+          "What about yourself?",
+          "Before that, I mostly worked for smaller startups.",
+          "That was probably the biggest exposure I've had to scale.",
+          "There were parts that I liked about it—work-life balance is great.",
+          "As far as personal growth, I was struggling there because your span and your scope is so narrow.",
+          "With greater responsibility comes greater challenges.",
+          "How was your experience there? Did you like it?",
+          "That's the same story with a lot of companies."
+        ]
+      },
+      {
+        "name": "随口聊生活时",
+        "phrases": [
+          "At least you get different seasons.",
+          "Those are the tradeoffs, right?",
+          "We are in the holiday mode, you know, things are slowing down.",
+          "What was for lunch?",
+          "It's hard to describe, but...",
+          "One day I'll send you guys a photo."
+        ]
+      },
+      {
+        "name": "老板问起家里近况时",
+        "tip": "先说好消息，再讲问题和下一步，最后落到积极面",
+        "phrases": [
+          "She's doing good.",
+          "That's gotten a lot better.",
+          "The recommended next step is going to be radiation.",
+          "We are a little concerned about just the frequency.",
+          "So we'll just have to see—the logistics is something that we have to figure out as well.",
+          "The good thing is right now she seems okay.",
+          "Fortunately—we have pet insurance."
+        ]
+      },
+      {
+        "name": "对方分享难事要共情时",
+        "phrases": [
+          "Oh dude—that's a lot of stuff.",
+          "I'm sorry you got to deal with that.",
+          "No worries dude—all good—all good.",
+          "Got it—that makes sense.",
+          "In a way it's good and bad."
+        ]
+      },
+      {
+        "name": "聊天结束道别时",
+        "phrases": [
+          "It was really nice meeting and catching up with you.",
+          "Just feel free to reach out to me whenever you need anything.",
+          "Alright, thank you. Have a good one.",
+          "All right—look forward to it."
+        ]
+      },
+      {
+        "name": "聊同事离职和公司文化时",
+        "tip": "先问对方是否预料到，再表达理解和对公司的认可",
+        "phrases": [
+          "Did you already see this coming—or did this—y'know kind of come off as a surprise for you as well?",
+          "Oh okay—all right—now I see where that is coming from.",
+          "Culture-wise—I really enjoy working here—and I've seen much much worse culture elsewhere.",
+          "We're sheltered from a lot of the fights that he's involved in.",
+          "So yeah—it makes perfect sense.",
+          "The other way to easily tell—is just by looking at the turnover rate."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "interview",
+    "name": "面试",
+    "en": "Job Interview",
+    "desc": "求职面试中回答问题、介绍自己时使用",
+    "situations": [
+      {
+        "name": "面试开场寒暄时",
+        "phrases": [
+          "Thank you so much for getting up early to chat, it was very nice meeting you.",
+          "I can definitely share a little more about my background."
+        ]
+      },
+      {
+        "name": "被问 Tell me about yourself 时",
+        "phrases": [
+          "Currently, I'm working as a PM at a large fintech company, where I'm focused on lead conversion and personalization.",
+          "As a PM, I pretty much see myself as the bridge between business and technology.",
+          "Previously, I've worked across a range of product areas, such as onboarding, conversion funnel, partner integrations, and internal tools.",
+          "Some of those roles were early stage, where we were pretty much building from scratch, which taught me a lot about how to prioritize and move fast with limited resources.",
+          "So I've had to be comfortable in both environments.",
+          "What I'm looking for now is a role where I can do this at a bigger scale.",
+          "That balance is something I've had to navigate a lot, and I think that's where I can add value quickly."
+        ],
+        "tip": "Present → Past → Future"
+      },
+      {
+        "name": "被问到难题需要思考时",
+        "tip": "争取几秒思考时间，比慌张作答好",
+        "phrases": [
+          "That's a really good question. Can you give me a moment to think about this real quick?",
+          "Yeah, I think that's fair."
+        ]
+      },
+      {
+        "name": "被问优点/形容自己时",
+        "phrases": [
+          "For me, I would say I am resilient, scrappy, and analytical.",
+          "I think the first word would be kind.",
+          "That kind of segue into my third strength, which is that I'm very analytical and data-driven.",
+          "I'm able to stay grounded in those moments, and I don't get thrown off easily.",
+          "I am comfortable working within constraints, getting creative and finding practical ways to make progress."
+        ]
+      },
+      {
+        "name": "讲 PM 工作经验时",
+        "phrases": [
+          "As a PM, we're constantly dealing with ambiguity, shifting priorities, and different opinions across teams.",
+          "There's almost always more we want to do than the resources we have.",
+          "I use data to bring clarity, align the team, and push decisions forward.",
+          "I try to bring the team back to the goal, clarify what we're solving for, and keep people moving forward.",
+          "My role was to pretty much help turn those ideas into clear experiments."
+        ]
+      },
+      {
+        "name": "讲从0到1项目时",
+        "phrases": [
+          "Speaking of zero-to-one products, back in twenty-nineteen, one of the biggest bets for [company] was...",
+          "We were running into two big issues.",
+          "I spent time with my engineering team to better understand architecture and the constraints we're dealing with.",
+          "I spoke with all the cross-functional stakeholders.",
+          "Some of the pushback I got was...",
+          "It would be more reasonable for us to take on some of the heavy lifting.",
+          "Limiting the experiment to a smaller market first, just to limit the blast radius.",
+          "Fast forward to about seven weeks later...",
+          "As a result, we launched this project in a small pilot market to begin with.",
+          "After that worked, we also quickly scaled to additional markets."
+        ]
+      },
+      {
+        "name": "说太多想停下来时",
+        "phrases": [
+          "I know I just rambled a lot, I'm just gonna pause here and see if you got any questions for me.",
+          "Does that make sense?",
+          "That pretty much wraps up this project.",
+          "I know I've just spoken a lot, so I'm just gonna pause there and see if you guys have any questions for me."
+        ]
+      },
+      {
+        "name": "面试结束道别时",
+        "phrases": [
+          "Let's plan on me circling back with you by Friday with an update.",
+          "Likewise, thanks for staying up and have a good time."
+        ]
+      }
+    ]
+  }
+]

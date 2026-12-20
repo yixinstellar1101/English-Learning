@@ -1,0 +1,423 @@
+{
+  "phrases": [
+    {
+      "en": "We came in at $40,000 this month—about $10,000 short of target.",
+      "zh": "这个月我们做到了 4 万美元，比目标少了大约 1 万。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "note": "先给数字+差距，不说 failed/mistake",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We ran into some pushback on the proposal—but we've already gone back with updated terms based on their feedback.",
+      "zh": "方案遇到了一些阻力，但我们已经根据反馈提交了更新后的条款。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We fell short by $10,000 this month—mostly because a deal didn't go as planned.",
+      "zh": "这个月差了 1 万，主要是因为一单没按计划走。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "note": "fall short by = 差了多少",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "So we've already set up a call with their decision maker—to walk through next steps.",
+      "zh": "所以我们已经约了对方的决策人通话，过一下后续步骤。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We hit 80% of target this month—about $10,000 short—mainly because of a pricing hiccup.",
+      "zh": "这个月完成了目标的 80%，差约 1 万，主要是定价上出了点小岔子。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "note": "hiccup = 小问题，弱化语气",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "But we've already corrected it for the next quote.",
+      "zh": "不过下次报价我们已经修正了。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We expect to recover next month—once the new sales rep is fully ramped up.",
+      "zh": "等新销售完全上手，我们预计下个月能恢复。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "note": "ramp up = 上手/进入状态",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We're projecting a rebound based on the new campaign we just launched.",
+      "zh": "基于刚上线的新活动，我们预测会反弹。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We're on track to hit our target by December—the pipeline has already started to pick up this week.",
+      "zh": "我们有望在 12 月达标，这周 pipeline 已开始回暖。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "We missed our sales target this month—mostly because a few deals slipped into next month.",
+      "zh": "这个月没完成销售目标，主要是有几单推迟到了下个月。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "Given that—I'd recommend we prioritize those three delayed deals.",
+      "zh": "鉴于此，我建议我们优先跟进那三单延迟的。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "decide",
+      "note": "用 recommendation 收尾",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "I'll personally follow up with each of them by Friday—and I'll have an updated forecast for you by Monday.",
+      "zh": "我周五前会亲自逐一跟进，周一前给你更新后的预测。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "close",
+      "note": "next step + owner + timeline",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "Alright—that's how you turn a rough number into something people can act on.",
+      "zh": "好了，这就是如何把难看的数字变成大家能据此行动的东西。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "close",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "Revenue went from a hundred thousand in October—to one twenty thousand in November—up 20 percent.",
+      "zh": "收入从 10 月的 10 万涨到 11 月的 12 万，增长 20%。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "note": "别只报一个数字，要做对比",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Revenue grew this month mostly because of organic search.",
+      "zh": "本月收入增长主要来自自然搜索。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Most of the growth came from our North America market.",
+      "zh": "大部分增长来自北美市场。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "This is probably just a seasonal bump from Black Friday.",
+      "zh": "这可能只是黑五带来的季节性上涨。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "note": "seasonal bump = 季节性上扬",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "We got a press mention that week—so I wouldn't expect this to repeat.",
+      "zh": "那周我们上了媒体报道，所以我不认为这会重复。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "risk",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Revenue is up compared to last November too—not just last month—so this looks like real growth.",
+      "zh": "和去年 11 月比也涨了，不只是比上个月，所以这看起来是真实增长。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Based on what we see now—we're moving in the right direction.",
+      "zh": "从目前看到的情况，我们在朝正确方向走。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "note": "数据不全时用趋势表达",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Things are starting to look better—we'll have more information once the data is fully baked.",
+      "zh": "情况开始好转，等数据完全出来会有更多信息。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "note": "fully baked = 数据完整/成熟",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "So organic search actually brought in more money—even with a smaller relative number.",
+      "zh": "所以尽管百分比更小，自然搜索实际带来的钱更多。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "update",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Relative numbers show the percentage change—absolute numbers show the actual dollar amount—and together—they will give you the full picture.",
+      "zh": "相对数显示百分比变化，绝对数显示实际金额，两者结合才能看到全貌。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "other",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "Thank you for watching—have a good one.",
+      "zh": "感谢观看，祝你愉快。",
+      "category": "work",
+      "scene": "exec-report",
+      "stage": "close",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    }
+  ],
+  "idioms": [
+    {
+      "en": "winging it",
+      "zh": "临场发挥、边做边摸索",
+      "example": "They don't—we're all just winging it.",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "according to plan",
+      "zh": "按计划",
+      "example": "That's why things don't always go according to plan.",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "fall short",
+      "zh": "未达到、差一点",
+      "example": "We fell short by $10,000 this month—mostly because a deal didn't go as planned.",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "ramp up",
+      "zh": "上手、进入状态",
+      "example": "We expect to recover next month—once the new sales rep is fully ramped up.",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "pick up",
+      "zh": "好转、回升",
+      "example": "The pipeline has already started to pick up this week.",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼"
+    },
+    {
+      "en": "seasonal bump",
+      "zh": "季节性上涨",
+      "example": "This is probably just a seasonal bump from Black Friday.",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "fully baked",
+      "zh": "完全成熟、数据完整",
+      "example": "We'll have more information once the data is fully baked.",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    },
+    {
+      "en": "the full picture",
+      "zh": "全貌",
+      "example": "Together—they will give you the full picture.",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "b10-report-miss",
+      "title": "月度汇报业绩没达标",
+      "scene": "exec-report",
+      "source": "全英汇报 | 进展不顺时如何高情商控场💼",
+      "turns": [
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "We missed our sales target this month—mostly because a few deals slipped into next month.",
+          "zh": "这个月没完成销售目标，主要是有几单推迟到了下个月。",
+          "hint": "说出没达标及原因",
+          "keywords": [
+            "missed",
+            "slipped"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "We fell short by $10,000 this month—mostly because a deal didn't go as planned.",
+          "zh": "这个月差了 1 万，主要是因为一单没按计划走。",
+          "hint": "给出差距金额",
+          "keywords": [
+            "fell short"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "So we've already set up a call with their decision maker—to walk through next steps.",
+          "zh": "所以我们已经约了对方的决策人通话，过一下后续步骤。",
+          "hint": "说已采取的行动",
+          "keywords": [
+            "decision maker",
+            "next steps"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "We expect to recover next month—once the new sales rep is fully ramped up.",
+          "zh": "等新销售完全上手，我们预计下个月能恢复。",
+          "hint": "讲接下来的恢复预期",
+          "keywords": [
+            "recover",
+            "ramped up"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "We're on track to hit our target by December—the pipeline has already started to pick up this week.",
+          "zh": "我们有望在 12 月达标，这周 pipeline 已开始回暖。",
+          "hint": "给出信心",
+          "keywords": [
+            "on track",
+            "pick up"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "Given that—I'd recommend we prioritize those three delayed deals.",
+          "zh": "鉴于此，我建议我们优先跟进那三单延迟的。",
+          "hint": "给出建议",
+          "keywords": [
+            "recommend",
+            "prioritize"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "销售负责人",
+          "en": "I'll personally follow up with each of them by Friday—and I'll have an updated forecast for you by Monday.",
+          "zh": "我周五前会亲自逐一跟进，周一前给你更新后的预测。",
+          "hint": "明确负责人和时间",
+          "keywords": [
+            "follow up",
+            "forecast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b10-data-story",
+      "title": "汇报中用数据讲故事",
+      "scene": "exec-report",
+      "source": "全英汇报 | 如何用拆解数据做好报告📊",
+      "turns": [
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "Revenue went from a hundred thousand in October—to one twenty thousand in November—up 20 percent.",
+          "zh": "收入从 10 月的 10 万涨到 11 月的 12 万，增长 20%。",
+          "hint": "做前后对比",
+          "keywords": [
+            "went from",
+            "up 20 percent"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "Most of the growth came from our North America market.",
+          "zh": "大部分增长来自北美市场。",
+          "hint": "说清增长来源",
+          "keywords": [
+            "growth came from"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "Revenue is up compared to last November too—not just last month—so this looks like real growth.",
+          "zh": "和去年 11 月比也涨了，所以这看起来是真实增长。",
+          "hint": "判断是否真实趋势",
+          "keywords": [
+            "compared to",
+            "real growth"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "Paid ads grew 50 percent—that's a relative number.",
+          "zh": "付费广告增长了 50%，这是相对数。",
+          "hint": "先讲相对数",
+          "keywords": [
+            "relative number"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "But if we look at the absolute numbers—paid ads added ten thousand dollars—and organic search added fifteen thousand dollars—because it started from a bigger number.",
+          "zh": "但看绝对数，付费广告增加 1 万，自然搜索增加 1.5 万，因为基数更大。",
+          "hint": "再讲绝对数",
+          "keywords": [
+            "absolute numbers",
+            "bigger number"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "So organic search actually brought in more money—even with a smaller relative number.",
+          "zh": "所以尽管百分比更小，自然搜索实际带来的钱更多。",
+          "hint": "得出结论",
+          "keywords": [
+            "brought in"
+          ]
+        },
+        {
+          "speaker": "me",
+          "role": "增长负责人",
+          "en": "Things are starting to look better—we'll have more information once the data is fully baked.",
+          "zh": "情况开始好转，等数据完全出来会有更多信息。",
+          "hint": "数据不全时收尾",
+          "keywords": [
+            "fully baked"
+          ]
+        }
+      ]
+    }
+  ]
+}
