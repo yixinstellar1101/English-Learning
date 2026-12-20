@@ -88,6 +88,9 @@ a.src{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}a.s
 .vid:hover{border-color:var(--acc)}.vid span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;font-size:11px}
 .idiom{display:flex;flex-direction:column;margin:0}.idiom .meta{margin-top:auto;padding-top:10px}
 .ex{margin-top:8px;font:italic 15px/1.55 "Source Serif 4",Georgia,serif;border-left:2px solid var(--acc-soft);padding-left:10px}
+.dcard{display:flex;flex-direction:column;margin:0}.dcard .meta:last-child{margin-top:auto;padding-top:10px}
+.dt{font-weight:600;font-size:16px;line-height:1.4}
+.dfirst{margin-top:8px;font:14px/1.5 "Source Serif 4",Georgia,serif;color:var(--mut);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.dfirst b{font:500 12px Inter,sans-serif}
 @media (max-width:560px){.turn{max-width:100%}.toast{left:16px;max-width:none}.top .stat{display:none}}
 </style>
 </head>
@@ -217,16 +220,31 @@ function renderIdioms(){
   $("#iq").oninput=draw; $("#shuf").onclick=()=>{list.sort(()=>Math.random()-.5);draw();}; draw();
 }
 
-let dIdx = store.get("dIdx",0), step = 0;
+let dIdx = store.get("dIdx",0), step = 0, dOpen = store.get("dOpen",false), dScene = store.get("dScene","");
+function openDrill(i){ dIdx=i; dOpen=true; step=0; store.set("dIdx",i); store.set("dOpen",true); }
 function renderDrill(){
   if (!D.dialogues.length){ $("#main").innerHTML=`<div class="empty">还没有对话</div>`; return; }
+  if (!dOpen){
+    const scenes = [...new Set(D.dialogues.map(g=>g.scene))];
+    const list = D.dialogues.map((g,i)=>({g,i})).filter(({g})=>!dScene||g.scene===dScene);
+    $("#main").innerHTML = `<div class="bar"><button class="chip ${dScene?"":"on"}" data-ds="">全部 ${D.dialogues.length}</button>${scenes.map(s=>`<button class="chip ${dScene===s?"on":""}" data-ds="${s}">${esc(SCENES[s]||s)}</button>`).join("")}</div>
+      <div class="grid">${list.map(({g,i})=>{ const first=g.turns[0]||{}; const mine=g.turns.filter(t=>t.speaker==="me").length;
+        return `<div class="card flip dcard" data-open="${i}"><div class="meta" style="margin:0 0 6px"><span class="tag">${esc(SCENES[g.scene]||g.scene)}</span>${g.source==="常用补充"?`<span class="tag extra">常用补充</span>`:""}</div>
+        <div class="dt">${esc(g.title)}</div>
+        <div class="dfirst"><b>${first.speaker==="me"?"你":esc(first.role||"对方")}：</b>${esc(first.en||"")}</div>
+        <div class="meta">${g.turns.length} 轮 · 你说 ${mine} 句</div></div>`;}).join("")}</div>`;
+    document.querySelectorAll("[data-ds]").forEach(b=>b.onclick=()=>{dScene=b.dataset.ds;store.set("dScene",dScene);renderDrill();});
+    document.querySelectorAll("[data-open]").forEach(c=>c.onclick=()=>{openDrill(+c.dataset.open);renderDrill();window.scrollTo(0,0);});
+    return;
+  }
   dIdx = Math.min(dIdx, D.dialogues.length-1);
   const g = D.dialogues[dIdx];
-  $("#main").innerHTML = `<div class="bar"><select id="dSel">${D.dialogues.map((x,i)=>`<option value="${i}" ${i===dIdx?"selected":""}>${esc(SCENES[x.scene]||"")} · ${esc(x.title)}</option>`).join("")}</select>
+  $("#main").innerHTML = `<div class="bar"><button class="btn ghost" id="dBack">← 所有对练</button><select id="dSel">${D.dialogues.map((x,i)=>`<option value="${i}" ${i===dIdx?"selected":""}>${esc(SCENES[x.scene]||"")} · ${esc(x.title)}</option>`).join("")}</select>
     <button class="btn ghost" id="dReset">从头开始</button></div>
     <div class="stat" style="margin-bottom:12px">${src(g.source)} · 轮到你时先自己开口说，再点“看参考说法”。</div>
     <div id="turns"></div><div class="bar" id="dCtl"></div>`;
   $("#dSel").onchange=e=>{dIdx=+e.target.value;store.set("dIdx",dIdx);step=0;renderDrill();};
+  $("#dBack").onclick=()=>{dOpen=false;store.set("dOpen",false);renderDrill();};
   $("#dReset").onclick=()=>{step=0;renderDrill();};
   const draw = () => {
     let html = "";
@@ -285,7 +303,7 @@ function renderTopics(){
   $("#tBack").onclick=()=>{topicId="";store.set("topic","");renderTopics();};
   $("#tHide").onclick=()=>{hideEn=!hideEn;store.set("hideEn",hideEn);renderTopics();};
   document.querySelectorAll("[data-reveal]").forEach(c=>c.onclick=e=>{if(e.target.closest("[data-say]"))return;const b=c.querySelector(".back");b.hidden=!b.hidden;});
-  document.querySelectorAll("[data-drill]").forEach(b=>b.onclick=()=>{dIdx=+b.dataset.drill;store.set("dIdx",dIdx);step=0;go("drill");window.scrollTo(0,0);});
+  document.querySelectorAll("[data-drill]").forEach(b=>b.onclick=()=>{openDrill(+b.dataset.drill);go("drill");window.scrollTo(0,0);});
 }
 
 function renderFavs(){
@@ -296,7 +314,7 @@ function renderFavs(){
 const R = {topics:renderTopics,phrases:renderPhrases,tpl:renderTpl,idioms:renderIdioms,drill:renderDrill,favs:renderFavs};
 let tab = store.get("tab","topics");
 function go(t){ tab=t; store.set("tab",t); document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t)); R[t](); }
-document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t));
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{ if(b.dataset.t==="drill"&&tab==="drill"){dOpen=false;store.set("dOpen",false);} go(b.dataset.t); });
 go(R[tab]?tab:"topics");
 
 // 地道表达小卡片：刷句型时不定时弹出
