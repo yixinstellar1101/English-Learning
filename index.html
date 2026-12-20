@@ -81,6 +81,11 @@ input[type=search]{flex:1;min-width:160px}
 .blank input:focus{background:var(--acc-soft);box-shadow:none}
 .blank em{font:normal 11px/1.3 "Inter",sans-serif;color:var(--mut);padding:2px 2px 0}
 @media (max-width:560px){.tstep{grid-template-columns:1fr;gap:6px}.tlab{flex-direction:row;align-items:center;gap:8px}.tlab .n{margin:0}}
+a.src{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}a.src:hover{color:var(--acc);border-color:var(--acc)}
+.tag.extra{background:var(--me-soft);border-color:transparent;color:var(--me)}
+.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:8px;margin-bottom:8px}
+.vid{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color:var(--ink);text-decoration:none;font-size:14px;box-shadow:var(--sh);transition:border-color .15s}
+.vid:hover{border-color:var(--acc)}.vid span{flex:none;width:26px;height:26px;border-radius:50%;background:var(--acc-soft);color:var(--acc);display:grid;place-items:center;font-size:11px}
 @media (max-width:560px){.turn{max-width:100%}.toast{left:16px;max-width:none}.top .stat{display:none}}
 </style>
 </head>
@@ -108,6 +113,8 @@ const store = {get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{
 let favs = new Set(store.get("favs",[]));
 const esc = s => String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const $ = s => document.querySelector(s);
+const LINKS = D.links||{};
+const src = t => t==="常用补充" ? `<span class="tag extra">常用补充</span>` : (LINKS[t] ? `出自：<a class="src" href="${esc(LINKS[t])}" target="_blank" rel="noopener">${esc(t)} ↗</a>` : `出自：${esc(t)}`);
 const say = t => { try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=.95; speechSynthesis.speak(u);}catch{} };
 $("#stat").textContent = `${D.phrases.length} 句 · ${D.idioms.length} 表达 · ${D.dialogues.length} 段对练`;
 $("#theme").onclick = () => { const r=document.documentElement; const dark = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches; r.dataset.theme = dark?"light":"dark"; store.set("theme",r.dataset.theme); };
@@ -118,7 +125,7 @@ function phraseCard(p){
   return `<div class="card"><div class="row"><div class="grow">
     <div class="en">${esc(p.en)}</div><div class="zh">${esc(p.zh)}</div>
     ${p.note?`<div class="note">💡 ${esc(p.note)}</div>`:""}
-    <div class="meta"><span class="tag">${esc(CATS[p.category]||p.category)}</span><span class="tag">${esc(SCENES[p.scene]||p.scene)}</span><span class="tag">${esc(STAGES[p.stage]||p.stage)}</span><span>出自：${esc(p.source)}</span></div>
+    <div class="meta"><span class="tag">${esc(CATS[p.category]||p.category)}</span><span class="tag">${esc(SCENES[p.scene]||p.scene)}</span><span class="tag">${esc(STAGES[p.stage]||p.stage)}</span><span>${src(p.source)}</span></div>
   </div><div><button class="icon" data-say="${esc(p.en)}" title="朗读">🔊</button><button class="icon ${on?"fav":""}" data-fav="${esc(key)}" title="收藏">${on?"★":"☆"}</button></div></div></div>`;
 }
 document.addEventListener("click", e => {
@@ -203,7 +210,7 @@ function renderIdioms(){
   $("#main").innerHTML = `<div class="bar"><input type="search" id="iq" placeholder="搜表达…"><button class="btn ghost" id="shuf">打乱</button><span class="stat" style="align-self:center">点卡片翻面看中文</span></div><div class="grid" id="ig"></div>`;
   let list = [...D.idioms];
   const draw = () => { const q=$("#iq").value.toLowerCase();
-    $("#ig").innerHTML = list.filter(i=>!q||(i.en+i.zh).toLowerCase().includes(q)).map((i,n)=>`<div class="card flip" data-flip="${n}"><div class="en">${esc(i.en)} <button class="icon" data-say="${esc(i.en)}">🔊</button></div><div class="back" hidden><div class="zh">${esc(i.zh)}</div><div style="margin-top:6px;font-size:14px">“${esc(i.example)}”</div><div class="meta">出自：${esc(i.source)}</div></div></div>`).join("") || `<div class="empty">还没有表达</div>`;
+    $("#ig").innerHTML = list.filter(i=>!q||(i.en+i.zh).toLowerCase().includes(q)).map((i,n)=>`<div class="card flip" data-flip="${n}"><div class="en">${esc(i.en)} <button class="icon" data-say="${esc(i.en)}">🔊</button></div><div class="back" hidden><div class="zh">${esc(i.zh)}</div><div style="margin-top:6px;font-size:14px">“${esc(i.example)}”</div><div class="meta">${src(i.source)}</div></div></div>`).join("") || `<div class="empty">还没有表达</div>`;
     document.querySelectorAll("[data-flip]").forEach(c=>c.onclick=e=>{ if(e.target.closest("[data-say]"))return; const b=c.querySelector(".back"); b.hidden=!b.hidden; });
   };
   $("#iq").oninput=draw; $("#shuf").onclick=()=>{list.sort(()=>Math.random()-.5);draw();}; draw();
@@ -216,7 +223,7 @@ function renderDrill(){
   const g = D.dialogues[dIdx];
   $("#main").innerHTML = `<div class="bar"><select id="dSel">${D.dialogues.map((x,i)=>`<option value="${i}" ${i===dIdx?"selected":""}>${esc(SCENES[x.scene]||"")} · ${esc(x.title)}</option>`).join("")}</select>
     <button class="btn ghost" id="dReset">从头开始</button></div>
-    <div class="stat" style="margin-bottom:12px">出自：${esc(g.source)} · 轮到你时先自己开口说，再点“看参考说法”。</div>
+    <div class="stat" style="margin-bottom:12px">${src(g.source)} · 轮到你时先自己开口说，再点“看参考说法”。</div>
     <div id="turns"></div><div class="bar" id="dCtl"></div>`;
   $("#dSel").onchange=e=>{dIdx=+e.target.value;store.set("dIdx",dIdx);step=0;renderDrill();};
   $("#dReset").onclick=()=>{step=0;renderDrill();};
@@ -261,6 +268,7 @@ function renderTopics(){
     document.querySelectorAll("[data-topic]").forEach(c=>c.onclick=()=>{topicId=c.dataset.topic;store.set("topic",topicId);renderTopics();window.scrollTo(0,0);});
     return;
   }
+  const vids = [...new Set(t.situations.flatMap(s=>s.phrases.map(e=>byEn.get(e)?.source)).filter(v=>v&&v!=="常用补充"))];
   const dl = D.dialogues.map((g,i)=>({g,i})).filter(({g})=>(TOPIC_SCENES[t.id]||[]).includes(g.scene));
   $("#main").innerHTML = `<div class="bar"><button class="btn ghost" id="tBack">← 所有主题</button>
       <button class="chip ${hideEn?"on":""}" id="tHide">${hideEn?"自测中：点句子显示英文":"遮住英文自测"}</button></div>
@@ -269,9 +277,10 @@ function renderTopics(){
     ${t.situations.map((s,i)=>`<section id="s${i}" style="margin-bottom:22px;scroll-margin-top:110px">
       <div class="sit-h"><span class="n">${String(i+1).padStart(2,"0")}</span>${esc(s.name)}</div>
       ${s.tip?`<div class="note" style="margin:0 0 8px">💡 ${esc(s.tip)}</div>`:""}
-      ${s.phrases.map(e=>byEn.get(e)).filter(Boolean).map(p=>hideEn?`<div class="card flip" data-reveal><div class="zh" style="color:var(--ink)">${esc(p.zh)}</div><div class="back" hidden><div class="en" style="margin-top:6px">${esc(p.en)} <button class="icon" data-say="${esc(p.en)}">🔊</button></div><div class="meta">出自：${esc(p.source)}</div></div></div>`:phraseCard(p)).join("")}
+      ${s.phrases.map(e=>byEn.get(e)).filter(Boolean).map(p=>hideEn?`<div class="card flip" data-reveal><div class="zh" style="color:var(--ink)">${esc(p.zh)}</div><div class="back" hidden><div class="en" style="margin-top:6px">${esc(p.en)} <button class="icon" data-say="${esc(p.en)}">🔊</button></div><div class="meta">${src(p.source)}</div></div></div>`:phraseCard(p)).join("")}
     </section>`).join("")}
-    ${dl.length?`<div style="font-weight:600;font-size:16px;margin:8px 0">相关情景对练</div><div class="bar">${dl.map(({g,i})=>`<button class="chip" data-drill="${i}">${esc(g.title)}</button>`).join("")}</div>`:""}`;
+    ${vids.length?`<div class="sit-h" style="margin-top:8px">相关原视频</div><div class="vids">${vids.map(v=>`<a class="vid" href="${esc(LINKS[v]||"#")}" target="_blank" rel="noopener"><span>▶</span>${esc(v)}</a>`).join("")}</div>`:""}
+    ${dl.length?`<div class="sit-h" style="margin-top:18px">相关情景对练</div><div class="bar">${dl.map(({g,i})=>`<button class="chip" data-drill="${i}">${esc(g.title)}</button>`).join("")}</div>`:""}`;
   $("#tBack").onclick=()=>{topicId="";store.set("topic","");renderTopics();};
   $("#tHide").onclick=()=>{hideEn=!hideEn;store.set("hideEn",hideEn);renderTopics();};
   document.querySelectorAll("[data-reveal]").forEach(c=>c.onclick=e=>{if(e.target.closest("[data-say]"))return;const b=c.querySelector(".back");b.hidden=!b.hidden;});

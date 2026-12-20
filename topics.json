@@ -11,7 +11,8 @@
           "Alrighty, let's jump in. What's first on your list?",
           "I just wanna give some time to catch up with you guys.",
           "Super interested in learning more about what we're gonna be talking about today.",
-          "Sure, yeah, let's do it."
+          "Sure, yeah, let's do it.",
+          "Mind if we start with my stuff? I've got a couple of quick things."
         ]
       },
       {
@@ -44,7 +45,10 @@
           "Given my current workload, I'm concerned that I won't be able to give this request the attention it deserves.",
           "I'm currently managing several priorities, but I can look into this later.",
           "We have a bit of a skeleton crew, and we get pulled in a lot of different directions.",
-          "It feels like we are always competing for engineer resources."
+          "It feels like we are always competing for engineer resources.",
+          "I'd love to help, but I'm at capacity right now.",
+          "If I pick this up, something else has to give. What should I deprioritize?",
+          "Can we revisit this next sprint?"
         ]
       },
       {
@@ -67,7 +71,10 @@
           "Always feel free to let me know. I feel like sometimes I might come off a little blunt.",
           "Between you and I, we can be very blunt.",
           "We're both really receptive to feedback — or at least I try to be.",
-          "Tell me if this is like totally not true."
+          "Tell me if this is like totally not true.",
+          "Is there anything I could be doing differently?",
+          "What's one thing I should focus on improving?",
+          "Please don't sugarcoat it—I'd rather hear it now."
         ]
       },
       {
@@ -121,6 +128,26 @@
           "Thanks for bringing it up, man. I really appreciate that.",
           "I just don't wanna take up a lot of time."
         ]
+      },
+      {
+        "name": "想申请延期时",
+        "tip": "先早点预警，再给出部分交付方案，比直接说做不完更专业",
+        "phrases": [
+          "I want to flag early that the Friday deadline is at risk.",
+          "Is the deadline firm, or is there some wiggle room?",
+          "Would it be possible to push this to next Wednesday?",
+          "Here's what I can have ready by Friday, and the rest by Tuesday.",
+          "I'd rather ask for two more days than ship something half-baked."
+        ]
+      },
+      {
+        "name": "想请假或安排休假时",
+        "phrases": [
+          "Just a heads-up—I'm planning to take a few days off the week of the 15th.",
+          "Does that timing work for you?",
+          "I'll make sure everything's covered before I head out.",
+          "I'll be offline, but I'll check Slack once a day for anything urgent."
+        ]
       }
     ]
   },
@@ -135,7 +162,9 @@
         "phrases": [
           "Let's open the floor for updates. Who would like to start?",
           "Cool beans. Let's dive in. Sarah, wanna kick us off with the design update?",
-          "I'd like to start by reviewing the notes from our last meeting."
+          "I'd like to start by reviewing the notes from our last meeting.",
+          "Let's do a quick round of updates—keep it to a minute or two each.",
+          "Who wants to kick us off?"
         ]
       },
       {
@@ -145,7 +174,10 @@
           "I'll be giving an update on Project Lunch Break that was assigned to me.",
           "Based on the latest updates from the team, we're on track to meet our target delivery date.",
           "Hopefully we'll have a few of them completed by end of this week, so we can hand them off to tech next week.",
-          "However, I've already spoken with the design manager, and we are going to have a lot of these tickets picked up tomorrow."
+          "However, I've already spoken with the design manager, and we are going to have a lot of these tickets picked up tomorrow.",
+          "Quick update from my side.",
+          "We're on track for the launch next Tuesday.",
+          "No blockers on my end."
         ]
       },
       {
@@ -154,14 +186,18 @@
           "There's been a bit of delay due to folks being out during the long weekend.",
           "We've encountered a few challenges during the past week, and I'll provide an update on how we're addressing them.",
           "It doesn't take long for them to build it. It's like the process in between.",
-          "All that usually takes about like a week or two."
+          "All that usually takes about like a week or two.",
+          "We hit a snag with the API integration, so we're about two days behind.",
+          "We're working on a fix, and I'll have a clearer ETA by tomorrow."
         ]
       },
       {
         "name": "把发言交给下一个人时",
         "phrases": [
           "Marcus, I'll popcorn over to you for the next update.",
-          "Thanks for the updates, team. Let's move forward and discuss the next item on our agenda."
+          "Thanks for the updates, team. Let's move forward and discuss the next item on our agenda.",
+          "That's it for me. Over to you, Sarah.",
+          "That's all from me—happy to take questions."
         ]
       },
       {
@@ -210,6 +246,30 @@
           "Let's do a quick check-in on Monday to see where everyone stands.",
           "If anything comes up before then, just message me or drop it in the channel."
         ]
+      },
+      {
+        "name": "在 Slack 上异步同步进度时",
+        "tip": "异步消息开头就给结论，标明对方需不需要行动",
+        "phrases": [
+          "Quick async update: the design review is done, and we're moving into build.",
+          "FYI—the release slipped to Thursday. No action needed on your end.",
+          "Heads-up: I'll be OOO tomorrow afternoon.",
+          "Looping in Alex for visibility.",
+          "Can you take a look when you get a chance? No rush.",
+          "Bumping this in case it got buried.",
+          "Thanks for the quick turnaround!"
+        ]
+      },
+      {
+        "name": "邮件跟进对方没回复时",
+        "tip": "跟进要轻松、不带责备，并给出下一步选项",
+        "phrases": [
+          "Just following up on my email from last week.",
+          "Circling back on this—any update?",
+          "Wanted to bring this back to the top of your inbox.",
+          "Would it be easier to hop on a quick call?",
+          "Let me know if you need anything else from me."
+        ]
       }
     ]
   },
@@ -224,7 +284,8 @@
         "phrases": [
           "Good morning everyone. My name is Jason and I am a Product Manager focusing on our client acquisition product.",
           "Hi everyone, my name is Jason and I am one of the PMs on the team.",
-          "Thanks for passing over to me."
+          "Thanks for passing over to me.",
+          "For those of you I haven't met yet, I'm the PM on the onboarding team."
         ]
       },
       {
@@ -254,7 +315,9 @@
         "phrases": [
           "Next slide please.",
           "Before we get started, I wanted to do a quick level set.",
-          "The simplest way to think about it is a lead intake form."
+          "The simplest way to think about it is a lead intake form.",
+          "Before we dive in, let me give a quick bit of context.",
+          "Just to level-set, here's where we were last quarter."
         ]
       },
       {
@@ -310,7 +373,9 @@
         "phrases": [
           "However, today we do face a couple of challenges.",
           "From a business problem perspective, the reason why we want to work on this integration is that we have limited chat coverage.",
-          "Which creates a disconnect, an incohesive experience within our ecosystem."
+          "Which creates a disconnect, an incohesive experience within our ecosystem.",
+          "The biggest challenge right now is driving adoption.",
+          "We're facing some real headwinds in this market."
         ]
       },
       {
@@ -352,6 +417,15 @@
           "Based on what we see now—we're moving in the right direction.",
           "Things are starting to look better—we'll have more information once the data is fully baked.",
           "So organic search actually brought in more money—even with a smaller relative number."
+        ]
+      },
+      {
+        "name": "高层只要结论时",
+        "tip": "先说结论和需要的决定，细节留到会后",
+        "phrases": [
+          "The short version is: we're on track, but we need one more engineer.",
+          "Bottom line, we need a decision on pricing by the end of the month.",
+          "Happy to go into more detail offline."
         ]
       }
     ]
@@ -448,7 +522,10 @@
         "phrases": [
           "If everybody here is aligned that this is the right way to go — why don't we get a quick estimate from this team?",
           "If we're able to get a quick estimate from the team, I'm all ears as well.",
-          "That's probably something that I might have to defer to the tech team."
+          "That's probably something that I might have to defer to the tech team.",
+          "What's a rough estimate for this? A ballpark is fine.",
+          "Is this more of a two-day thing or a two-week thing?",
+          "Are there any dependencies we should know about?"
         ]
       },
       {
@@ -458,7 +535,9 @@
           "So I just wanna be honest here.",
           "So just real talk, right — by Friday, we're not gonna be able to get this done.",
           "The reality is we won't be able to do it in the next few days.",
-          "So it's not something we're gonna be able to turn on in two days."
+          "So it's not something we're gonna be able to turn on in two days.",
+          "Realistically, we can't get all of this done by the 30th.",
+          "I'd rather reset expectations now than miss the date later."
         ]
       },
       {
@@ -482,6 +561,17 @@
           "The timeline is the main thing we're still working through.",
           "Hopefully by Tuesday we should have all the design ready, and then we can just take it from there.",
           "That will at least give us a day of turnaround time if we need to make any changes."
+        ]
+      },
+      {
+        "name": "需求范围不断扩大要说不时",
+        "tip": "先肯定想法，再用时间线做取舍，最后放进 backlog",
+        "phrases": [
+          "That's a great idea, but it's out of scope for this release.",
+          "This feels like scope creep—can we park it for v2?",
+          "If we add this, we'll need to push the date. Which matters more?",
+          "I want to protect the timeline we committed to.",
+          "Let's capture it in the backlog so we don't lose it."
         ]
       }
     ]
@@ -543,7 +633,10 @@
         "name": "复盘收尾时",
         "phrases": [
           "And let's go over the action items.",
-          "Hey team, I want to thank everybody for a productive meeting."
+          "Hey team, I want to thank everybody for a productive meeting.",
+          "Let's pick the top two action items and assign owners.",
+          "Thanks, everyone, for being so candid.",
+          "We'll check in on these at the next retro."
         ]
       }
     ]
@@ -803,6 +896,15 @@
           "We can just regroup on Monday or Tuesday, depending on everyone's availability.",
           "Thanks everyone—have a good one—see you soon."
         ]
+      },
+      {
+        "name": "需要改期或取消会议时",
+        "phrases": [
+          "Something came up—can we push our meeting to tomorrow?",
+          "Would 3 p.m. work instead?",
+          "Let's reschedule for when everyone can make it.",
+          "I'm going to cancel this week's sync since we don't have much to cover."
+        ]
       }
     ]
   },
@@ -818,7 +920,9 @@
           "I'm kind of just playing the devil's advocate here.",
           "To be honest, I don't feel good pushing back on ideas. I wanted to make that perfectly clear.",
           "I like those ideas. I'm just thinking about how that works with us.",
-          "It's nothing personal."
+          "It's nothing personal.",
+          "I want to push back a little, and it's nothing personal.",
+          "Let me play devil's advocate for a second."
         ],
         "tip": "先铺垫再反对，对方更容易听进去"
       },
@@ -829,7 +933,10 @@
           "I see your point, but let me clarify my perspective.",
           "I know where you're coming from.",
           "Yeah, I think that's fair.",
-          "I'm all for not creating dummy data."
+          "I'm all for not creating dummy data.",
+          "I see where you're coming from.",
+          "That's a fair point.",
+          "You're right that speed matters here."
         ]
       },
       {
@@ -862,7 +969,10 @@
         "phrases": [
           "Before we make a decision, let's play devil's advocate and evaluate the long-term implications.",
           "We need to carefully consider the potential ramifications of this change in our strategy.",
-          "But again — risk versus reward. It's not my call in those areas."
+          "But again — risk versus reward. It's not my call in those areas.",
+          "This works in the short term, but I worry about how it scales.",
+          "Are we sure we want to take on that tech debt?",
+          "What's the downside if we're wrong?"
         ]
       },
       {
@@ -920,6 +1030,17 @@
           "I'm not gonna be right. And I'm never gonna be always right.",
           "If there's anything that you guys wanna push for and you think it makes a lot of sense, I'm all ears.",
           "As long as we can just talk about it and have an open discussion."
+        ]
+      },
+      {
+        "name": "礼貌拒绝别人的请求时",
+        "tip": "拒绝时给替代方案或转介，关系不受影响",
+        "phrases": [
+          "I'm afraid I can't take this on right now.",
+          "Unfortunately, that won't work on our end.",
+          "I can't do all of it, but I can help with the first part.",
+          "I'm not the best person for this—have you tried reaching out to Lisa?",
+          "Let me think it over and get back to you by tomorrow."
         ]
       }
     ]
@@ -1068,7 +1189,9 @@
         "phrases": [
           "One area that went really well is improving the support handoff when ticket volume increased.",
           "That reduced follow-up questions by about 40 percent, which supported our goal of faster, more reliable reporting.",
-          "I caught inconsistent definitions before leadership review and aligned Finance and Ops on one source of truth."
+          "I caught inconsistent definitions before leadership review and aligned Finance and Ops on one source of truth.",
+          "One thing I'm really proud of is how we turned around the onboarding metrics.",
+          "I took on more ownership of cross-team projects this half."
         ]
       },
       {
@@ -1077,7 +1200,8 @@
           "This cycle, I grew a lot in owning ambiguous work.",
           "I got stronger at spotting patterns instead of only fixing one-off issues.",
           "I learned to align earlier when priorities were shifting.",
-          "I can't say that I'm like the best at it yet. I'm still getting better."
+          "I can't say that I'm like the best at it yet. I'm still getting better.",
+          "I've gotten a lot more comfortable presenting to leadership."
         ]
       },
       {
@@ -1096,7 +1220,9 @@
         "name": "不确定反馈是针对谁时",
         "phrases": [
           "I thought that was feedback for me. But I guess that was feedback regarding the entire presentation, right?",
-          "Got it. Okay, that makes sense."
+          "Got it. Okay, that makes sense.",
+          "Could you give me a specific example so I can understand better?",
+          "Is this something you've observed yourself, or feedback from others?"
         ]
       },
       {
@@ -1116,7 +1242,20 @@
         "name": "向资深同事请教时",
         "phrases": [
           "Hey John, I'd love to pick your brain on how to improve my presentation skills. Can I schedule some time with you?",
-          "I appreciate your patience as I work on this."
+          "I appreciate your patience as I work on this.",
+          "Do you have 15 minutes sometime this week? I'd love to pick your brain.",
+          "How did you get better at managing up?",
+          "If you were in my shoes, what would you do?"
+        ]
+      },
+      {
+        "name": "和老板聊晋升时",
+        "tip": "把晋升谈成具体差距和里程碑，而不是笼统地要",
+        "phrases": [
+          "I'd like to talk about what the path to senior looks like for me.",
+          "What gaps do you see between where I am now and the next level?",
+          "Can we set some concrete milestones so we can track progress?",
+          "Would you be willing to advocate for me in calibration?"
         ]
       }
     ]
@@ -1278,7 +1417,10 @@
           "Busy but good! It's nice when things finally start to click.",
           "What's up, my peeps?",
           "And we're over hump day.",
-          "Thank you—happy to meet you."
+          "Thank you—happy to meet you.",
+          "Hey! How's your week going?",
+          "Long time no see! How've you been?",
+          "Busy week?"
         ]
       },
       {
@@ -1361,14 +1503,19 @@
           "When are you planning to come in office tomorrow? I'm just asking because I want to say hi to you.",
           "I'll be in the office full day on Thursday.",
           "On Thursday if you're in the office, I will see you for sure.",
-          "I'm a huge believer in in-person connection."
+          "I'm a huge believer in in-person connection.",
+          "Are you coming into the office Thursday? Let's grab lunch.",
+          "Want to grab a coffee?"
         ]
       },
       {
         "name": "同事来找你但你在忙时",
         "phrases": [
           "I'm in the middle of something right now. Can we discuss this in a bit?",
-          "I'm not the best person for this, but let me find someone who can help."
+          "I'm not the best person for this, but let me find someone who can help.",
+          "Can I come find you in 10 minutes? I just need to finish this.",
+          "I'm heads-down on something right now—can it wait till after lunch?",
+          "Give me two minutes and I'm all yours."
         ]
       },
       {
@@ -1379,6 +1526,26 @@
           "Hopefully next time you're in town, we can set a date.",
           "Are any of you guys coming to California next week?",
           "Thanks everyone—have a good one—see you soon."
+        ]
+      },
+      {
+        "name": "优雅地结束闲聊时",
+        "tip": "用“让你回去忙”收尾，比直接说要走更礼貌",
+        "phrases": [
+          "Anyway, I should let you get back to it.",
+          "Well, I'd better get going—I've got a meeting at two.",
+          "It was great catching up! Let's do it again soon.",
+          "I won't keep you any longer.",
+          "I'll let you go. Talk soon!"
+        ]
+      },
+      {
+        "name": "夸奖或祝贺同事时",
+        "phrases": [
+          "Congrats on the promotion! Well deserved.",
+          "Great job on the demo today—it was really clear.",
+          "You totally nailed that presentation.",
+          "I heard your launch went really well. Huge congrats!"
         ]
       }
     ]
@@ -1393,7 +1560,9 @@
         "name": "感谢老板配合时间时",
         "phrases": [
           "Thanks for scheduling the meeting at like 1:00 PM your time, at 10:00 AM my time.",
-          "First of all, I apologize for a late afternoon meeting."
+          "First of all, I apologize for a late afternoon meeting.",
+          "Thanks for squeezing me in—I know you're slammed this week.",
+          "I appreciate you making the time."
         ]
       },
       {
@@ -1459,7 +1628,9 @@
           "It was really nice meeting and catching up with you.",
           "Just feel free to reach out to me whenever you need anything.",
           "Alright, thank you. Have a good one.",
-          "All right—look forward to it."
+          "All right—look forward to it.",
+          "Thanks for the chat—this was nice.",
+          "Have a great weekend!"
         ]
       },
       {
@@ -1486,7 +1657,10 @@
         "name": "面试开场寒暄时",
         "phrases": [
           "Thank you so much for getting up early to chat, it was very nice meeting you.",
-          "I can definitely share a little more about my background."
+          "I can definitely share a little more about my background.",
+          "Thanks for having me. I'm excited to be here.",
+          "Doing well, thanks! How's your day going so far?",
+          "It's great to finally meet you in person."
         ]
       },
       {
@@ -1507,7 +1681,10 @@
         "tip": "争取几秒思考时间，比慌张作答好",
         "phrases": [
           "That's a really good question. Can you give me a moment to think about this real quick?",
-          "Yeah, I think that's fair."
+          "Yeah, I think that's fair.",
+          "That's a great question. Let me think about that for a second.",
+          "Can I take a moment to gather my thoughts?",
+          "Just to clarify, are you asking about my role specifically or the team's?"
         ]
       },
       {
@@ -1558,7 +1735,95 @@
         "name": "面试结束道别时",
         "phrases": [
           "Let's plan on me circling back with you by Friday with an update.",
-          "Likewise, thanks for staying up and have a good time."
+          "Likewise, thanks for staying up and have a good time.",
+          "What are the next steps in the process?",
+          "Thank you so much for your time. I really enjoyed our conversation.",
+          "Is there anything else I can provide to help with your decision?"
+        ]
+      },
+      {
+        "name": "反问面试官时",
+        "tip": "准备 2-3 个真正关心的问题，显得有思考",
+        "phrases": [
+          "What does success look like in this role after six months?",
+          "What's the biggest challenge the team is facing right now?",
+          "How would you describe the team culture?",
+          "What do you enjoy most about working here?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "life",
+    "name": "生活闲聊",
+    "en": "Life & Small Talk",
+    "desc": "和同事聊周末、吃饭、旅行、天气、节假日和兴趣爱好时使用",
+    "situations": [
+      {
+        "name": "聊周末计划时",
+        "phrases": [
+          "Any fun plans for the weekend?",
+          "Not much—just planning to take it easy.",
+          "How was your weekend? Do anything fun?",
+          "It was pretty low-key, which was exactly what I needed.",
+          "I finally got around to cleaning my apartment.",
+          "We went on a hike—the weather was perfect."
+        ]
+      },
+      {
+        "name": "聊吃饭和餐厅时",
+        "phrases": [
+          "I'm starving—want to grab lunch?",
+          "Any good lunch spots around here?",
+          "Have you tried that new ramen place down the street?",
+          "I'm not super picky—I'm down for anything.",
+          "It's a bit pricey, but totally worth it.",
+          "I'm trying to eat healthier, so I've been meal-prepping.",
+          "Want to split the bill?"
+        ]
+      },
+      {
+        "name": "聊旅行时",
+        "phrases": [
+          "Got any trips planned this year?",
+          "Where are you headed?",
+          "I've always wanted to go there!",
+          "How was the trip? I want to hear everything.",
+          "Are you over the jet lag yet?",
+          "It was amazing, but I need a vacation from my vacation."
+        ]
+      },
+      {
+        "name": "聊天气时",
+        "phrases": [
+          "Can you believe this weather?",
+          "It's freezing out there!",
+          "I heard it's supposed to snow this weekend.",
+          "At least it's sunny today.",
+          "I'm so ready for spring."
+        ]
+      },
+      {
+        "name": "聊节假日时",
+        "phrases": [
+          "Are you doing anything for the holidays?",
+          "Are you heading home for Thanksgiving?",
+          "We're keeping it small this year—just family.",
+          "Happy holidays! Hope you get some time to recharge.",
+          "Welcome back! How was your break?",
+          "It went by way too fast."
+        ]
+      },
+      {
+        "name": "聊兴趣爱好和追剧时",
+        "phrases": [
+          "What do you like to do outside of work?",
+          "I've been getting into pickleball lately.",
+          "I'm trying to pick up a new hobby this year.",
+          "Have you been watching anything good lately?",
+          "I binged the whole season in one weekend.",
+          "Any recommendations?",
+          "I'll have to check it out."
         ]
       }
     ]

@@ -16,5 +16,7 @@ if (fs.existsSync(tp)) {
     situations: t.situations.map(s => ({ ...s, phrases: s.phrases.filter(e => known.has(e)) })).filter(s => s.phrases.length) }))
     .filter(t => t.situations.length);
 }
+const lp = path.join(__dirname, "links.json");
+if (fs.existsSync(lp)) out.links = JSON.parse(fs.readFileSync(lp, "utf8"));
 fs.writeFileSync(path.join(__dirname, "data.js"), "window.PANEL_DATA = " + JSON.stringify(out) + ";\n");
 console.log(`phrases ${out.phrases.length}, idioms ${out.idioms.length}, dialogues ${out.dialogues.length}`);

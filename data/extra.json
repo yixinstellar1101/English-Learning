@@ -1,0 +1,1890 @@
+{
+ "phrases": [
+  {
+   "en": "Mind if we start with my stuff? I've got a couple of quick things.",
+   "zh": "介意先从我的事开始吗？我有几件小事。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'd love to help, but I'm at capacity right now.",
+   "zh": "我很想帮忙，但我现在已经满负荷了。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "respond",
+   "note": "at capacity = 满负荷",
+   "source": "常用补充"
+  },
+  {
+   "en": "If I pick this up, something else has to give. What should I deprioritize?",
+   "zh": "如果我接这个，就得放掉别的。你看我该降低哪个的优先级？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "decide",
+   "note": "something has to give = 总得有所取舍",
+   "source": "常用补充"
+  },
+  {
+   "en": "Can we revisit this next sprint?",
+   "zh": "这个能下个 sprint 再看吗？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "decide",
+   "source": "常用补充"
+  },
+  {
+   "en": "Is there anything I could be doing differently?",
+   "zh": "有什么我可以换个方式做得更好的吗？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "What's one thing I should focus on improving?",
+   "zh": "我最该重点改进的一件事是什么？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Please don't sugarcoat it—I'd rather hear it now.",
+   "zh": "请别说得太委婉，我宁愿现在就听到。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "respond",
+   "note": "sugarcoat = 粉饰、说好听的",
+   "source": "常用补充"
+  },
+  {
+   "en": "I want to flag early that the Friday deadline is at risk.",
+   "zh": "我想提前提醒一下，周五的截止日期有风险。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "risk",
+   "note": "flag = 提出来引起注意",
+   "source": "常用补充"
+  },
+  {
+   "en": "Is the deadline firm, or is there some wiggle room?",
+   "zh": "这个截止日期是定死的，还是有回旋余地？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "open",
+   "note": "wiggle room = 回旋余地",
+   "source": "常用补充"
+  },
+  {
+   "en": "Would it be possible to push this to next Wednesday?",
+   "zh": "有没有可能推到下周三？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "decide",
+   "source": "常用补充"
+  },
+  {
+   "en": "Here's what I can have ready by Friday, and the rest by Tuesday.",
+   "zh": "这是我周五能交的部分，剩下的周二给。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "update",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'd rather ask for two more days than ship something half-baked.",
+   "zh": "我宁愿多要两天，也不想交一个半成品。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "respond",
+   "note": "half-baked = 没做完善的",
+   "source": "常用补充"
+  },
+  {
+   "en": "Just a heads-up—I'm planning to take a few days off the week of the 15th.",
+   "zh": "提前说一声，我打算 15 号那周请几天假。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "open",
+   "note": "heads-up = 提前打招呼",
+   "source": "常用补充"
+  },
+  {
+   "en": "Does that timing work for you?",
+   "zh": "这个时间你那边可以吗？",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "decide",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'll make sure everything's covered before I head out.",
+   "zh": "走之前我会把事情都安排好。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'll be offline, but I'll check Slack once a day for anything urgent.",
+   "zh": "我会下线，但每天会看一次 Slack 处理急事。",
+   "category": "work",
+   "scene": "1on1",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let's do a quick round of updates—keep it to a minute or two each.",
+   "zh": "我们快速轮一圈更新，每人一两分钟。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Who wants to kick us off?",
+   "zh": "谁先来开个头？",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "open",
+   "note": "kick off = 开始",
+   "source": "常用补充"
+  },
+  {
+   "en": "Quick update from my side.",
+   "zh": "我这边简单更新一下。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "常用补充"
+  },
+  {
+   "en": "We're on track for the launch next Tuesday.",
+   "zh": "我们按计划下周二上线。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "note": "on track = 按计划进行",
+   "source": "常用补充"
+  },
+  {
+   "en": "No blockers on my end.",
+   "zh": "我这边没有阻塞。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "note": "blocker = 阻碍进度的问题",
+   "source": "常用补充"
+  },
+  {
+   "en": "We hit a snag with the API integration, so we're about two days behind.",
+   "zh": "API 对接遇到点问题，所以我们落后了大概两天。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "risk",
+   "note": "hit a snag = 遇到小麻烦",
+   "source": "常用补充"
+  },
+  {
+   "en": "We're working on a fix, and I'll have a clearer ETA by tomorrow.",
+   "zh": "我们正在修，明天能给更明确的预计时间。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "note": "ETA = 预计完成时间",
+   "source": "常用补充"
+  },
+  {
+   "en": "That's it for me. Over to you, Sarah.",
+   "zh": "我就这些。交给你了，Sarah。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "That's all from me—happy to take questions.",
+   "zh": "我这边就这些，有问题欢迎问。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Quick async update: the design review is done, and we're moving into build.",
+   "zh": "异步更新一下：设计评审已完成，我们进入开发阶段。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "source": "常用补充"
+  },
+  {
+   "en": "FYI—the release slipped to Thursday. No action needed on your end.",
+   "zh": "告知一下：发布推迟到周四了，你那边不需要做什么。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "update",
+   "note": "FYI = 供你参考；slip = 延后",
+   "source": "常用补充"
+  },
+  {
+   "en": "Heads-up: I'll be OOO tomorrow afternoon.",
+   "zh": "提醒：我明天下午不在。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "other",
+   "note": "OOO = out of office，不在岗",
+   "source": "常用补充"
+  },
+  {
+   "en": "Looping in Alex for visibility.",
+   "zh": "把 Alex 拉进来，让他也知情。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "other",
+   "note": "loop in = 拉入讨论",
+   "source": "常用补充"
+  },
+  {
+   "en": "Can you take a look when you get a chance? No rush.",
+   "zh": "你有空的时候帮忙看一下？不急。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Bumping this in case it got buried.",
+   "zh": "顶一下，怕被消息淹没了。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "other",
+   "note": "bump = 顶帖、再提一下",
+   "source": "常用补充"
+  },
+  {
+   "en": "Thanks for the quick turnaround!",
+   "zh": "谢谢这么快就回复/搞定！",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "close",
+   "note": "turnaround = 处理周期",
+   "source": "常用补充"
+  },
+  {
+   "en": "Just following up on my email from last week.",
+   "zh": "跟进一下我上周发的邮件。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Circling back on this—any update?",
+   "zh": "再回来问一下这件事，有进展吗？",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "open",
+   "note": "circle back = 回头再跟进",
+   "source": "常用补充"
+  },
+  {
+   "en": "Wanted to bring this back to the top of your inbox.",
+   "zh": "想把这封邮件再顶到你收件箱最上面。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Would it be easier to hop on a quick call?",
+   "zh": "要不直接快速通个电话会更方便？",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "decide",
+   "note": "hop on a call = 打个电话/开个短会",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let me know if you need anything else from me.",
+   "zh": "如果还需要我提供什么，告诉我。",
+   "category": "work",
+   "scene": "status-update",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "For those of you I haven't met yet, I'm the PM on the onboarding team.",
+   "zh": "跟还没见过的各位介绍一下，我是新用户引导团队的 PM。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Before we dive in, let me give a quick bit of context.",
+   "zh": "在深入之前，我先简单交代一下背景。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Just to level-set, here's where we were last quarter.",
+   "zh": "先统一一下认知，这是我们上季度的情况。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "open",
+   "note": "level-set = 对齐基础认知",
+   "source": "常用补充"
+  },
+  {
+   "en": "The biggest challenge right now is driving adoption.",
+   "zh": "目前最大的挑战是提升使用率。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "risk",
+   "source": "常用补充"
+  },
+  {
+   "en": "We're facing some real headwinds in this market.",
+   "zh": "我们在这个市场上遇到了不小的逆风。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "risk",
+   "note": "headwinds = 不利因素",
+   "source": "常用补充"
+  },
+  {
+   "en": "The short version is: we're on track, but we need one more engineer.",
+   "zh": "简单说就是：进度正常，但我们还需要一个工程师。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "update",
+   "source": "常用补充"
+  },
+  {
+   "en": "Bottom line, we need a decision on pricing by the end of the month.",
+   "zh": "核心是：月底前我们需要定下定价。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "decide",
+   "note": "bottom line = 最关键的结论",
+   "source": "常用补充"
+  },
+  {
+   "en": "Happy to go into more detail offline.",
+   "zh": "细节可以会后单独聊。",
+   "category": "work",
+   "scene": "exec-report",
+   "stage": "close",
+   "note": "offline = 会后私下",
+   "source": "常用补充"
+  },
+  {
+   "en": "What's a rough estimate for this? A ballpark is fine.",
+   "zh": "这个大概要多久？给个大概数就行。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "note": "ballpark = 大致估计",
+   "source": "常用补充"
+  },
+  {
+   "en": "Is this more of a two-day thing or a two-week thing?",
+   "zh": "这是两天的活还是两周的活？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Are there any dependencies we should know about?",
+   "zh": "有没有我们需要知道的依赖项？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "risk",
+   "source": "常用补充"
+  },
+  {
+   "en": "Realistically, we can't get all of this done by the 30th.",
+   "zh": "现实地说，30 号之前我们做不完这些。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "risk",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'd rather reset expectations now than miss the date later.",
+   "zh": "我宁愿现在调整预期，也不想之后错过日期。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "risk",
+   "source": "常用补充"
+  },
+  {
+   "en": "That's a great idea, but it's out of scope for this release.",
+   "zh": "这个想法很好，但不在这次发布的范围内。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "note": "out of scope = 超出范围",
+   "source": "常用补充"
+  },
+  {
+   "en": "This feels like scope creep—can we park it for v2?",
+   "zh": "这有点范围蔓延了，能放到 v2 吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "note": "scope creep = 需求范围不断膨胀；park = 先搁置",
+   "source": "常用补充"
+  },
+  {
+   "en": "If we add this, we'll need to push the date. Which matters more?",
+   "zh": "如果加这个，日期就得往后推。哪个更重要？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "常用补充"
+  },
+  {
+   "en": "I want to protect the timeline we committed to.",
+   "zh": "我想守住我们承诺的时间线。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let's capture it in the backlog so we don't lose it.",
+   "zh": "先记到 backlog 里，免得忘了。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let's pick the top two action items and assign owners.",
+   "zh": "我们挑出最重要的两个行动项，并指定负责人。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Thanks, everyone, for being so candid.",
+   "zh": "谢谢大家这么坦诚。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "note": "candid = 坦率",
+   "source": "常用补充"
+  },
+  {
+   "en": "We'll check in on these at the next retro.",
+   "zh": "下次复盘时我们再回顾这些。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Something came up—can we push our meeting to tomorrow?",
+   "zh": "临时有事，我们的会能推到明天吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "open",
+   "note": "something came up = 临时有事",
+   "source": "常用补充"
+  },
+  {
+   "en": "Would 3 p.m. work instead?",
+   "zh": "改到下午 3 点可以吗？",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let's reschedule for when everyone can make it.",
+   "zh": "改个大家都能参加的时间吧。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "decide",
+   "note": "make it = 能到场",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm going to cancel this week's sync since we don't have much to cover.",
+   "zh": "这周没什么要讨论的，我就取消周会了。",
+   "category": "work",
+   "scene": "meeting-host",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "I want to push back a little, and it's nothing personal.",
+   "zh": "我想稍微反驳一下，不是针对个人。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "open",
+   "note": "push back = 提出异议",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let me play devil's advocate for a second.",
+   "zh": "我来唱个反调。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "open",
+   "note": "play devil's advocate = 故意唱反调",
+   "source": "常用补充"
+  },
+  {
+   "en": "I see where you're coming from.",
+   "zh": "我明白你的出发点。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "That's a fair point.",
+   "zh": "这点说得有道理。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "You're right that speed matters here.",
+   "zh": "你说得对，这里速度很重要。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "This works in the short term, but I worry about how it scales.",
+   "zh": "短期内可行，但我担心它能不能扩展。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "source": "常用补充"
+  },
+  {
+   "en": "Are we sure we want to take on that tech debt?",
+   "zh": "我们确定要背上这笔技术债吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "note": "tech debt = 技术债",
+   "source": "常用补充"
+  },
+  {
+   "en": "What's the downside if we're wrong?",
+   "zh": "如果我们错了，代价是什么？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "risk",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm afraid I can't take this on right now.",
+   "zh": "恐怕我现在接不了这个。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Unfortunately, that won't work on our end.",
+   "zh": "很遗憾，我们这边不太行。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I can't do all of it, but I can help with the first part.",
+   "zh": "我做不了全部，但可以帮忙做第一部分。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm not the best person for this—have you tried reaching out to Lisa?",
+   "zh": "我不是最合适的人，你问过 Lisa 吗？",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Let me think it over and get back to you by tomorrow.",
+   "zh": "让我考虑一下，明天前回复你。",
+   "category": "work",
+   "scene": "disagree",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "One thing I'm really proud of is how we turned around the onboarding metrics.",
+   "zh": "我特别自豪的一点是我们扭转了新用户引导的指标。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "note": "turn around = 扭转局面",
+   "source": "常用补充"
+  },
+  {
+   "en": "I took on more ownership of cross-team projects this half.",
+   "zh": "这半年我在跨团队项目上承担了更多主导责任。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "note": "ownership = 主人翁意识、负责",
+   "source": "常用补充"
+  },
+  {
+   "en": "I've gotten a lot more comfortable presenting to leadership.",
+   "zh": "我在给领导层汇报时自在多了。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "update",
+   "source": "常用补充"
+  },
+  {
+   "en": "Could you give me a specific example so I can understand better?",
+   "zh": "能举个具体例子让我更好理解吗？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Is this something you've observed yourself, or feedback from others?",
+   "zh": "这是你自己观察到的，还是别人的反馈？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Do you have 15 minutes sometime this week? I'd love to pick your brain.",
+   "zh": "你这周有 15 分钟吗？想向你请教一下。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "open",
+   "note": "pick your brain = 请教、讨经验",
+   "source": "常用补充"
+  },
+  {
+   "en": "How did you get better at managing up?",
+   "zh": "你是怎么学会向上管理的？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "open",
+   "note": "manage up = 向上管理",
+   "source": "常用补充"
+  },
+  {
+   "en": "If you were in my shoes, what would you do?",
+   "zh": "如果你是我，你会怎么做？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "open",
+   "note": "in my shoes = 处在我的位置",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'd like to talk about what the path to senior looks like for me.",
+   "zh": "我想聊聊我升到 senior 的路径是什么样的。",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "What gaps do you see between where I am now and the next level?",
+   "zh": "你觉得我现在和下一级之间还差什么？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Can we set some concrete milestones so we can track progress?",
+   "zh": "我们能定几个具体的里程碑来跟踪进展吗？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "decide",
+   "source": "常用补充"
+  },
+  {
+   "en": "Would you be willing to advocate for me in calibration?",
+   "zh": "你愿意在绩效校准时为我争取吗？",
+   "category": "work",
+   "scene": "perf-review",
+   "stage": "decide",
+   "note": "calibration = 绩效校准会",
+   "source": "常用补充"
+  },
+  {
+   "en": "Hey! How's your week going?",
+   "zh": "嘿！这周过得怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Long time no see! How've you been?",
+   "zh": "好久不见！最近怎么样？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Busy week?",
+   "zh": "这周很忙吧？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Are you coming into the office Thursday? Let's grab lunch.",
+   "zh": "你周四来办公室吗？一起吃个午饭吧。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "note": "grab lunch = 一起吃个饭",
+   "source": "常用补充"
+  },
+  {
+   "en": "Want to grab a coffee?",
+   "zh": "要不要去喝杯咖啡？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Can I come find you in 10 minutes? I just need to finish this.",
+   "zh": "我 10 分钟后去找你行吗？我得先把这个弄完。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm heads-down on something right now—can it wait till after lunch?",
+   "zh": "我正在专心处理一件事，能等到午饭后吗？",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "heads-down = 埋头专注",
+   "source": "常用补充"
+  },
+  {
+   "en": "Give me two minutes and I'm all yours.",
+   "zh": "给我两分钟，然后我全听你的。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "I'm all yours = 我有空全力配合你",
+   "source": "常用补充"
+  },
+  {
+   "en": "Anyway, I should let you get back to it.",
+   "zh": "好啦，不耽误你忙了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Well, I'd better get going—I've got a meeting at two.",
+   "zh": "我得走了，两点还有个会。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "It was great catching up! Let's do it again soon.",
+   "zh": "聊得很开心！改天再聊。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "note": "catch up = 叙旧、聊近况",
+   "source": "常用补充"
+  },
+  {
+   "en": "I won't keep you any longer.",
+   "zh": "不再耽误你了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'll let you go. Talk soon!",
+   "zh": "那不打扰你了，回头聊！",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Congrats on the promotion! Well deserved.",
+   "zh": "恭喜升职！实至名归。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Great job on the demo today—it was really clear.",
+   "zh": "今天的演示做得很棒，讲得很清楚。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "You totally nailed that presentation.",
+   "zh": "你那个汇报讲得太好了。",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "note": "nail it = 做得完美",
+   "source": "常用补充"
+  },
+  {
+   "en": "I heard your launch went really well. Huge congrats!",
+   "zh": "听说你们上线很顺利，太恭喜了！",
+   "category": "smalltalk",
+   "scene": "smalltalk-coworker",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Thanks for squeezing me in—I know you're slammed this week.",
+   "zh": "谢谢你挤出时间，我知道你这周特别忙。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "open",
+   "note": "slammed = 忙得不可开交",
+   "source": "常用补充"
+  },
+  {
+   "en": "I appreciate you making the time.",
+   "zh": "感谢你抽出时间。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Thanks for the chat—this was nice.",
+   "zh": "谢谢你陪我聊，聊得挺开心。",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Have a great weekend!",
+   "zh": "周末愉快！",
+   "category": "smalltalk",
+   "scene": "smalltalk-boss",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Thanks for having me. I'm excited to be here.",
+   "zh": "谢谢邀请，很高兴来这里。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Doing well, thanks! How's your day going so far?",
+   "zh": "挺好的，谢谢！你今天过得怎么样？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "It's great to finally meet you in person.",
+   "zh": "终于见到你本人了，很高兴。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "That's a great question. Let me think about that for a second.",
+   "zh": "这是个好问题，让我想一下。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Can I take a moment to gather my thoughts?",
+   "zh": "我可以花点时间整理一下思路吗？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Just to clarify, are you asking about my role specifically or the team's?",
+   "zh": "确认一下，你问的是我个人的角色还是整个团队？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "What are the next steps in the process?",
+   "zh": "接下来的流程是怎样的？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Thank you so much for your time. I really enjoyed our conversation.",
+   "zh": "非常感谢你的时间，我很享受这次交流。",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "Is there anything else I can provide to help with your decision?",
+   "zh": "还有什么我可以提供来帮助你们做决定的吗？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "close",
+   "source": "常用补充"
+  },
+  {
+   "en": "What does success look like in this role after six months?",
+   "zh": "这个岗位入职六个月后怎样算做得好？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "What's the biggest challenge the team is facing right now?",
+   "zh": "团队目前面临的最大挑战是什么？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "How would you describe the team culture?",
+   "zh": "你会怎么形容团队文化？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "What do you enjoy most about working here?",
+   "zh": "你在这里工作最喜欢的是什么？",
+   "category": "interview",
+   "scene": "interview",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "Any fun plans for the weekend?",
+   "zh": "周末有什么好玩的计划吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Not much—just planning to take it easy.",
+   "zh": "没什么，就打算放松一下。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "take it easy = 放轻松",
+   "source": "常用补充"
+  },
+  {
+   "en": "How was your weekend? Do anything fun?",
+   "zh": "周末过得怎么样？有做什么好玩的吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "It was pretty low-key, which was exactly what I needed.",
+   "zh": "挺平淡的，正是我需要的。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "low-key = 低调、平静",
+   "source": "常用补充"
+  },
+  {
+   "en": "I finally got around to cleaning my apartment.",
+   "zh": "我终于抽空把公寓收拾了。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "get around to = 终于抽空做",
+   "source": "常用补充"
+  },
+  {
+   "en": "We went on a hike—the weather was perfect.",
+   "zh": "我们去徒步了，天气超好。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm starving—want to grab lunch?",
+   "zh": "我饿死了，一起吃午饭吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Any good lunch spots around here?",
+   "zh": "这附近有什么好吃的午饭地方吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Have you tried that new ramen place down the street?",
+   "zh": "你试过街那头新开的拉面店吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm not super picky—I'm down for anything.",
+   "zh": "我不怎么挑，吃什么都行。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "down for = 愿意、OK",
+   "source": "常用补充"
+  },
+  {
+   "en": "It's a bit pricey, but totally worth it.",
+   "zh": "有点贵，但绝对值。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm trying to eat healthier, so I've been meal-prepping.",
+   "zh": "我在努力吃得健康点，所以最近都自己备餐。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "meal-prep = 提前备餐",
+   "source": "常用补充"
+  },
+  {
+   "en": "Want to split the bill?",
+   "zh": "我们 AA 吧？",
+   "category": "life",
+   "scene": "life",
+   "stage": "other",
+   "note": "split the bill = 平摊账单",
+   "source": "常用补充"
+  },
+  {
+   "en": "Got any trips planned this year?",
+   "zh": "今年有什么出行计划吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Where are you headed?",
+   "zh": "你要去哪儿？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I've always wanted to go there!",
+   "zh": "我一直想去那儿！",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "How was the trip? I want to hear everything.",
+   "zh": "旅行怎么样？我想听你全部讲讲。",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Are you over the jet lag yet?",
+   "zh": "倒过时差了吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "note": "jet lag = 时差反应",
+   "source": "常用补充"
+  },
+  {
+   "en": "It was amazing, but I need a vacation from my vacation.",
+   "zh": "超棒，但我需要再休个假来缓缓。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Can you believe this weather?",
+   "zh": "这天气真是让人不敢相信。",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "It's freezing out there!",
+   "zh": "外面冷死了！",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I heard it's supposed to snow this weekend.",
+   "zh": "听说这周末要下雪。",
+   "category": "life",
+   "scene": "life",
+   "stage": "other",
+   "source": "常用补充"
+  },
+  {
+   "en": "At least it's sunny today.",
+   "zh": "至少今天出太阳了。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm so ready for spring.",
+   "zh": "我太盼着春天了。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Are you doing anything for the holidays?",
+   "zh": "假期有什么安排吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "Are you heading home for Thanksgiving?",
+   "zh": "感恩节回家吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "We're keeping it small this year—just family.",
+   "zh": "今年简单过，就家里人。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "Happy holidays! Hope you get some time to recharge.",
+   "zh": "节日快乐！希望你能好好充充电。",
+   "category": "life",
+   "scene": "life",
+   "stage": "close",
+   "note": "recharge = 休息恢复",
+   "source": "常用补充"
+  },
+  {
+   "en": "Welcome back! How was your break?",
+   "zh": "欢迎回来！假期过得怎么样？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "It went by way too fast.",
+   "zh": "过得太快了。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "source": "常用补充"
+  },
+  {
+   "en": "What do you like to do outside of work?",
+   "zh": "工作之外你喜欢做什么？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I've been getting into pickleball lately.",
+   "zh": "我最近迷上了匹克球。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "get into = 开始喜欢上",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm trying to pick up a new hobby this year.",
+   "zh": "我今年想培养个新爱好。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "pick up = 开始学",
+   "source": "常用补充"
+  },
+  {
+   "en": "Have you been watching anything good lately?",
+   "zh": "最近有在看什么好剧吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I binged the whole season in one weekend.",
+   "zh": "我一个周末就把一整季刷完了。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "binge = 一口气狂看",
+   "source": "常用补充"
+  },
+  {
+   "en": "Any recommendations?",
+   "zh": "有什么推荐吗？",
+   "category": "life",
+   "scene": "life",
+   "stage": "open",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'll have to check it out.",
+   "zh": "我得去看看。",
+   "category": "life",
+   "scene": "life",
+   "stage": "respond",
+   "note": "check out = 看一看、试试",
+   "source": "常用补充"
+  }
+ ],
+ "idioms": [
+  {
+   "en": "heads-up",
+   "zh": "提前打招呼、提醒",
+   "example": "Just a heads-up—I'm planning to take a few days off.",
+   "source": "常用补充"
+  },
+  {
+   "en": "at capacity",
+   "zh": "满负荷",
+   "example": "I'd love to help, but I'm at capacity right now.",
+   "source": "常用补充"
+  },
+  {
+   "en": "something has to give",
+   "zh": "总得有所取舍",
+   "example": "If I pick this up, something else has to give.",
+   "source": "常用补充"
+  },
+  {
+   "en": "sugarcoat",
+   "zh": "粉饰、把坏消息说得好听",
+   "example": "Please don't sugarcoat it—I'd rather hear it now.",
+   "source": "常用补充"
+  },
+  {
+   "en": "hit a snag",
+   "zh": "遇到小麻烦",
+   "example": "We hit a snag with the API integration.",
+   "source": "常用补充"
+  },
+  {
+   "en": "loop someone in",
+   "zh": "把某人拉进讨论",
+   "example": "Looping in Alex for visibility.",
+   "source": "常用补充"
+  },
+  {
+   "en": "bump",
+   "zh": "（消息）顶一下",
+   "example": "Bumping this in case it got buried.",
+   "source": "常用补充"
+  },
+  {
+   "en": "quick turnaround",
+   "zh": "处理得很快",
+   "example": "Thanks for the quick turnaround!",
+   "source": "常用补充"
+  },
+  {
+   "en": "hop on a call",
+   "zh": "快速通个电话/开个短会",
+   "example": "Would it be easier to hop on a quick call?",
+   "source": "常用补充"
+  },
+  {
+   "en": "level-set",
+   "zh": "统一基础认知",
+   "example": "Just to level-set, here's where we were last quarter.",
+   "source": "常用补充"
+  },
+  {
+   "en": "headwinds",
+   "zh": "逆风、不利因素",
+   "example": "We're facing some real headwinds in this market.",
+   "source": "常用补充"
+  },
+  {
+   "en": "bottom line",
+   "zh": "核心结论",
+   "example": "Bottom line, we need a decision on pricing by the end of the month.",
+   "source": "常用补充"
+  },
+  {
+   "en": "ballpark",
+   "zh": "大致估计",
+   "example": "What's a rough estimate for this? A ballpark is fine.",
+   "source": "常用补充"
+  },
+  {
+   "en": "scope creep",
+   "zh": "需求范围不断膨胀",
+   "example": "This feels like scope creep—can we park it for v2?",
+   "source": "常用补充"
+  },
+  {
+   "en": "park it",
+   "zh": "先搁置",
+   "example": "Good idea—let's park it for now and revisit next week.",
+   "source": "常用补充"
+  },
+  {
+   "en": "tech debt",
+   "zh": "技术债",
+   "example": "Are we sure we want to take on that tech debt?",
+   "source": "常用补充"
+  },
+  {
+   "en": "manage up",
+   "zh": "向上管理",
+   "example": "How did you get better at managing up?",
+   "source": "常用补充"
+  },
+  {
+   "en": "in someone's shoes",
+   "zh": "处在某人的位置",
+   "example": "If you were in my shoes, what would you do?",
+   "source": "常用补充"
+  },
+  {
+   "en": "heads-down",
+   "zh": "埋头专注",
+   "example": "I'm heads-down on something right now.",
+   "source": "常用补充"
+  },
+  {
+   "en": "I'm all yours",
+   "zh": "我现在有空，全听你的",
+   "example": "Give me two minutes and I'm all yours.",
+   "source": "常用补充"
+  },
+  {
+   "en": "slammed",
+   "zh": "忙得不可开交",
+   "example": "I know you're slammed this week.",
+   "source": "常用补充"
+  },
+  {
+   "en": "low-key",
+   "zh": "低调平静的",
+   "example": "It was pretty low-key, which was exactly what I needed.",
+   "source": "常用补充"
+  },
+  {
+   "en": "get around to",
+   "zh": "终于抽空去做",
+   "example": "I finally got around to cleaning my apartment.",
+   "source": "常用补充"
+  },
+  {
+   "en": "down for",
+   "zh": "愿意、乐意参与",
+   "example": "I'm not super picky—I'm down for anything.",
+   "source": "常用补充"
+  },
+  {
+   "en": "recharge",
+   "zh": "充电、休息恢复",
+   "example": "Hope you get some time to recharge.",
+   "source": "常用补充"
+  },
+  {
+   "en": "OOO",
+   "zh": "不在岗（out of office）",
+   "example": "Heads-up: I'll be OOO tomorrow afternoon.",
+   "source": "常用补充"
+  },
+  {
+   "en": "blocker",
+   "zh": "阻碍进度的问题",
+   "example": "No blockers on my end.",
+   "source": "常用补充"
+  },
+  {
+   "en": "out of scope",
+   "zh": "超出范围",
+   "example": "That's a great idea, but it's out of scope for this release.",
+   "source": "常用补充"
+  },
+  {
+   "en": "something came up",
+   "zh": "临时有事",
+   "example": "Something came up—can we push our meeting to tomorrow?",
+   "source": "常用补充"
+  },
+  {
+   "en": "take it easy",
+   "zh": "放轻松、歇一歇",
+   "example": "Not much—just planning to take it easy.",
+   "source": "常用补充"
+  },
+  {
+   "en": "jet lag",
+   "zh": "时差反应",
+   "example": "Are you over the jet lag yet?",
+   "source": "常用补充"
+  },
+  {
+   "en": "binge",
+   "zh": "一口气狂看",
+   "example": "I binged the whole season in one weekend.",
+   "source": "常用补充"
+  }
+ ],
+ "dialogues": [
+  {
+   "id": "extra-deadline-extension",
+   "title": "1:1 找老板申请延期",
+   "scene": "1on1",
+   "source": "常用补充",
+   "turns": [
+    {
+     "speaker": "me",
+     "role": "员工",
+     "en": "I want to flag early that the Friday deadline is at risk.",
+     "zh": "我想提前提醒一下，周五的截止日期有风险。",
+     "hint": "提前预警截止日期有风险",
+     "keywords": [
+      "flag early",
+      "at risk"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Thanks for raising it now. What's going on?",
+     "zh": "谢谢你现在就提出来。怎么了？"
+    },
+    {
+     "speaker": "me",
+     "role": "员工",
+     "en": "We hit a snag with the API integration, so we're about two days behind.",
+     "zh": "API 对接遇到点问题，所以我们落后了大概两天。",
+     "hint": "解释延迟原因",
+     "keywords": [
+      "hit a snag",
+      "behind"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "员工",
+     "en": "Is the deadline firm, or is there some wiggle room?",
+     "zh": "这个截止日期是定死的，还是有回旋余地？",
+     "hint": "问截止日期是否能商量",
+     "keywords": [
+      "firm",
+      "wiggle room"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Sales wants to demo it Monday, so it's pretty tight.",
+     "zh": "销售想周一演示，所以时间挺紧的。"
+    },
+    {
+     "speaker": "me",
+     "role": "员工",
+     "en": "Here's what I can have ready by Friday, and the rest by Tuesday.",
+     "zh": "这是我周五能交的部分，剩下的周二给。",
+     "hint": "给出分阶段交付方案",
+     "keywords": [
+      "ready by",
+      "the rest"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "That works, as long as the core flow is ready for the demo.",
+     "zh": "可以，只要核心流程能赶上演示就行。"
+    },
+    {
+     "speaker": "me",
+     "role": "员工",
+     "en": "I'd rather ask for two more days than ship something half-baked.",
+     "zh": "我宁愿多要两天，也不想交一个半成品。",
+     "hint": "说明为什么要延期",
+     "keywords": [
+      "rather",
+      "half-baked"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "老板",
+     "en": "Agreed. Keep me posted.",
+     "zh": "同意。随时同步给我。"
+    },
+    {
+     "speaker": "me",
+     "role": "员工",
+     "en": "Will do. Thanks for being flexible.",
+     "zh": "好的，谢谢你的通融。",
+     "hint": "感谢老板通融",
+     "keywords": [
+      "thanks",
+      "flexible"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extra-monday-weekend-chat",
+   "title": "周一和同事聊周末",
+   "scene": "smalltalk-coworker",
+   "source": "常用补充",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Morning! How was your weekend? Do anything fun?",
+     "zh": "早！周末过得怎么样？有做什么好玩的吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "我",
+     "en": "It was pretty low-key, which was exactly what I needed.",
+     "zh": "挺平淡的，正是我需要的。",
+     "hint": "说周末很放松",
+     "keywords": [
+      "low-key",
+      "exactly what I needed"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "我",
+     "en": "I finally got around to cleaning my apartment.",
+     "zh": "我终于抽空把公寓收拾了。",
+     "hint": "说终于做了拖延的事",
+     "keywords": [
+      "got around to"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "Ha, same. We also went to that new ramen place on Main Street.",
+     "zh": "哈，我也是。我们还去了 Main Street 那家新开的拉面店。"
+    },
+    {
+     "speaker": "me",
+     "role": "我",
+     "en": "Oh nice! How was it?",
+     "zh": "哦不错！怎么样？",
+     "hint": "追问对方体验",
+     "keywords": [
+      "how was it"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "It's a bit pricey, but totally worth it.",
+     "zh": "有点贵，但绝对值。"
+    },
+    {
+     "speaker": "me",
+     "role": "我",
+     "en": "I'll have to check it out.",
+     "zh": "我得去试试。",
+     "hint": "表示会去试试",
+     "keywords": [
+      "check it out"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "我",
+     "en": "Are you coming into the office Thursday? Let's grab lunch.",
+     "zh": "你周四来办公室吗？一起吃个午饭吧。",
+     "hint": "约同事吃午饭",
+     "keywords": [
+      "coming into the office",
+      "grab lunch"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "同事",
+     "en": "I'm down! Let's do it.",
+     "zh": "好啊！就这么定了。"
+    },
+    {
+     "speaker": "me",
+     "role": "我",
+     "en": "Anyway, I should let you get back to it.",
+     "zh": "好啦，不耽误你忙了。",
+     "hint": "礼貌结束闲聊",
+     "keywords": [
+      "let you get back to it"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extra-scope-creep",
+   "title": "排期会上礼貌拒绝加需求",
+   "scene": "meeting-host",
+   "source": "常用补充",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "销售负责人",
+     "en": "While we're at it, could we also add bulk export? Customers keep asking.",
+     "zh": "顺便能把批量导出也加上吗？客户一直在问。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "That's a great idea, but it's out of scope for this release.",
+     "zh": "这个想法很好，但不在这次发布的范围内。",
+     "hint": "先肯定再说明超出范围",
+     "keywords": [
+      "great idea",
+      "out of scope"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "销售负责人",
+     "en": "It can't be that much work, right?",
+     "zh": "这工作量应该不大吧？"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Is this more of a two-day thing or a two-week thing?",
+     "zh": "这是两天的活还是两周的活？",
+     "hint": "转问工程估时",
+     "keywords": [
+      "two-day thing",
+      "two-week thing"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "工程负责人",
+     "en": "Honestly, closer to two weeks with testing.",
+     "zh": "说实话，加上测试接近两周。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "If we add this, we'll need to push the date. Which matters more?",
+     "zh": "如果加这个，日期就得往后推。哪个更重要？",
+     "hint": "用时间线逼出取舍",
+     "keywords": [
+      "push the date",
+      "matters more"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "销售负责人",
+     "en": "The date. We already told customers.",
+     "zh": "日期更重要，我们已经告诉客户了。"
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Then I want to protect the timeline we committed to.",
+     "zh": "那我想守住我们承诺的时间线。",
+     "hint": "坚持时间线",
+     "keywords": [
+      "protect the timeline",
+      "committed"
+     ]
+    },
+    {
+     "speaker": "me",
+     "role": "PM",
+     "en": "Let's capture it in the backlog so we don't lose it.",
+     "zh": "先记到 backlog 里，免得忘了。",
+     "hint": "把需求放进 backlog",
+     "keywords": [
+      "capture",
+      "backlog"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extra-interview-questions",
+   "title": "面试结尾反问面试官",
+   "scene": "interview",
+   "source": "常用补充",
+   "turns": [
+    {
+     "speaker": "other",
+     "role": "面试官",
+     "en": "We've got a few minutes left. Do you have any questions for me?",
+     "zh": "还剩几分钟，你有什么问题想问我吗？"
+    },
+    {
+     "speaker": "me",
+     "role": "候选人",
+     "en": "What does success look like in this role after six months?",
+     "zh": "这个岗位入职六个月后怎样算做得好？",
+     "hint": "问岗位的成功标准",
+     "keywords": [
+      "success look like",
+      "six months"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "面试官",
+     "en": "Mainly owning the roadmap and shipping the first big feature.",
+     "zh": "主要是负责路线图并上线第一个大功能。"
+    },
+    {
+     "speaker": "me",
+     "role": "候选人",
+     "en": "What's the biggest challenge the team is facing right now?",
+     "zh": "团队目前面临的最大挑战是什么？",
+     "hint": "问团队挑战",
+     "keywords": [
+      "biggest challenge",
+      "facing"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "面试官",
+     "en": "We're growing fast, so prioritization is tough.",
+     "zh": "我们增长很快，所以排优先级很难。"
+    },
+    {
+     "speaker": "me",
+     "role": "候选人",
+     "en": "What do you enjoy most about working here?",
+     "zh": "你在这里工作最喜欢的是什么？",
+     "hint": "问面试官个人感受",
+     "keywords": [
+      "enjoy most"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "面试官",
+     "en": "The people, honestly. Everyone's really collaborative.",
+     "zh": "说实话是人，大家都很合作。"
+    },
+    {
+     "speaker": "me",
+     "role": "候选人",
+     "en": "What are the next steps in the process?",
+     "zh": "接下来的流程是怎样的？",
+     "hint": "问后续流程",
+     "keywords": [
+      "next steps"
+     ]
+    },
+    {
+     "speaker": "other",
+     "role": "面试官",
+     "en": "You'll hear back from the recruiter within a week.",
+     "zh": "一周内招聘官会联系你。"
+    },
+    {
+     "speaker": "me",
+     "role": "候选人",
+     "en": "Thank you so much for your time. I really enjoyed our conversation.",
+     "zh": "非常感谢你的时间，我很享受这次交流。",
+     "hint": "感谢并道别",
+     "keywords": [
+      "thank you",
+      "enjoyed"
+     ]
+    }
+   ]
+  }
+ ]
+}
